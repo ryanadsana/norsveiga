@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omicronvaria.sc" format="2">
+  <advance width="1237"/>
+  <anchor x="760" y="1369" name="top"/>
+  <anchor x="531" y="0" name="bottom"/>
+  <anchor x="584" y="0" name="cedilla"/>
+  <anchor x="618" y="514" name="center"/>
+  <anchor x="591" y="0" name="ogonek"/>
+  <anchor x="985" y="1028" name="topright"/>
+  <outline>
+    <component base="omicron.sc"/>
+    <component base="gravecomb" xOffset="631" yOffset="55"/>
+  </outline>
+</glyph>

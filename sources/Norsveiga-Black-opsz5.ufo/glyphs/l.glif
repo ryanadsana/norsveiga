@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="l" format="2">
+  <advance width="750"/>
+  <unicode hex="006C"/>
+  <anchor x="373" y="0" name="bottom"/>
+  <anchor x="371" y="8" name="cedilla"/>
+  <anchor x="372" y="881" name="center"/>
+  <anchor x="543" y="0" name="ogonek"/>
+  <anchor x="373" y="1550" name="top"/>
+  <anchor x="719" y="1563" name="topright"/>
+  <outline>
+    <contour>
+      <point x="204" y="133" type="qcurve" smooth="yes"/>
+      <point x="204" y="98"/>
+      <point x="204" y="33"/>
+      <point x="204" y="0" type="qcurve"/>
+      <point x="545" y="0" type="line"/>
+      <point x="545" y="33"/>
+      <point x="545" y="99"/>
+      <point x="545" y="133" type="qcurve" smooth="yes"/>
+      <point x="545" y="155"/>
+      <point x="545" y="276"/>
+      <point x="545" y="410"/>
+      <point x="545" y="452" type="qcurve" smooth="yes"/>
+      <point x="545" y="1550" type="line"/>
+      <point x="204" y="1550" type="line"/>
+      <point x="204" y="452" type="line" smooth="yes"/>
+      <point x="204" y="395"/>
+      <point x="204" y="302"/>
+      <point x="204" y="201"/>
+    </contour>
+  </outline>
+</glyph>

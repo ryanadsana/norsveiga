@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="betsymbol" format="2">
+  <advance width="1512"/>
+  <unicode hex="2136"/>
+  <anchor x="902" y="1416" name="top"/>
+  <anchor x="666" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="213" y="1079" type="line"/>
+      <point x="1218" y="1079" type="line"/>
+      <point x="1278" y="1440" type="line"/>
+      <point x="272" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="705" y="180" type="line"/>
+      <point x="1070" y="180" type="line"/>
+      <point x="1278" y="1440" type="line"/>
+      <point x="914" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="32" y="0" type="line"/>
+      <point x="1300" y="0" type="line"/>
+      <point x="1359" y="359" type="line"/>
+      <point x="92" y="359" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

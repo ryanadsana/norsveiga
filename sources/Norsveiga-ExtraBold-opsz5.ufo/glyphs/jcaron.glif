@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jcaron" format="2">
+  <advance width="718"/>
+  <unicode hex="01F0"/>
+  <anchor x="194" y="-483" name="bottom"/>
+  <anchor x="228" y="-483" name="ogonek"/>
+  <anchor x="375" y="1484" name="top"/>
+  <outline>
+    <component base="jdotless"/>
+    <component base="caroncomb" xOffset="358" yOffset="135"/>
+  </outline>
+</glyph>

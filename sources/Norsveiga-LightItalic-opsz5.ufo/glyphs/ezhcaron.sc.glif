@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ezhcaron.sc" format="2">
+  <advance width="1075"/>
+  <anchor x="667" y="1479" name="top"/>
+  <anchor x="490" y="0" name="bottom"/>
+  <outline>
+    <component base="ezh.sc"/>
+    <component base="caroncomb" xOffset="523" yOffset="117"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sampi.sc" format="2">
+  <advance width="865"/>
+  <anchor x="446" y="1050" name="top"/>
+  <anchor x="446" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="48" y="993" type="line"/>
+      <point x="101" y="768" type="line"/>
+      <point x="285" y="808" type="line"/>
+      <point x="352" y="823"/>
+      <point x="426" y="742" type="qcurve" smooth="yes"/>
+      <point x="531" y="628"/>
+      <point x="556" y="467" type="qcurve" smooth="yes"/>
+      <point x="585" y="286"/>
+      <point x="525" y="113" type="qcurve" smooth="yes"/>
+      <point x="485" y="0" type="line"/>
+      <point x="744" y="0" type="line"/>
+      <point x="763" y="49" type="line" smooth="yes"/>
+      <point x="848" y="269"/>
+      <point x="808" y="502" type="qcurve" smooth="yes"/>
+      <point x="772" y="709"/>
+      <point x="615" y="898" type="qcurve" smooth="yes"/>
+      <point x="482" y="1058"/>
+      <point x="229" y="1021" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="113" y="466" type="line"/>
+      <point x="186" y="323" type="line"/>
+      <point x="665" y="585" type="line"/>
+      <point x="591" y="727" type="line"/>
+    </contour>
+    <contour>
+      <point x="189" y="223" type="line"/>
+      <point x="262" y="80" type="line"/>
+      <point x="723" y="332" type="line"/>
+      <point x="649" y="474" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

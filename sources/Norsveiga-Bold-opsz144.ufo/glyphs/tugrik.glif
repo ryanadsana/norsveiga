@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tugrik" format="2">
+  <advance width="1261"/>
+  <unicode hex="20AE"/>
+  <outline>
+    <contour>
+      <point x="135" y="572" type="line"/>
+      <point x="1127" y="775" type="line"/>
+      <point x="1127" y="920" type="line"/>
+      <point x="135" y="717" type="line"/>
+    </contour>
+    <contour>
+      <point x="135" y="310" type="line"/>
+      <point x="1127" y="513" type="line"/>
+      <point x="1127" y="658" type="line"/>
+      <point x="135" y="455" type="line"/>
+    </contour>
+    <component base="T"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

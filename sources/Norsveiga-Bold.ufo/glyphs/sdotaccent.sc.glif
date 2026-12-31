@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sdotaccent.sc" format="2">
+  <advance width="985"/>
+  <anchor x="482" y="1478" name="top"/>
+  <anchor x="486" y="0" name="bottom"/>
+  <anchor x="659" y="0" name="ogonek"/>
+  <outline>
+    <component base="s.sc"/>
+    <component base="dotaccentcomb" xOffset="486" yOffset="57"/>
+  </outline>
+</glyph>

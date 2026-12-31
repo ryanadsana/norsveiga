@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ccaron" format="2">
+  <advance width="1415"/>
+  <unicode hex="010C"/>
+  <anchor x="731" y="0" name="bottom"/>
+  <anchor x="742" y="8" name="cedilla"/>
+  <anchor x="1001" y="0" name="ogonek"/>
+  <anchor x="1035" y="1734" name="top"/>
+  <outline>
+    <component base="C"/>
+    <component base="caroncomb.case" xOffset="845" yOffset="41"/>
+  </outline>
+</glyph>

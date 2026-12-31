@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="won" format="2">
+  <advance width="2162"/>
+  <unicode hex="20A9"/>
+  <outline>
+    <contour>
+      <point x="44" y="518" type="line"/>
+      <point x="2119" y="518" type="line"/>
+      <point x="2119" y="668" type="line"/>
+      <point x="44" y="668" type="line"/>
+    </contour>
+    <contour>
+      <point x="44" y="772" type="line"/>
+      <point x="2119" y="772" type="line"/>
+      <point x="2119" y="922" type="line"/>
+      <point x="44" y="922" type="line"/>
+    </contour>
+    <component base="W"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

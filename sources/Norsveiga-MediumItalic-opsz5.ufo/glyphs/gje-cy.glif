@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gje-cy" format="2">
+  <advance width="951"/>
+  <unicode hex="0453"/>
+  <anchor x="676" y="1400" name="top"/>
+  <anchor x="443" y="0" name="bottom"/>
+  <outline>
+    <component base="ge-cy"/>
+    <component base="acutecomb" xOffset="543" yOffset="121"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ocircumflexgrave.sc" format="2">
+  <advance width="1271"/>
+  <anchor x="1137" y="1609" name="top"/>
+  <anchor x="546" y="0" name="bottom"/>
+  <anchor x="600" y="0" name="cedilla"/>
+  <anchor x="646" y="526" name="center"/>
+  <anchor x="607" y="0" name="ogonek"/>
+  <anchor x="1021" y="1050" name="topright"/>
+  <outline>
+    <component base="o.sc"/>
+    <component base="circumflexcomb_gravecomb" xOffset="654" yOffset="54"/>
+  </outline>
+</glyph>

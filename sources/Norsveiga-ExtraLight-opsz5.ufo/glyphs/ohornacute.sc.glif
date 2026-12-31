@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ohornacute.sc" format="2">
+  <advance width="1325"/>
+  <anchor x="651" y="1398" name="top"/>
+  <anchor x="650" y="0" name="bottom"/>
+  <anchor x="676" y="0" name="cedilla"/>
+  <anchor x="651" y="523" name="center"/>
+  <anchor x="682" y="0" name="ogonek"/>
+  <anchor x="967" y="1047" name="topright"/>
+  <outline>
+    <component base="ohorn.sc"/>
+    <component base="acutecomb" xOffset="642" yOffset="116"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="pitalic-math" format="2">
+  <advance width="1391"/>
+  <unicode hex="1D45D"/>
+  <anchor x="666" y="1120" name="top"/>
+  <anchor x="666" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="58" y="-460" type="line"/>
+      <point x="200" y="-460" type="line"/>
+      <point x="311" y="221" type="line"/>
+      <point x="314" y="239" type="line"/>
+      <point x="343" y="148"/>
+      <point x="440" y="27"/>
+      <point x="567" y="-27"/>
+      <point x="659" y="-27" type="qcurve" smooth="yes"/>
+      <point x="812" y="-27"/>
+      <point x="1071" y="121"/>
+      <point x="1236" y="388"/>
+      <point x="1277" y="718"/>
+      <point x="1174" y="963"/>
+      <point x="971" y="1083"/>
+      <point x="835" y="1083" type="qcurve" smooth="yes"/>
+      <point x="700" y="1083"/>
+      <point x="483" y="952"/>
+      <point x="401" y="827" type="qcurve"/>
+      <point x="405" y="852" type="line"/>
+      <point x="438" y="1057" type="line"/>
+      <point x="303" y="1057" type="line"/>
+    </contour>
+    <contour>
+      <point x="663" y="108" type="qcurve" smooth="yes"/>
+      <point x="546" y="108"/>
+      <point x="398" y="215"/>
+      <point x="338" y="411"/>
+      <point x="356" y="527" type="qcurve" smooth="yes"/>
+      <point x="375" y="649"/>
+      <point x="497" y="844"/>
+      <point x="681" y="947"/>
+      <point x="797" y="947" type="qcurve" smooth="yes"/>
+      <point x="918" y="947"/>
+      <point x="1073" y="841"/>
+      <point x="1131" y="656"/>
+      <point x="1111" y="530" type="qcurve" smooth="yes"/>
+      <point x="1092" y="410"/>
+      <point x="973" y="218"/>
+      <point x="783" y="108"/>
+    </contour>
+  </outline>
+</glyph>

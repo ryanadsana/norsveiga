@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="adotbelow.sc" format="2">
+  <advance width="968"/>
+  <anchor x="577" y="1084" name="top"/>
+  <anchor x="353" y="-254" name="bottom"/>
+  <anchor x="847" y="0" name="ogonek"/>
+  <anchor x="399" y="0" name="cedilla"/>
+  <outline>
+    <component base="a.sc"/>
+    <component base="dotbelowcomb" xOffset="478" yOffset="-22"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

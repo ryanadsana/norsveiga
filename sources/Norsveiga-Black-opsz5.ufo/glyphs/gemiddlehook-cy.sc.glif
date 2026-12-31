@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gemiddlehook-cy.sc" format="2">
+  <advance width="1165"/>
+  <anchor x="594" y="1148" name="top"/>
+  <anchor x="594" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="178" y="0" type="line"/>
+      <point x="466" y="0" type="line"/>
+      <point x="466" y="1114" type="line"/>
+      <point x="178" y="1114" type="line"/>
+    </contour>
+    <contour>
+      <point x="208" y="846" type="line"/>
+      <point x="922" y="846" type="line"/>
+      <point x="922" y="1114" type="line"/>
+      <point x="208" y="1114" type="line"/>
+    </contour>
+    <contour>
+      <point x="208" y="424" type="qcurve"/>
+      <point x="465" y="403" type="line"/>
+      <point x="466" y="435"/>
+      <point x="499" y="488"/>
+      <point x="554" y="520"/>
+      <point x="588" y="520" type="qcurve" smooth="yes"/>
+      <point x="622" y="520"/>
+      <point x="677" y="488"/>
+      <point x="710" y="435"/>
+      <point x="710" y="403" type="qcurve" smooth="yes"/>
+      <point x="710" y="15" type="line"/>
+      <point x="710" y="-5"/>
+      <point x="698" y="-33"/>
+      <point x="673" y="-47"/>
+      <point x="639" y="-47"/>
+      <point x="612" y="-31"/>
+      <point x="606" y="-18" type="qcurve"/>
+      <point x="292" y="-152" type="line"/>
+      <point x="342" y="-233"/>
+      <point x="505" y="-313"/>
+      <point x="741" y="-317"/>
+      <point x="902" y="-234"/>
+      <point x="1010" y="-64"/>
+      <point x="1010" y="28" type="qcurve"/>
+      <point x="1010" y="431" type="line" smooth="yes"/>
+      <point x="1010" y="529"/>
+      <point x="897" y="701"/>
+      <point x="722" y="796"/>
+      <point x="605" y="796" type="qcurve" smooth="yes"/>
+      <point x="480" y="796"/>
+      <point x="287" y="706"/>
+      <point x="208" y="531"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

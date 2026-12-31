@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upsilondialytikaperispomeni.sc" format="2">
+  <advance width="785"/>
+  <anchor x="606" y="1750" name="top"/>
+  <anchor x="313" y="0" name="bottom"/>
+  <outline>
+    <component base="upsilon.sc"/>
+    <component base="dialytikaperispomenicomb" xOffset="314" yOffset="-11"/>
+  </outline>
+</glyph>

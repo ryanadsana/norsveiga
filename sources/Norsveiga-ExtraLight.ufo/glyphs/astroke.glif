@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="astroke" format="2">
+  <advance width="1073"/>
+  <unicode hex="2C65"/>
+  <anchor x="547" y="1080" name="top"/>
+  <anchor x="540" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="55" y="-15" type="line"/>
+      <point x="108" y="-52" type="line"/>
+      <point x="967" y="1013" type="line"/>
+      <point x="917" y="1053" type="line"/>
+    </contour>
+    <component base="a"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

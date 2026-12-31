@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="obarreddieresis-cy.sc" format="2">
+  <advance width="1404"/>
+  <anchor x="893" y="1657" name="top"/>
+  <anchor x="617" y="0" name="bottom"/>
+  <outline>
+    <component base="obarred-cy.sc"/>
+    <component base="dieresiscomb" xOffset="732" yOffset="134"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

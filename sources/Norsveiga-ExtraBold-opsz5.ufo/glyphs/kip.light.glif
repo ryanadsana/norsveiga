@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kip.light" format="2">
+  <advance width="1546"/>
+  <anchor x="773" y="0" name="bottom"/>
+  <anchor x="1148" y="64" name="ogonek"/>
+  <anchor x="773" y="1424" name="top"/>
+  <outline>
+    <contour>
+      <point x="277" y="0" type="line"/>
+      <point x="591" y="0" type="line"/>
+      <point x="591" y="327" type="line"/>
+      <point x="592" y="327" type="line"/>
+      <point x="757" y="550" type="line"/>
+      <point x="1087" y="0" type="line"/>
+      <point x="1452" y="0" type="line"/>
+      <point x="958" y="824" type="line"/>
+      <point x="1413" y="1440" type="line"/>
+      <point x="1015" y="1440" type="line"/>
+      <point x="592" y="867" type="line"/>
+      <point x="591" y="867" type="line"/>
+      <point x="591" y="1440" type="line"/>
+      <point x="277" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="87" y="708" type="line"/>
+      <point x="1460" y="708" type="line"/>
+      <point x="1460" y="901" type="line"/>
+      <point x="87" y="901" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

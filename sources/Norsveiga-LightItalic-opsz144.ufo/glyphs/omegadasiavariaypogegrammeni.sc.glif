@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omegadasiavariaypogegrammeni.sc" format="2">
+  <advance width="1230"/>
+  <anchor x="779" y="1532" name="top"/>
+  <anchor x="454" y="-406" name="bottom"/>
+  <outline>
+    <component base="omega.sc"/>
+    <component base="dasiavariacomb" xOffset="522" yOffset="-12"/>
+    <component base="ypogegrammenicomb" xOffset="511" yOffset="-55"/>
+  </outline>
+</glyph>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iishorttail-cy.sc" format="2">
+  <advance width="1259"/>
+  <anchor x="630" y="1387" name="top"/>
+  <anchor x="630" y="0" name="bottom"/>
+  <outline>
+    <component base="ii-cy.tail.sc"/>
+    <component base="brevecomb" xOffset="630" yOffset="115"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

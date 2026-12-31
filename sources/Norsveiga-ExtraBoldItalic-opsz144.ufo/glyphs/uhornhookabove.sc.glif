@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uhornhookabove.sc" format="2">
+  <advance width="1114"/>
+  <anchor x="749" y="1526" name="top"/>
+  <anchor x="477" y="0" name="bottom"/>
+  <anchor x="521" y="2" name="ogonek"/>
+  <anchor x="1110" y="1024" name="topright"/>
+  <anchor x="361" y="0" name="cedilla"/>
+  <outline>
+    <component base="uhorn.sc"/>
+    <component base="hookabovecomb" xOffset="577" yOffset="3"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="forkedparagraphos" format="2">
+  <advance width="1881"/>
+  <unicode hex="2E10"/>
+  <anchor x="941" y="1086" name="top"/>
+  <anchor x="941" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="534" y="0" type="line"/>
+      <point x="1675" y="0" type="line"/>
+      <point x="1675" y="168" type="line"/>
+      <point x="574" y="168" type="line"/>
+    </contour>
+    <contour>
+      <point x="659" y="22" type="line"/>
+      <point x="574" y="168" type="line"/>
+      <point x="206" y="-45" type="line"/>
+      <point x="291" y="-191" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Rinvertedbreve" format="2">
+  <advance width="1266"/>
+  <unicode hex="0212"/>
+  <anchor x="631" y="0" name="bottom"/>
+  <anchor x="988" y="0" name="ogonek"/>
+  <anchor x="593" y="1728" name="top"/>
+  <outline>
+    <component base="R"/>
+    <component base="breveinvertedcomb.case" xOffset="586" yOffset="5"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

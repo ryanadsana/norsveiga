@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="haOld-coptic" format="2">
+  <advance width="953"/>
+  <unicode hex="2CCF"/>
+  <anchor x="463" y="1041" name="top"/>
+  <anchor x="463" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="298" y="975" type="line"/>
+      <point x="298" y="860" type="line"/>
+      <point x="522" y="860" type="line"/>
+      <point x="621" y="860"/>
+      <point x="691" y="792" type="qcurve" smooth="yes"/>
+      <point x="762" y="723"/>
+      <point x="762" y="625" type="qcurve" smooth="yes"/>
+      <point x="762" y="528"/>
+      <point x="693" y="460" type="qcurve" smooth="yes"/>
+      <point x="621" y="390"/>
+      <point x="522" y="390" type="qcurve" smooth="yes"/>
+      <point x="483" y="390" type="line"/>
+      <point x="483" y="275" type="line"/>
+      <point x="522" y="275" type="line" smooth="yes"/>
+      <point x="675" y="275"/>
+      <point x="782" y="377" type="qcurve" smooth="yes"/>
+      <point x="890" y="480"/>
+      <point x="890" y="625" type="qcurve" smooth="yes"/>
+      <point x="890" y="770"/>
+      <point x="782" y="873" type="qcurve" smooth="yes"/>
+      <point x="675" y="975"/>
+      <point x="522" y="975" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="362" y="975" type="line"/>
+      <point x="233" y="975" type="line"/>
+      <point x="36" y="-391" type="line"/>
+      <point x="165" y="-391" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

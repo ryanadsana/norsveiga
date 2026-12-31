@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lretroflexhookandbelt" format="2">
+  <advance width="1108"/>
+  <unicode hex="A78E"/>
+  <anchor x="550" y="1137" name="top"/>
+  <anchor x="550" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="800" y="1550" type="line"/>
+      <point x="459" y="1550" type="line"/>
+      <point x="459" y="2" type="line" smooth="yes"/>
+      <point x="459" y="-154" type="line" smooth="yes"/>
+      <point x="459" y="-221"/>
+      <point x="509" y="-346"/>
+      <point x="595" y="-434"/>
+      <point x="718" y="-483"/>
+      <point x="799" y="-489" type="qcurve" smooth="yes"/>
+      <point x="853" y="-493"/>
+      <point x="953" y="-483"/>
+      <point x="1012" y="-468" type="qcurve"/>
+      <point x="971" y="-205" type="line"/>
+      <point x="938" y="-216"/>
+      <point x="876" y="-221"/>
+      <point x="833" y="-208"/>
+      <point x="806" y="-178"/>
+      <point x="800" y="-141"/>
+      <point x="800" y="-55" type="qcurve" smooth="yes"/>
+      <point x="800" y="95" type="line" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="630" y="833" type="line"/>
+      <point x="353" y="833" type="line" smooth="yes"/>
+      <point x="281" y="833"/>
+      <point x="163" y="763"/>
+      <point x="92" y="644"/>
+      <point x="92" y="572" type="qcurve" smooth="yes"/>
+      <point x="92" y="500"/>
+      <point x="163" y="381"/>
+      <point x="281" y="311"/>
+      <point x="353" y="311" type="qcurve" smooth="yes"/>
+      <point x="962" y="311" type="line"/>
+      <point x="962" y="516" type="line"/>
+      <point x="364" y="516" type="line" smooth="yes"/>
+      <point x="340" y="516"/>
+      <point x="308" y="549"/>
+      <point x="308" y="572" type="qcurve" smooth="yes"/>
+      <point x="308" y="595"/>
+      <point x="340" y="628"/>
+      <point x="364" y="628" type="qcurve" smooth="yes"/>
+      <point x="630" y="628" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

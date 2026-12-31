@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="emacrongrave.sc" format="2">
+  <advance width="863"/>
+  <anchor x="441" y="1665" name="top"/>
+  <anchor x="439" y="0" name="bottom"/>
+  <anchor x="628" y="0" name="ogonek"/>
+  <anchor x="439" y="0" name="cedilla"/>
+  <outline>
+    <component base="e.sc"/>
+    <component base="macroncomb" xOffset="449" yOffset="-5"/>
+    <component base="gravecomb" xOffset="447" yOffset="333"/>
+  </outline>
+</glyph>

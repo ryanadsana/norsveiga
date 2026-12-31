@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="pe-cy" format="2">
+  <advance width="1147"/>
+  <unicode hex="043F"/>
+  <anchor x="662" y="1047" name="top"/>
+  <anchor x="487" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="56" y="0" type="line"/>
+      <point x="232" y="0" type="line"/>
+      <point x="397" y="988" type="line"/>
+      <point x="221" y="988" type="line"/>
+    </contour>
+    <contour>
+      <point x="745" y="0" type="line"/>
+      <point x="920" y="0" type="line"/>
+      <point x="1084" y="988" type="line"/>
+      <point x="910" y="988" type="line"/>
+    </contour>
+    <contour>
+      <point x="195" y="828" type="line"/>
+      <point x="1058" y="828" type="line"/>
+      <point x="1084" y="988" type="line"/>
+      <point x="221" y="988" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

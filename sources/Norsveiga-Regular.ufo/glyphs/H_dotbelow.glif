@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Hdotbelow" format="2">
+  <advance width="1494"/>
+  <unicode hex="1E24"/>
+  <anchor x="747" y="-303" name="bottom"/>
+  <anchor x="780" y="-16" name="ogonek"/>
+  <anchor x="747" y="1440" name="top"/>
+  <outline>
+    <component base="H"/>
+    <component base="dotbelowcomb" xOffset="747" yOffset="-22"/>
+  </outline>
+</glyph>

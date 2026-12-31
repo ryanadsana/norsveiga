@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="eta" format="2">
+  <advance width="1297"/>
+  <unicode hex="03B7"/>
+  <anchor x="655" y="1056" name="top"/>
+  <anchor x="642" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="129" y="0" type="line"/>
+      <point x="483" y="0" type="line"/>
+      <point x="483" y="576" type="line" smooth="yes"/>
+      <point x="483" y="669"/>
+      <point x="567" y="771"/>
+      <point x="644" y="771" type="qcurve" smooth="yes"/>
+      <point x="726" y="771"/>
+      <point x="830" y="668"/>
+      <point x="830" y="578" type="qcurve" smooth="yes"/>
+      <point x="830" y="-460" type="line"/>
+      <point x="1181" y="-460" type="line"/>
+      <point x="1181" y="661" type="line" smooth="yes"/>
+      <point x="1181" y="769"/>
+      <point x="1071" y="953"/>
+      <point x="885" y="1062"/>
+      <point x="783" y="1062" type="qcurve" smooth="yes"/>
+      <point x="719" y="1062"/>
+      <point x="598" y="1017"/>
+      <point x="510" y="950"/>
+      <point x="476" y="903" type="qcurve"/>
+      <point x="476" y="917" type="line"/>
+      <point x="476" y="1036" type="line"/>
+      <point x="129" y="1036" type="line"/>
+    </contour>
+  </outline>
+</glyph>

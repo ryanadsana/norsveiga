@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brevecomb_tildecomb.case" format="2">
+  <anchor x="-14" y="1406" name="_top"/>
+  <anchor x="-18" y="1964" name="top"/>
+  <outline>
+    <component base="brevecomb.case" xOffset="-14"/>
+    <component base="tildecomb.case" xOffset="-10" yOffset="325"/>
+  </outline>
+</glyph>

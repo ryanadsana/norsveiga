@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gestroke-cy" format="2">
+  <advance width="827"/>
+  <unicode hex="0493"/>
+  <anchor x="481" y="1056" name="top"/>
+  <anchor x="304" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="52" y="0" type="line"/>
+      <point x="334" y="0" type="line"/>
+      <point x="504" y="1017" type="line"/>
+      <point x="221" y="1017" type="line"/>
+    </contour>
+    <contour>
+      <point x="177" y="750" type="line"/>
+      <point x="837" y="750" type="line"/>
+      <point x="881" y="1017" type="line"/>
+      <point x="221" y="1017" type="line"/>
+    </contour>
+    <contour>
+      <point x="-37" y="407" type="line"/>
+      <point x="558" y="407" type="line"/>
+      <point x="588" y="590" type="line"/>
+      <point x="-6" y="590" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

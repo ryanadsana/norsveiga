@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upsilondasiavaria" format="2">
+  <advance width="1274"/>
+  <unicode hex="1F53"/>
+  <anchor x="806" y="1530" name="top"/>
+  <anchor x="550" y="0" name="bottom"/>
+  <outline>
+    <component base="upsilon"/>
+    <component base="dasiavariacomb" xOffset="551" yOffset="-9"/>
+  </outline>
+</glyph>

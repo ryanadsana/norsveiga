@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hturnedfishhook" format="2">
+  <advance width="1457"/>
+  <unicode hex="02AE"/>
+  <anchor x="761" y="1062" name="top"/>
+  <anchor x="583" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="298" y="663" type="qcurve" smooth="yes"/>
+      <point x="258" y="427" type="line" smooth="yes"/>
+      <point x="239" y="309"/>
+      <point x="324" y="97"/>
+      <point x="502" y="-27"/>
+      <point x="614" y="-27" type="qcurve" smooth="yes"/>
+      <point x="697" y="-27"/>
+      <point x="845" y="41"/>
+      <point x="900" y="105" type="qcurve"/>
+      <point x="900" y="105" type="line"/>
+      <point x="806" y="-460" type="line"/>
+      <point x="1160" y="-460" type="line"/>
+      <point x="1411" y="1036" type="line"/>
+      <point x="1058" y="1036" type="line"/>
+      <point x="957" y="432" type="line"/>
+      <point x="949" y="384"/>
+      <point x="898" y="307"/>
+      <point x="822" y="264"/>
+      <point x="779" y="264" type="qcurve" smooth="yes"/>
+      <point x="730" y="264"/>
+      <point x="653" y="320"/>
+      <point x="611" y="420"/>
+      <point x="620" y="478" type="qcurve" smooth="yes"/>
+      <point x="660" y="718" type="line"/>
+      <point x="676" y="809"/>
+      <point x="583" y="968"/>
+      <point x="419" y="1054"/>
+      <point x="289" y="1054" type="qcurve" smooth="yes"/>
+      <point x="170" y="1054"/>
+      <point x="99" y="1043" type="qcurve"/>
+      <point x="51" y="755" type="line"/>
+      <point x="100" y="770"/>
+      <point x="165" y="770" type="qcurve" smooth="yes"/>
+      <point x="218" y="770"/>
+      <point x="272" y="749"/>
+      <point x="303" y="694"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

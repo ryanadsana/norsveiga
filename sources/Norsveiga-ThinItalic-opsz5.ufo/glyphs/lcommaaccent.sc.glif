@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lcommaaccent.sc" format="2">
+  <advance width="902"/>
+  <anchor x="574" y="1115" name="top"/>
+  <anchor x="320" y="-413" name="bottom"/>
+  <anchor x="400" y="-3" name="cedilla"/>
+  <anchor x="518" y="550" name="center"/>
+  <anchor x="662" y="0" name="ogonek"/>
+  <anchor x="553" y="1039" name="topright"/>
+  <outline>
+    <component base="l.sc"/>
+    <component base="commaaccentcomb" xOffset="474" yOffset="-60"/>
+  </outline>
+</glyph>

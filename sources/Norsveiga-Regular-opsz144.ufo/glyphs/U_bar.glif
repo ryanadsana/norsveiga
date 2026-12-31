@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ubar" format="2">
+  <advance width="1411"/>
+  <unicode hex="0244"/>
+  <anchor x="706" y="1440" name="top"/>
+  <anchor x="706" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="704" y="-26" type="qcurve" smooth="yes"/>
+      <point x="879" y="-26"/>
+      <point x="1139" y="118"/>
+      <point x="1276" y="375"/>
+      <point x="1276" y="548" type="qcurve" smooth="yes"/>
+      <point x="1276" y="1440" type="line"/>
+      <point x="1097" y="1440" type="line"/>
+      <point x="1097" y="555" type="line" smooth="yes"/>
+      <point x="1097" y="360"/>
+      <point x="890" y="139"/>
+      <point x="703" y="139" type="qcurve" smooth="yes"/>
+      <point x="518" y="139"/>
+      <point x="314" y="362"/>
+      <point x="314" y="561" type="qcurve" smooth="yes"/>
+      <point x="314" y="1440" type="line"/>
+      <point x="136" y="1440" type="line"/>
+      <point x="136" y="534" type="line" smooth="yes"/>
+      <point x="136" y="369"/>
+      <point x="277" y="114"/>
+      <point x="529" y="-26"/>
+    </contour>
+    <contour>
+      <point x="56" y="664" type="line"/>
+      <point x="1356" y="664" type="line"/>
+      <point x="1356" y="801" type="line"/>
+      <point x="56" y="801" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

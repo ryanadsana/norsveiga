@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iotatonos.sc" format="2">
+  <advance width="512"/>
+  <anchor x="404" y="1399" name="top"/>
+  <anchor x="171" y="0" name="bottom"/>
+  <anchor x="114" y="0" name="ogonek"/>
+  <outline>
+    <component base="iota.sc"/>
+    <component base="acutecomb" xOffset="268" yOffset="117"/>
+  </outline>
+</glyph>

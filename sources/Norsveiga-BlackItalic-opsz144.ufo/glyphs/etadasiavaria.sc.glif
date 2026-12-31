@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="etadasiavaria.sc" format="2">
+  <advance width="1168"/>
+  <anchor x="765" y="1623" name="top"/>
+  <anchor x="494" y="0" name="bottom"/>
+  <anchor x="519" y="-12" name="ogonek"/>
+  <outline>
+    <component base="eta.sc"/>
+    <component base="dasiavariacomb" xOffset="494" yOffset="7"/>
+  </outline>
+</glyph>

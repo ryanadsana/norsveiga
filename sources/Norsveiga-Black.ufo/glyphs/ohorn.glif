@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ohorn" format="2">
+  <advance width="1346"/>
+  <unicode hex="01A1"/>
+  <anchor x="664" y="0" name="bottom"/>
+  <anchor x="694" y="0" name="cedilla"/>
+  <anchor x="648" y="505" name="center"/>
+  <anchor x="695" y="0" name="ogonek"/>
+  <anchor x="679" y="1099" name="top"/>
+  <anchor x="1087" y="1031" name="topright"/>
+  <outline>
+    <component base="o"/>
+    <component base="horncomb" xOffset="637"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ystroke" format="2">
+  <advance width="1273"/>
+  <unicode hex="024E"/>
+  <anchor x="636" y="1423" name="top"/>
+  <anchor x="636" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="475" y="0" type="line"/>
+      <point x="794" y="0" type="line"/>
+      <point x="794" y="570" type="line"/>
+      <point x="1285" y="1440" type="line"/>
+      <point x="939" y="1440" type="line"/>
+      <point x="646" y="878" type="line"/>
+      <point x="336" y="1440" type="line"/>
+      <point x="-14" y="1440" type="line"/>
+      <point x="475" y="570" type="line"/>
+    </contour>
+    <contour>
+      <point x="63" y="1040" type="line"/>
+      <point x="1210" y="1040" type="line"/>
+      <point x="1210" y="1228" type="line"/>
+      <point x="63" y="1228" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

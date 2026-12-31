@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="OouOld-coptic" format="2">
+  <advance width="2005"/>
+  <unicode hex="2CBE"/>
+  <anchor x="1210" y="1416" name="top"/>
+  <anchor x="974" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="66" y="0" type="line"/>
+      <point x="431" y="0" type="line"/>
+      <point x="671" y="1440" type="line"/>
+      <point x="306" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="676" y="0" type="line"/>
+      <point x="1041" y="0" type="line"/>
+      <point x="1281" y="1440" type="line"/>
+      <point x="916" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="1286" y="0" type="line"/>
+      <point x="1650" y="0" type="line"/>
+      <point x="1890" y="1440" type="line"/>
+      <point x="1526" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="160" y="563" type="line"/>
+      <point x="1975" y="563" type="line"/>
+      <point x="2034" y="922" type="line"/>
+      <point x="220" y="922" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

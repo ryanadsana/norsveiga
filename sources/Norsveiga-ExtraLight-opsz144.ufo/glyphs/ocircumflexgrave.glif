@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ocircumflexgrave" format="2">
+  <advance width="1124"/>
+  <unicode hex="1ED3"/>
+  <anchor x="560" y="0" name="bottom"/>
+  <anchor x="580" y="0" name="cedilla"/>
+  <anchor x="571" y="499" name="center"/>
+  <anchor x="581" y="0" name="ogonek"/>
+  <anchor x="789" y="1521" name="top"/>
+  <anchor x="881" y="991" name="topright"/>
+  <outline>
+    <component base="o"/>
+    <component base="circumflexcomb" xOffset="552" yOffset="-9"/>
+    <component base="gravecomb" xOffset="786" yOffset="181"/>
+  </outline>
+</glyph>

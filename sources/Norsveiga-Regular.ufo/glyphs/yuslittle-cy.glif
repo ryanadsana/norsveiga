@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="yuslittle-cy" format="2">
+  <advance width="1006"/>
+  <unicode hex="0467"/>
+  <anchor x="503" y="1086" name="top"/>
+  <anchor x="503" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="-19" y="0" type="line"/>
+      <point x="166" y="0" type="line"/>
+      <point x="343" y="378" type="line"/>
+      <point x="360" y="421" type="line"/>
+      <point x="503" y="732" type="line"/>
+      <point x="645" y="421" type="line"/>
+      <point x="663" y="378" type="line"/>
+      <point x="840" y="0" type="line"/>
+      <point x="1025" y="0" type="line"/>
+      <point x="503" y="1066" type="line"/>
+    </contour>
+    <contour>
+      <point x="264" y="327" type="line"/>
+      <point x="742" y="327" type="line"/>
+      <point x="742" y="472" type="line"/>
+      <point x="264" y="472" type="line"/>
+    </contour>
+    <contour>
+      <point x="416" y="0" type="line"/>
+      <point x="590" y="0" type="line"/>
+      <point x="590" y="400" type="line"/>
+      <point x="416" y="400" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

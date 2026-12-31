@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Vdotbelow" format="2">
+  <advance width="1218"/>
+  <unicode hex="1E7E"/>
+  <anchor x="603" y="-192" name="bottom"/>
+  <anchor x="682" y="0" name="ogonek"/>
+  <anchor x="609" y="1453" name="top"/>
+  <outline>
+    <component base="V"/>
+    <component base="dotbelowcomb" xOffset="609" yOffset="-12"/>
+  </outline>
+</glyph>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ddotbelow.sc" format="2">
+  <advance width="1292"/>
+  <anchor x="675" y="1130" name="top"/>
+  <anchor x="679" y="-383" name="bottom"/>
+  <anchor x="584" y="543" name="center"/>
+  <outline>
+    <component base="d.sc"/>
+    <component base="dotbelowcomb" xOffset="675" yOffset="-60"/>
+  </outline>
+</glyph>

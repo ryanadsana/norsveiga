@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="thetamod" format="2">
+  <advance width="993"/>
+  <unicode hex="1DBF"/>
+  <outline>
+    <contour>
+      <point x="497" y="534" type="qcurve" smooth="yes"/>
+      <point x="622" y="534"/>
+      <point x="808" y="660"/>
+      <point x="909" y="890"/>
+      <point x="909" y="1042" type="qcurve" smooth="yes"/>
+      <point x="909" y="1150" type="line" smooth="yes"/>
+      <point x="909" y="1304"/>
+      <point x="808" y="1533"/>
+      <point x="623" y="1660"/>
+      <point x="498" y="1660" type="qcurve" smooth="yes"/>
+      <point x="372" y="1660"/>
+      <point x="186" y="1533"/>
+      <point x="83" y="1303"/>
+      <point x="83" y="1150" type="qcurve" smooth="yes"/>
+      <point x="83" y="1043" type="line" smooth="yes"/>
+      <point x="83" y="891"/>
+      <point x="186" y="661"/>
+      <point x="372" y="534"/>
+    </contour>
+    <contour>
+      <point x="497" y="764" type="qcurve" smooth="yes"/>
+      <point x="440" y="764"/>
+      <point x="354" y="831"/>
+      <point x="306" y="957"/>
+      <point x="306" y="1041" type="qcurve" smooth="yes"/>
+      <point x="306" y="1152" type="line" smooth="yes"/>
+      <point x="306" y="1235"/>
+      <point x="354" y="1361"/>
+      <point x="440" y="1428"/>
+      <point x="497" y="1428" type="qcurve" smooth="yes"/>
+      <point x="554" y="1428"/>
+      <point x="639" y="1361"/>
+      <point x="687" y="1236"/>
+      <point x="687" y="1152" type="qcurve" smooth="yes"/>
+      <point x="687" y="1040" type="line" smooth="yes"/>
+      <point x="687" y="957"/>
+      <point x="639" y="831"/>
+      <point x="554" y="764"/>
+    </contour>
+    <contour>
+      <point x="280" y="998" type="line"/>
+      <point x="713" y="998" type="line"/>
+      <point x="713" y="1194" type="line"/>
+      <point x="280" y="1194" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

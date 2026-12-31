@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gcircumflex.sc" format="2">
+  <advance width="1185"/>
+  <anchor x="580" y="1481" name="top"/>
+  <anchor x="594" y="0" name="bottom"/>
+  <anchor x="801" y="12" name="ogonek"/>
+  <outline>
+    <component base="g.sc"/>
+    <component base="circumflexcomb" xOffset="585" yOffset="58"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Astroke" format="2">
+  <advance width="1349"/>
+  <unicode hex="023A"/>
+  <anchor x="830" y="1437" name="top"/>
+  <anchor x="590" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="-264" y="-100" type="line"/>
+      <point x="-174" y="-200" type="line"/>
+      <point x="1286" y="1130" type="line"/>
+      <point x="1196" y="1230" type="line"/>
+    </contour>
+    <contour>
+      <point x="-107" y="0" type="line"/>
+      <point x="139" y="0" type="line"/>
+      <point x="391" y="418" type="line"/>
+      <point x="413" y="459" type="line"/>
+      <point x="776" y="1064" type="line"/>
+      <point x="935" y="457" type="line"/>
+      <point x="944" y="417" type="line"/>
+      <point x="1058" y="0" type="line"/>
+      <point x="1283" y="0" type="line"/>
+      <point x="837" y="1492" type="line"/>
+    </contour>
+    <contour>
+      <point x="247" y="374" type="line"/>
+      <point x="1039" y="374" type="line"/>
+      <point x="1071" y="569" type="line"/>
+      <point x="279" y="569" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

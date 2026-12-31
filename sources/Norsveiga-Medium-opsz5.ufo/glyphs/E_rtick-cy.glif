@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ertick-cy" format="2">
+  <advance width="1336"/>
+  <unicode hex="048E"/>
+  <anchor x="716" y="1436" name="top"/>
+  <anchor x="716" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="228" y="0" type="line"/>
+      <point x="441" y="0" type="line"/>
+      <point x="441" y="532" type="line"/>
+      <point x="686" y="532" type="line" smooth="yes"/>
+      <point x="836" y="532"/>
+      <point x="1065" y="650"/>
+      <point x="1192" y="856"/>
+      <point x="1192" y="987" type="qcurve" smooth="yes"/>
+      <point x="1192" y="1117"/>
+      <point x="1065" y="1323"/>
+      <point x="836" y="1440"/>
+      <point x="686" y="1440" type="qcurve" smooth="yes"/>
+      <point x="228" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="441" y="731" type="line"/>
+      <point x="441" y="1240" type="line"/>
+      <point x="669" y="1240" type="line" smooth="yes"/>
+      <point x="763" y="1240"/>
+      <point x="902" y="1179"/>
+      <point x="976" y="1065"/>
+      <point x="976" y="986" type="qcurve" smooth="yes"/>
+      <point x="976" y="907"/>
+      <point x="902" y="793"/>
+      <point x="763" y="731"/>
+      <point x="669" y="731" type="qcurve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="991" y="441" type="line"/>
+      <point x="1192" y="441" type="line"/>
+      <point x="863" y="889" type="line"/>
+      <point x="662" y="889" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

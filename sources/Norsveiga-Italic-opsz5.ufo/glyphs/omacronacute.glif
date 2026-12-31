@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omacronacute" format="2">
+  <advance width="1337"/>
+  <unicode hex="1E53"/>
+  <anchor x="580" y="0" name="bottom"/>
+  <anchor x="637" y="0" name="cedilla"/>
+  <anchor x="669" y="533" name="center"/>
+  <anchor x="638" y="0" name="ogonek"/>
+  <anchor x="872" y="1739" name="top"/>
+  <anchor x="1072" y="1068" name="topright"/>
+  <outline>
+    <component base="o"/>
+    <component base="macroncomb" xOffset="692" yOffset="118"/>
+    <component base="acutecomb" xOffset="738" yOffset="458"/>
+  </outline>
+</glyph>

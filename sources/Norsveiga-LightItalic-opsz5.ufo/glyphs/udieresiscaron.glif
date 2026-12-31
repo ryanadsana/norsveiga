@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="udieresiscaron" format="2">
+  <advance width="1266"/>
+  <unicode hex="01DA"/>
+  <anchor x="527" y="0" name="bottom"/>
+  <anchor x="819" y="0" name="ogonek"/>
+  <anchor x="887" y="2077" name="top"/>
+  <anchor x="1144" y="1068" name="topright"/>
+  <anchor x="540" y="0" name="cedilla"/>
+  <outline>
+    <component base="u"/>
+    <component base="dieresiscomb" xOffset="647" yOffset="117"/>
+    <component base="caroncomb" xOffset="743" yOffset="715"/>
+  </outline>
+</glyph>

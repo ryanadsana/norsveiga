@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hdieresis" format="2">
+  <advance width="1433"/>
+  <unicode hex="1E27"/>
+  <anchor x="648" y="0" name="bottom"/>
+  <anchor x="985" y="0" name="ogonek"/>
+  <anchor x="629" y="2098" name="top"/>
+  <outline>
+    <component base="h"/>
+    <component base="dieresiscomb" xOffset="472" yOffset="571"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

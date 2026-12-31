@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lambdastroke-latin.sc" format="2">
+  <advance width="1066"/>
+  <anchor x="630" y="1118" name="top"/>
+  <anchor x="442" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="-50" y="0" type="line"/>
+      <point x="62" y="0" type="line"/>
+      <point x="592" y="862" type="line"/>
+      <point x="842" y="0" type="line"/>
+      <point x="949" y="0" type="line"/>
+      <point x="617" y="1083" type="line"/>
+    </contour>
+    <contour>
+      <point x="172" y="431" type="line"/>
+      <point x="559" y="621" type="line"/>
+      <point x="533" y="693" type="line"/>
+      <point x="145" y="503" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

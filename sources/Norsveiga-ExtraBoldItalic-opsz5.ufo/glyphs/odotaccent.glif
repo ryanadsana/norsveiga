@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="odotaccent" format="2">
+  <advance width="1429"/>
+  <unicode hex="022F"/>
+  <anchor x="623" y="0" name="bottom"/>
+  <anchor x="686" y="0" name="cedilla"/>
+  <anchor x="694" y="526" name="center"/>
+  <anchor x="687" y="0" name="ogonek"/>
+  <anchor x="872" y="1522" name="top"/>
+  <anchor x="1156" y="1068" name="topright"/>
+  <outline>
+    <component base="o"/>
+    <component base="dotaccentcomb" xOffset="733" yOffset="136"/>
+  </outline>
+</glyph>

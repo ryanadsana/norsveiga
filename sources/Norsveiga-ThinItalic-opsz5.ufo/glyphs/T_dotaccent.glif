@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tdotaccent" format="2">
+  <advance width="1283"/>
+  <unicode hex="1E6A"/>
+  <anchor x="557" y="0" name="bottom"/>
+  <anchor x="537" y="-5" name="cedilla"/>
+  <anchor x="667" y="666" name="center"/>
+  <anchor x="628" y="0" name="ogonek"/>
+  <anchor x="821" y="1572" name="top"/>
+  <outline>
+    <component base="T"/>
+    <component base="dotaccentcomb.case" xOffset="650" yOffset="47"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

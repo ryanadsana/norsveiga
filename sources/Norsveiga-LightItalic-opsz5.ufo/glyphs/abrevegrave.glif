@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="abrevegrave" format="2">
+  <advance width="1219"/>
+  <unicode hex="1EB1"/>
+  <anchor x="486" y="0" name="bottom"/>
+  <anchor x="773" y="0" name="ogonek"/>
+  <anchor x="784" y="1725" name="top"/>
+  <anchor x="496" y="0" name="cedilla"/>
+  <outline>
+    <component base="a"/>
+    <component base="brevecomb" xOffset="605" yOffset="117"/>
+    <component base="gravecomb" xOffset="656" yOffset="436"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

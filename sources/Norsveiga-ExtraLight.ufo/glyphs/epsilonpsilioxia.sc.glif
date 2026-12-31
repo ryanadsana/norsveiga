@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="epsilonpsilioxia.sc" format="2">
+  <advance width="840"/>
+  <anchor x="430" y="1573" name="top"/>
+  <anchor x="430" y="0" name="bottom"/>
+  <anchor x="609" y="0" name="ogonek"/>
+  <anchor x="477" y="-3" name="cedilla"/>
+  <outline>
+    <component base="epsilon.sc"/>
+    <component base="psilioxiacomb" xOffset="430" yOffset="55"/>
+  </outline>
+</glyph>

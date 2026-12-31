@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ocircumflexdotbelow" format="2">
+  <advance width="1282"/>
+  <unicode hex="1ED9"/>
+  <anchor x="635" y="-232" name="bottom"/>
+  <anchor x="659" y="0" name="cedilla"/>
+  <anchor x="648" y="538" name="center"/>
+  <anchor x="660" y="0" name="ogonek"/>
+  <anchor x="630" y="1513" name="top"/>
+  <anchor x="965" y="1068" name="topright"/>
+  <outline>
+    <component base="o"/>
+    <component base="dotbelowcomb" xOffset="639" yOffset="-60"/>
+    <component base="circumflexcomb" xOffset="632" yOffset="118"/>
+  </outline>
+</glyph>

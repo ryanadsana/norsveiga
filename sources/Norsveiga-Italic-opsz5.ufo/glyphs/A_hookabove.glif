@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ahookabove" format="2">
+  <advance width="1448"/>
+  <unicode hex="1EA2"/>
+  <anchor x="631" y="0" name="bottom"/>
+  <anchor x="1181" y="0" name="ogonek"/>
+  <anchor x="934" y="1802" name="top"/>
+  <anchor x="703" y="0" name="cedilla"/>
+  <outline>
+    <component base="A"/>
+    <component base="hookabovecomb.case" xOffset="729" yOffset="43"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

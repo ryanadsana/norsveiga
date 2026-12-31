@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tcaron.sc" format="2">
+  <advance width="1069"/>
+  <anchor x="695" y="1480" name="top"/>
+  <anchor x="448" y="0" name="bottom"/>
+  <anchor x="446" y="0" name="cedilla"/>
+  <anchor x="521" y="494" name="center"/>
+  <anchor x="497" y="0" name="ogonek"/>
+  <outline>
+    <component base="t.sc"/>
+    <component base="caroncomb" xOffset="547" yOffset="118"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

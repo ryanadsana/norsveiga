@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zcircumflex.sc" format="2">
+  <advance width="932"/>
+  <anchor x="455" y="1441" name="top"/>
+  <anchor x="469" y="0" name="bottom"/>
+  <anchor x="475" y="481" name="center"/>
+  <outline>
+    <component base="z.sc"/>
+    <component base="circumflexcomb" xOffset="460" yOffset="-8"/>
+  </outline>
+</glyph>

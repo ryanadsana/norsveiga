@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="carriagereturn" format="2">
+  <advance width="1684"/>
+  <unicode hex="21B5"/>
+  <anchor x="842" y="1430" name="top"/>
+  <anchor x="842" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="1598" y="1440" type="line"/>
+      <point x="1334" y="1440" type="line"/>
+      <point x="1334" y="564" type="line"/>
+      <point x="389" y="564" type="line"/>
+      <point x="389" y="300" type="line"/>
+      <point x="1598" y="300" type="line"/>
+    </contour>
+    <contour>
+      <point x="395" y="432" type="line"/>
+      <point x="395" y="432" type="line"/>
+      <point x="805" y="793" type="line"/>
+      <point x="646" y="975" type="line"/>
+      <point x="86" y="432" type="line"/>
+      <point x="644" y="-118" type="line"/>
+      <point x="805" y="61" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

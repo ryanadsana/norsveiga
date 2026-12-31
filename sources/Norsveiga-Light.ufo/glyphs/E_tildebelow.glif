@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Etildebelow" format="2">
+  <advance width="1135"/>
+  <unicode hex="1E1A"/>
+  <anchor x="620" y="-332" name="bottom"/>
+  <anchor x="824" y="0" name="ogonek"/>
+  <anchor x="601" y="1446" name="top"/>
+  <anchor x="620" y="0" name="cedilla"/>
+  <outline>
+    <component base="E"/>
+    <component base="tildebelowcomb" xOffset="612" yOffset="-22"/>
+  </outline>
+</glyph>

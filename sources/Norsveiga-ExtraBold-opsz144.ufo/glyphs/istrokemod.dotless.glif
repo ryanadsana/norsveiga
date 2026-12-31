@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="istrokemod.dotless" format="2">
+  <advance width="563"/>
+  <anchor x="269" y="1330" name="top"/>
+  <outline>
+    <contour>
+      <point x="164" y="552" type="line"/>
+      <point x="398" y="552" type="line"/>
+      <point x="398" y="1301" type="line"/>
+      <point x="164" y="1301" type="line"/>
+    </contour>
+    <contour>
+      <point x="-16" y="842" type="line"/>
+      <point x="579" y="842" type="line"/>
+      <point x="579" y="1012" type="line"/>
+      <point x="-16" y="1012" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

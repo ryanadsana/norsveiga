@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omegatitlo-cy" format="2">
+  <advance width="2009"/>
+  <unicode hex="047D"/>
+  <anchor x="1000" y="2119" name="top"/>
+  <anchor x="1004" y="0" name="bottom"/>
+  <outline>
+    <component base="omegaBroad-cy"/>
+    <component base="commaabovecomb" xOffset="1004" yOffset="133"/>
+    <component base="tildecomb" xOffset="996" yOffset="670"/>
+  </outline>
+</glyph>

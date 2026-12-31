@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="guarani" format="2">
+  <advance width="1582"/>
+  <unicode hex="20B2"/>
+  <anchor x="702" y="0" name="bottom"/>
+  <anchor x="941" y="1426" name="top"/>
+  <outline>
+    <contour>
+      <point x="580" y="-144" type="line"/>
+      <point x="756" y="-144" type="line"/>
+      <point x="1052" y="1626" type="line"/>
+      <point x="876" y="1626" type="line"/>
+    </contour>
+    <component base="G"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="franc" format="2">
+  <advance width="1286"/>
+  <unicode hex="20A3"/>
+  <anchor x="661" y="1446" name="top"/>
+  <anchor x="661" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="349" y="0" type="line"/>
+      <point x="479" y="0" type="line"/>
+      <point x="479" y="660" type="line"/>
+      <point x="1147" y="660" type="line"/>
+      <point x="1147" y="780" type="line"/>
+      <point x="479" y="780" type="line"/>
+      <point x="479" y="1321" type="line"/>
+      <point x="1161" y="1321" type="line"/>
+      <point x="1161" y="1440" type="line"/>
+      <point x="349" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="161" y="315" type="line"/>
+      <point x="664" y="315" type="line"/>
+      <point x="664" y="434" type="line"/>
+      <point x="161" y="434" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

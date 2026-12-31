@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Odblgrave" format="2">
+  <advance width="1598"/>
+  <unicode hex="020C"/>
+  <anchor x="801" y="0" name="bottom"/>
+  <anchor x="819" y="0" name="cedilla"/>
+  <anchor x="799" y="720" name="center"/>
+  <anchor x="828" y="0" name="ogonek"/>
+  <anchor x="801" y="1674" name="top"/>
+  <anchor x="1221" y="1440" name="topright"/>
+  <outline>
+    <component base="O"/>
+    <component base="dblgravecomb.case" xOffset="804" yOffset="-9"/>
+  </outline>
+</glyph>

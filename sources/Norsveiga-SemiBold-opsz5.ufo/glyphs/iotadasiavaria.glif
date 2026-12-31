@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iotadasiavaria" format="2">
+  <advance width="906"/>
+  <unicode hex="1F33"/>
+  <anchor x="502" y="1638" name="top"/>
+  <anchor x="502" y="0" name="bottom"/>
+  <outline>
+    <component base="iota"/>
+    <component base="dasiavariacomb" xOffset="502" yOffset="125"/>
+  </outline>
+</glyph>

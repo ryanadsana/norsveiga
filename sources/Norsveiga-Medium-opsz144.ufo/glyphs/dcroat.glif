@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dcroat" format="2">
+  <advance width="1287"/>
+  <unicode hex="0111"/>
+  <anchor x="600" y="0" name="bottom"/>
+  <anchor x="609" y="494" name="center"/>
+  <anchor x="600" y="1047" name="top"/>
+  <anchor x="1291" y="1550" name="topright"/>
+  <outline>
+    <contour>
+      <point x="688" y="1127" type="line"/>
+      <point x="1303" y="1127" type="line"/>
+      <point x="1303" y="1286" type="line"/>
+      <point x="688" y="1286" type="line"/>
+    </contour>
+    <contour>
+      <point x="582" y="-27" type="qcurve" smooth="yes"/>
+      <point x="665" y="-27"/>
+      <point x="802" y="26"/>
+      <point x="910" y="124"/>
+      <point x="952" y="204" type="qcurve"/>
+      <point x="952" y="178" type="line"/>
+      <point x="952" y="0" type="line"/>
+      <point x="1149" y="0" type="line"/>
+      <point x="1149" y="1550" type="line"/>
+      <point x="944" y="1550" type="line"/>
+      <point x="944" y="821" type="line"/>
+      <point x="944" y="794" type="line"/>
+      <point x="890" y="904"/>
+      <point x="702" y="1025"/>
+      <point x="580" y="1025" type="qcurve" smooth="yes"/>
+      <point x="475" y="1025"/>
+      <point x="286" y="945"/>
+      <point x="141" y="800"/>
+      <point x="66" y="610"/>
+      <point x="66" y="498" type="qcurve" smooth="yes"/>
+      <point x="66" y="386"/>
+      <point x="142" y="195"/>
+      <point x="286" y="50"/>
+      <point x="474" y="-27"/>
+    </contour>
+    <contour>
+      <point x="614" y="156" type="qcurve" smooth="yes"/>
+      <point x="512" y="156"/>
+      <point x="356" y="247"/>
+      <point x="272" y="401"/>
+      <point x="272" y="499" type="qcurve" smooth="yes"/>
+      <point x="272" y="598"/>
+      <point x="357" y="753"/>
+      <point x="515" y="842"/>
+      <point x="617" y="842" type="qcurve" smooth="yes"/>
+      <point x="716" y="842"/>
+      <point x="864" y="755"/>
+      <point x="945" y="597"/>
+      <point x="945" y="498" type="qcurve" smooth="yes"/>
+      <point x="945" y="402"/>
+      <point x="862" y="246"/>
+      <point x="713" y="156"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

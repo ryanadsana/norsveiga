@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hbrevebelow.sc" format="2">
+  <advance width="1215"/>
+  <anchor x="608" y="1115" name="top"/>
+  <anchor x="608" y="0" name="bottom"/>
+  <anchor x="631" y="-11" name="ogonek"/>
+  <outline>
+    <component base="h.sc"/>
+    <component base="brevebelowcomb" xOffset="608" yOffset="-60"/>
+  </outline>
+</glyph>

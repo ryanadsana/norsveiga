@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tdieresis.sc" format="2">
+  <advance width="980"/>
+  <anchor x="490" y="1553" name="top"/>
+  <anchor x="490" y="0" name="bottom"/>
+  <anchor x="498" y="3" name="cedilla"/>
+  <anchor x="476" y="467" name="center"/>
+  <anchor x="539" y="0" name="ogonek"/>
+  <outline>
+    <component base="t.sc"/>
+    <component base="dieresiscomb" xOffset="492" yOffset="-5"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

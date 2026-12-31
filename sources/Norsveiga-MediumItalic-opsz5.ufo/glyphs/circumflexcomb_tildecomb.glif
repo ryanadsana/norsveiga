@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="circumflexcomb_tildecomb" format="2">
+  <anchor x="70" y="1008" name="_top"/>
+  <anchor x="204" y="1809" name="top"/>
+  <outline>
+    <component base="circumflexcomb" xOffset="-15"/>
+    <component base="tildecomb" xOffset="51" yOffset="384"/>
+  </outline>
+</glyph>

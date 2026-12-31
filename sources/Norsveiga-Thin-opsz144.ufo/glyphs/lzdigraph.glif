@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lzdigraph" format="2">
+  <advance width="1102"/>
+  <unicode hex="02AB"/>
+  <anchor x="596" y="0" name="bottom"/>
+  <anchor x="193" y="-5" name="cedilla"/>
+  <anchor x="184" y="816" name="center"/>
+  <anchor x="1029" y="0" name="ogonek"/>
+  <anchor x="586" y="1038" name="top"/>
+  <anchor x="285" y="1550" name="topright"/>
+  <outline>
+    <component base="l"/>
+    <component base="z" xOffset="88"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

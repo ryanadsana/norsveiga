@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dollar" format="2">
+  <advance width="1146"/>
+  <unicode hex="0024"/>
+  <outline>
+    <contour>
+      <point x="419" y="-144" type="line"/>
+      <point x="481" y="-144" type="line"/>
+      <point x="506" y="9" type="line"/>
+      <point x="444" y="9" type="line"/>
+    </contour>
+    <contour>
+      <point x="682" y="1432" type="line"/>
+      <point x="744" y="1432" type="line"/>
+      <point x="777" y="1626" type="line"/>
+      <point x="715" y="1626" type="line"/>
+    </contour>
+    <component base="S"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

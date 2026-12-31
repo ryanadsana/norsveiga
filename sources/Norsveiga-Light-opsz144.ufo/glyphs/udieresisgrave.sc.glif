@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="udieresisgrave.sc" format="2">
+  <advance width="1046"/>
+  <anchor x="526" y="1878" name="top"/>
+  <anchor x="524" y="0" name="bottom"/>
+  <anchor x="546" y="2" name="ogonek"/>
+  <anchor x="964" y="975" name="topright"/>
+  <anchor x="524" y="0" name="cedilla"/>
+  <outline>
+    <component base="u.sc"/>
+    <component base="dieresiscomb" xOffset="518" yOffset="-12"/>
+    <component base="gravecomb" xOffset="525" yOffset="538"/>
+  </outline>
+</glyph>

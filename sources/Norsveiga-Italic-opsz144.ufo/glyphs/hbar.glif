@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hbar" format="2">
+  <advance width="1163"/>
+  <unicode hex="0127"/>
+  <anchor x="515" y="0" name="bottom"/>
+  <anchor x="800" y="0" name="ogonek"/>
+  <anchor x="400" y="1550" name="top"/>
+  <outline>
+    <contour>
+      <point x="80" y="1107" type="line"/>
+      <point x="650" y="1107" type="line"/>
+      <point x="673" y="1246" type="line"/>
+      <point x="103" y="1246" type="line"/>
+    </contour>
+    <contour>
+      <point x="57" y="0" type="line"/>
+      <point x="232" y="0" type="line"/>
+      <point x="337" y="629" type="line"/>
+      <point x="349" y="701"/>
+      <point x="424" y="804"/>
+      <point x="550" y="864"/>
+      <point x="632" y="864" type="qcurve" smooth="yes"/>
+      <point x="719" y="864"/>
+      <point x="834" y="791"/>
+      <point x="881" y="654"/>
+      <point x="865" y="558" type="qcurve" smooth="yes"/>
+      <point x="772" y="0" type="line"/>
+      <point x="947" y="0" type="line"/>
+      <point x="1045" y="587" type="line" smooth="yes"/>
+      <point x="1066" y="713"/>
+      <point x="990" y="908"/>
+      <point x="820" y="1016"/>
+      <point x="699" y="1016" type="qcurve" smooth="yes"/>
+      <point x="593" y="1016"/>
+      <point x="418" y="922"/>
+      <point x="363" y="843" type="qcurve"/>
+      <point x="372" y="843" type="line"/>
+      <point x="491" y="1550" type="line"/>
+      <point x="316" y="1550" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

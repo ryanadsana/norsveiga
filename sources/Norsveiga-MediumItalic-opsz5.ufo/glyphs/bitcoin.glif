@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bitcoin" format="2">
+  <advance width="1406"/>
+  <unicode hex="20BF"/>
+  <anchor x="616" y="0" name="bottom"/>
+  <anchor x="856" y="1436" name="top"/>
+  <outline>
+    <contour>
+      <point x="301" y="-144" type="line"/>
+      <point x="459" y="-144" type="line"/>
+      <point x="501" y="109" type="line"/>
+      <point x="344" y="109" type="line"/>
+    </contour>
+    <contour>
+      <point x="548" y="1331" type="line"/>
+      <point x="705" y="1331" type="line"/>
+      <point x="755" y="1626" type="line"/>
+      <point x="597" y="1626" type="line"/>
+    </contour>
+    <contour>
+      <point x="591" y="-144" type="line"/>
+      <point x="749" y="-144" type="line"/>
+      <point x="792" y="109" type="line"/>
+      <point x="634" y="109" type="line"/>
+    </contour>
+    <contour>
+      <point x="838" y="1331" type="line"/>
+      <point x="996" y="1331" type="line"/>
+      <point x="1045" y="1626" type="line"/>
+      <point x="888" y="1626" type="line"/>
+    </contour>
+    <component base="B"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

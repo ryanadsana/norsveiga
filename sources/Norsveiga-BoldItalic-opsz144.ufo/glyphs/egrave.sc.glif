@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="egrave.sc" format="2">
+  <advance width="872"/>
+  <anchor x="574" y="1327" name="top"/>
+  <anchor x="355" y="0" name="bottom"/>
+  <anchor x="543" y="0" name="ogonek"/>
+  <anchor x="267" y="0" name="cedilla"/>
+  <outline>
+    <component base="e.sc"/>
+    <component base="gravecomb" xOffset="449" yOffset="-1"/>
+  </outline>
+</glyph>

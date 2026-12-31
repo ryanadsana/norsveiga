@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uhorngrave.sc" format="2">
+  <advance width="1130"/>
+  <anchor x="560" y="1339" name="top"/>
+  <anchor x="565" y="0" name="bottom"/>
+  <anchor x="589" y="2" name="ogonek"/>
+  <anchor x="1053" y="1036" name="topright"/>
+  <anchor x="565" y="0" name="cedilla"/>
+  <outline>
+    <component base="uhorn.sc"/>
+    <component base="gravecomb" xOffset="572" yOffset="15"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ehookabove" format="2">
+  <advance width="1131"/>
+  <unicode hex="1EBA"/>
+  <anchor x="617" y="0" name="bottom"/>
+  <anchor x="823" y="0" name="ogonek"/>
+  <anchor x="628" y="1819" name="top"/>
+  <anchor x="617" y="0" name="cedilla"/>
+  <outline>
+    <component base="E"/>
+    <component base="hookabovecomb.case" xOffset="598" yOffset="-10"/>
+  </outline>
+</glyph>

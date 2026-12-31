@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ldot" format="2">
+  <advance width="1043"/>
+  <unicode hex="013F"/>
+  <anchor x="443" y="0" name="bottom"/>
+  <anchor x="479" y="-4" name="cedilla"/>
+  <anchor x="639" y="762" name="center"/>
+  <anchor x="835" y="0" name="ogonek"/>
+  <anchor x="379" y="1452" name="top"/>
+  <anchor x="696" y="1440" name="topright"/>
+  <outline>
+    <component base="L"/>
+    <component base="period" xOffset="639" yOffset="722"/>
+  </outline>
+</glyph>

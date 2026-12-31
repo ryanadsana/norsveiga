@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ngrave.sc" format="2">
+  <advance width="1410"/>
+  <anchor x="846" y="1413" name="top"/>
+  <anchor x="615" y="0" name="bottom"/>
+  <anchor x="1104" y="0" name="ogonek"/>
+  <outline>
+    <component base="n.sc"/>
+    <component base="gravecomb" xOffset="733" yOffset="143"/>
+  </outline>
+</glyph>

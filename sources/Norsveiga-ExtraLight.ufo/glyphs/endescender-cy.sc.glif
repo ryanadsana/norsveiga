@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="endescender-cy.sc" format="2">
+  <advance width="1104"/>
+  <anchor x="552" y="1080" name="top"/>
+  <anchor x="552" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="132" y="0" type="line"/>
+      <point x="221" y="0" type="line"/>
+      <point x="221" y="480" type="line"/>
+      <point x="883" y="480" type="line"/>
+      <point x="883" y="0" type="line"/>
+      <point x="972" y="0" type="line"/>
+      <point x="972" y="1006" type="line"/>
+      <point x="883" y="1006" type="line"/>
+      <point x="883" y="560" type="line"/>
+      <point x="221" y="560" type="line"/>
+      <point x="221" y="1006" type="line"/>
+      <point x="132" y="1006" type="line"/>
+    </contour>
+    <contour>
+      <point x="883" y="-221" type="line"/>
+      <point x="972" y="-221" type="line"/>
+      <point x="972" y="76" type="line"/>
+      <point x="883" y="76" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

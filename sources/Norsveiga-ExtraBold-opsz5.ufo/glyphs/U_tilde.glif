@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Utilde" format="2">
+  <advance width="1570"/>
+  <unicode hex="0168"/>
+  <anchor x="781" y="0" name="bottom"/>
+  <anchor x="818" y="3" name="ogonek"/>
+  <anchor x="777" y="1789" name="top"/>
+  <anchor x="1397" y="1440" name="topright"/>
+  <anchor x="780" y="3" name="cedilla"/>
+  <outline>
+    <component base="U"/>
+    <component base="tildecomb.case" xOffset="788" yOffset="57"/>
+  </outline>
+</glyph>

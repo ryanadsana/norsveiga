@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="talent-greek" format="2">
+  <advance width="1587"/>
+  <unicode hex="1017A"/>
+  <anchor x="794" y="1086" name="top"/>
+  <anchor x="794" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="742" y="1094" type="line"/>
+      <point x="134" y="0" type="line"/>
+      <point x="331" y="0" type="line"/>
+      <point x="794" y="832" type="line"/>
+      <point x="1257" y="0" type="line"/>
+      <point x="1454" y="0" type="line"/>
+      <point x="845" y="1094" type="line"/>
+    </contour>
+    <contour>
+      <point x="132" y="924" type="line"/>
+      <point x="1456" y="924" type="line"/>
+      <point x="1456" y="1094" type="line"/>
+      <point x="132" y="1094" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

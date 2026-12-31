@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Zata-coptic" format="2">
+  <advance width="1335"/>
+  <unicode hex="2C8C"/>
+  <anchor x="668" y="1382" name="top"/>
+  <anchor x="668" y="42" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="81" y="0" type="line"/>
+      <point x="1251" y="0" type="line"/>
+      <point x="1251" y="357" type="line"/>
+      <point x="705" y="357" type="line"/>
+      <point x="1299" y="1440" type="line"/>
+      <point x="129" y="1440" type="line"/>
+      <point x="129" y="1081" type="line"/>
+      <point x="696" y="1081" type="line"/>
+    </contour>
+    <contour>
+      <point x="899" y="-248" type="line"/>
+      <point x="1251" y="-248" type="line"/>
+      <point x="1251" y="196" type="line"/>
+      <point x="899" y="196" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="AinOld-coptic" format="2">
+  <advance width="1094"/>
+  <unicode hex="2CB4"/>
+  <anchor x="583" y="1471" name="top"/>
+  <anchor x="583" y="-31" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="1026" y="1440" type="line"/>
+      <point x="892" y="1440" type="line"/>
+      <point x="93" y="720" type="line"/>
+      <point x="892" y="0" type="line"/>
+      <point x="1026" y="0" type="line"/>
+      <point x="227" y="720" type="line"/>
+    </contour>
+    <contour>
+      <point x="765" y="720" type="qcurve" smooth="yes"/>
+      <point x="765" y="738"/>
+      <point x="751" y="772"/>
+      <point x="725" y="798"/>
+      <point x="692" y="812"/>
+      <point x="674" y="812" type="qcurve" smooth="yes"/>
+      <point x="655" y="812"/>
+      <point x="622" y="798"/>
+      <point x="596" y="772"/>
+      <point x="582" y="738"/>
+      <point x="582" y="720" type="qcurve" smooth="yes"/>
+      <point x="582" y="702"/>
+      <point x="596" y="668"/>
+      <point x="622" y="642"/>
+      <point x="655" y="628"/>
+      <point x="674" y="628" type="qcurve" smooth="yes"/>
+      <point x="692" y="628"/>
+      <point x="725" y="642"/>
+      <point x="751" y="668"/>
+      <point x="765" y="702"/>
+    </contour>
+  </outline>
+</glyph>

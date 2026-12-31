@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="returnsymbol" format="2">
+  <advance width="1800"/>
+  <unicode hex="23CE"/>
+  <anchor x="900" y="1424" name="top"/>
+  <anchor x="900" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="1656" y="1440" type="line"/>
+      <point x="1340" y="1440" type="line"/>
+      <point x="1340" y="748" type="line"/>
+      <point x="1340" y="682"/>
+      <point x="1295" y="636" type="qcurve" smooth="yes"/>
+      <point x="1249" y="589"/>
+      <point x="1183" y="589" type="qcurve" smooth="yes"/>
+      <point x="500" y="589" type="line"/>
+      <point x="500" y="273" type="line"/>
+      <point x="1179" y="273" type="line" smooth="yes"/>
+      <point x="1376" y="273"/>
+      <point x="1516" y="412" type="qcurve" smooth="yes"/>
+      <point x="1656" y="551"/>
+      <point x="1656" y="749" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="506" y="433" type="line"/>
+      <point x="506" y="433" type="line"/>
+      <point x="930" y="797" type="line"/>
+      <point x="748" y="1017" type="line"/>
+      <point x="144" y="432" type="line"/>
+      <point x="749" y="-167" type="line"/>
+      <point x="930" y="55" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

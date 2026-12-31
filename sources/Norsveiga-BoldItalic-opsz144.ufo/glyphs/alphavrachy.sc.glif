@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="alphavrachy.sc" format="2">
+  <advance width="1063"/>
+  <anchor x="671" y="1382" name="top"/>
+  <anchor x="441" y="0" name="bottom"/>
+  <anchor x="787" y="0" name="ogonek"/>
+  <outline>
+    <component base="alpha.sc"/>
+    <component base="brevecomb" xOffset="537" yOffset="-1"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omicronoxia" format="2">
+  <advance width="1283"/>
+  <unicode hex="1F79"/>
+  <anchor x="556" y="0" name="bottom"/>
+  <anchor x="608" y="0" name="cedilla"/>
+  <anchor x="655" y="538" name="center"/>
+  <anchor x="609" y="0" name="ogonek"/>
+  <anchor x="790" y="1397" name="top"/>
+  <anchor x="1022" y="1067" name="topright"/>
+  <outline>
+    <component base="omicron"/>
+    <component base="acutecomb" xOffset="651" yOffset="115"/>
+  </outline>
+</glyph>

@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Emtail-cy" format="2">
+  <advance width="2005"/>
+  <unicode hex="04CD"/>
+  <anchor x="1002" y="1448" name="top"/>
+  <anchor x="1002" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="237" y="0" type="line"/>
+      <point x="344" y="0" type="line"/>
+      <point x="344" y="1263" type="line"/>
+      <point x="1002" y="140" type="line"/>
+      <point x="1662" y="1263" type="line"/>
+      <point x="1662" y="0" type="line"/>
+      <point x="1768" y="0" type="line"/>
+      <point x="1768" y="1440" type="line"/>
+      <point x="1644" y="1440" type="line"/>
+      <point x="1002" y="329" type="line"/>
+      <point x="360" y="1440" type="line"/>
+      <point x="237" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="1664" y="96" type="line"/>
+      <point x="1662" y="0" type="line"/>
+      <point x="1488" y="-317" type="line"/>
+      <point x="1586" y="-317" type="line"/>
+      <point x="1768" y="0" type="line"/>
+      <point x="1766" y="96" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

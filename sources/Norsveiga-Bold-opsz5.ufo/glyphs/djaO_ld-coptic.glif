@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="djaOld-coptic" format="2">
+  <advance width="1157"/>
+  <unicode hex="2CD9"/>
+  <anchor x="578" y="1132" name="top"/>
+  <anchor x="578" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="208" y="0" type="line"/>
+      <point x="476" y="0" type="line"/>
+      <point x="476" y="1097" type="line"/>
+      <point x="208" y="1097" type="line"/>
+    </contour>
+    <contour>
+      <point x="680" y="0" type="line"/>
+      <point x="948" y="0" type="line"/>
+      <point x="948" y="1097" type="line"/>
+      <point x="680" y="1097" type="line"/>
+    </contour>
+    <contour>
+      <point x="208" y="0" type="line"/>
+      <point x="948" y="0" type="line"/>
+      <point x="948" y="250" type="line"/>
+      <point x="208" y="250" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

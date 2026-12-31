@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Be-cy" format="2">
+  <advance width="1404"/>
+  <unicode hex="0411"/>
+  <anchor x="902" y="1423" name="top"/>
+  <anchor x="664" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="684" y="1440" type="line"/>
+      <point x="370" y="1440" type="line"/>
+      <point x="130" y="0" type="line"/>
+      <point x="701" y="0" type="line" smooth="yes"/>
+      <point x="834" y="0"/>
+      <point x="1069" y="114"/>
+      <point x="1226" y="313"/>
+      <point x="1247" y="439" type="qcurve" smooth="yes"/>
+      <point x="1272" y="589"/>
+      <point x="1152" y="840"/>
+      <point x="894" y="976"/>
+      <point x="719" y="976" type="qcurve" smooth="yes"/>
+      <point x="607" y="976" type="line"/>
+    </contour>
+    <contour>
+      <point x="494" y="302" type="line"/>
+      <point x="559" y="691" type="line"/>
+      <point x="695" y="691" type="line" smooth="yes"/>
+      <point x="781" y="691"/>
+      <point x="900" y="637"/>
+      <point x="952" y="543"/>
+      <point x="941" y="477" type="qcurve" smooth="yes"/>
+      <point x="932" y="423"/>
+      <point x="868" y="346"/>
+      <point x="759" y="302"/>
+      <point x="694" y="302" type="qcurve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="448" y="1151" type="line"/>
+      <point x="1151" y="1151" type="line"/>
+      <point x="1199" y="1440" type="line"/>
+      <point x="496" y="1440" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

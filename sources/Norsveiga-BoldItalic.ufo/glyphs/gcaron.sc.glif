@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gcaron.sc" format="2">
+  <advance width="1255"/>
+  <anchor x="803" y="1445" name="top"/>
+  <anchor x="550" y="0" name="bottom"/>
+  <anchor x="805" y="13" name="ogonek"/>
+  <outline>
+    <component base="g.sc"/>
+    <component base="caroncomb" xOffset="643" yOffset="55"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

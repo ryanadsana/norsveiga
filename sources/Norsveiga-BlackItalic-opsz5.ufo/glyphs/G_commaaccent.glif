@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Gcommaaccent" format="2">
+  <advance width="1725"/>
+  <unicode hex="0122"/>
+  <anchor x="694" y="-613" name="bottom"/>
+  <anchor x="1108" y="18" name="ogonek"/>
+  <anchor x="1037" y="1418" name="top"/>
+  <outline>
+    <component base="G"/>
+    <component base="commaaccentcomb" xOffset="888" yOffset="-60"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

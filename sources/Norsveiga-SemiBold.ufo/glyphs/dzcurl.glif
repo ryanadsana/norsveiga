@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dzcurl" format="2">
+  <advance width="2200"/>
+  <unicode hex="02A5"/>
+  <anchor x="1626" y="0" name="bottom"/>
+  <anchor x="649" y="515" name="center"/>
+  <anchor x="1626" y="1092" name="top"/>
+  <anchor x="1370" y="1550" name="topright"/>
+  <outline>
+    <component base="d"/>
+    <component base="zcurl" xOffset="956"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

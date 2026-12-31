@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rupeeIndian" format="2">
+  <advance width="1286"/>
+  <unicode hex="20B9"/>
+  <outline>
+    <contour>
+      <point x="1144" y="1440" type="line"/>
+      <point x="142" y="1440" type="line"/>
+      <point x="142" y="1366" type="line"/>
+      <point x="539" y="1366" type="line"/>
+      <point x="626" y="1366"/>
+      <point x="771" y="1274"/>
+      <point x="857" y="1117"/>
+      <point x="857" y="1026" type="qcurve" smooth="yes"/>
+      <point x="857" y="935"/>
+      <point x="772" y="779"/>
+      <point x="627" y="686"/>
+      <point x="539" y="686" type="qcurve"/>
+      <point x="142" y="686" type="line"/>
+      <point x="142" y="612" type="line"/>
+      <point x="539" y="612" type="line"/>
+      <point x="647" y="612"/>
+      <point x="829" y="722"/>
+      <point x="940" y="912"/>
+      <point x="940" y="1026" type="qcurve" smooth="yes"/>
+      <point x="940" y="1130"/>
+      <point x="849" y="1307"/>
+      <point x="768" y="1366" type="qcurve"/>
+      <point x="1113" y="1366" type="line"/>
+    </contour>
+    <contour>
+      <point x="704" y="0" type="line"/>
+      <point x="800" y="0" type="line"/>
+      <point x="387" y="657" type="line"/>
+      <point x="291" y="657" type="line"/>
+    </contour>
+    <contour>
+      <point x="142" y="988" type="line"/>
+      <point x="1146" y="988" type="line"/>
+      <point x="1178" y="1064" type="line"/>
+      <point x="142" y="1064" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

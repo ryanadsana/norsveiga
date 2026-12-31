@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omicronpsilioxia" format="2">
+  <advance width="1455"/>
+  <unicode hex="1F44"/>
+  <anchor x="635" y="0" name="bottom"/>
+  <anchor x="700" y="0" name="cedilla"/>
+  <anchor x="700" y="524" name="center"/>
+  <anchor x="701" y="0" name="ogonek"/>
+  <anchor x="918" y="1688" name="top"/>
+  <anchor x="1179" y="1068" name="topright"/>
+  <outline>
+    <component base="omicron"/>
+    <component base="psilioxiacomb" xOffset="654" yOffset="138"/>
+  </outline>
+</glyph>

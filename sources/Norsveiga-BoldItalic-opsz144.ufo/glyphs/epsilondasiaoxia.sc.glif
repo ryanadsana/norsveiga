@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="epsilondasiaoxia.sc" format="2">
+  <advance width="872"/>
+  <anchor x="618" y="1575" name="top"/>
+  <anchor x="355" y="0" name="bottom"/>
+  <anchor x="543" y="0" name="ogonek"/>
+  <anchor x="407" y="4" name="cedilla"/>
+  <outline>
+    <component base="epsilon.sc"/>
+    <component base="dasiaoxiacomb" xOffset="349" yOffset="-1"/>
+  </outline>
+</glyph>

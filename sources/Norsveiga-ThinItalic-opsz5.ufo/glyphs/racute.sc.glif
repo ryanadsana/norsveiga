@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="racute.sc" format="2">
+  <advance width="987"/>
+  <anchor x="689" y="1397" name="top"/>
+  <anchor x="454" y="0" name="bottom"/>
+  <anchor x="647" y="0" name="ogonek"/>
+  <outline>
+    <component base="r.sc"/>
+    <component base="acutecomb" xOffset="548" yOffset="115"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

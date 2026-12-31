@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="undertie" format="2">
+  <advance width="1406"/>
+  <unicode hex="203F"/>
+  <anchor x="703" y="1092" name="top"/>
+  <anchor x="703" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="44" y="-196" type="line"/>
+      <point x="189" y="-296"/>
+      <point x="358" y="-348" type="qcurve" smooth="yes"/>
+      <point x="527" y="-400"/>
+      <point x="703" y="-400" type="qcurve" smooth="yes"/>
+      <point x="879" y="-400"/>
+      <point x="1048" y="-348" type="qcurve" smooth="yes"/>
+      <point x="1217" y="-296"/>
+      <point x="1362" y="-196" type="qcurve"/>
+      <point x="1269" y="-60" type="line"/>
+      <point x="1143" y="-146"/>
+      <point x="999" y="-191" type="qcurve" smooth="yes"/>
+      <point x="855" y="-236"/>
+      <point x="703" y="-236" type="qcurve" smooth="yes"/>
+      <point x="551" y="-236"/>
+      <point x="407" y="-191" type="qcurve" smooth="yes"/>
+      <point x="263" y="-146"/>
+      <point x="137" y="-60" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

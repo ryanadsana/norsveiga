@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="intersection" format="2">
+  <advance width="1390"/>
+  <unicode hex="2229"/>
+  <anchor x="763" y="1446" name="top"/>
+  <anchor x="522" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="154" y="0" type="line"/>
+      <point x="285" y="0" type="line"/>
+      <point x="430" y="869" type="line"/>
+      <point x="453" y="1004"/>
+      <point x="564" y="1099" type="qcurve" smooth="yes"/>
+      <point x="675" y="1194"/>
+      <point x="809" y="1194" type="qcurve" smooth="yes"/>
+      <point x="945" y="1194"/>
+      <point x="1024" y="1099" type="qcurve" smooth="yes"/>
+      <point x="1103" y="1004"/>
+      <point x="1080" y="869" type="qcurve" smooth="yes"/>
+      <point x="935" y="0" type="line"/>
+      <point x="1066" y="0" type="line"/>
+      <point x="1211" y="869" type="line" smooth="yes"/>
+      <point x="1243" y="1058"/>
+      <point x="1132" y="1191" type="qcurve" smooth="yes"/>
+      <point x="1020" y="1325"/>
+      <point x="831" y="1325" type="qcurve" smooth="yes"/>
+      <point x="643" y="1325"/>
+      <point x="486" y="1191" type="qcurve" smooth="yes"/>
+      <point x="330" y="1058"/>
+      <point x="299" y="869" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upsilonperispomeni" format="2">
+  <advance width="1318"/>
+  <unicode hex="1FE6"/>
+  <anchor x="826" y="1525" name="top"/>
+  <anchor x="571" y="0" name="bottom"/>
+  <outline>
+    <component base="upsilon"/>
+    <component base="perispomenicomb" xOffset="571" yOffset="-1"/>
+  </outline>
+</glyph>

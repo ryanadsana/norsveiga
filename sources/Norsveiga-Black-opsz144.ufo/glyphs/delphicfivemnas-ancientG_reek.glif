@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="delphicfivemnas-ancientGreek" format="2">
+  <advance width="1754"/>
+  <unicode hex="10173"/>
+  <anchor x="877" y="1424" name="top"/>
+  <anchor x="877" y="16" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="131" y="0" type="line"/>
+      <point x="496" y="0" type="line"/>
+      <point x="496" y="1178" type="line"/>
+      <point x="131" y="1178" type="line"/>
+    </contour>
+    <contour>
+      <point x="1258" y="0" type="line"/>
+      <point x="1623" y="0" type="line"/>
+      <point x="1623" y="1178" type="line"/>
+      <point x="1258" y="1178" type="line"/>
+    </contour>
+    <contour>
+      <point x="131" y="848" type="line"/>
+      <point x="1623" y="848" type="line"/>
+      <point x="1623" y="1178" type="line"/>
+      <point x="131" y="1178" type="line"/>
+    </contour>
+    <contour>
+      <point x="1287" y="1013" type="line"/>
+      <point x="1287" y="1190"/>
+      <point x="1047" y="1440"/>
+      <point x="877" y="1440" type="qcurve"/>
+      <point x="707" y="1440"/>
+      <point x="467" y="1190"/>
+      <point x="467" y="1013" type="qcurve"/>
+      <point x="699" y="1013" type="line"/>
+      <point x="699" y="1119"/>
+      <point x="803" y="1268"/>
+      <point x="877" y="1268" type="qcurve"/>
+      <point x="951" y="1268"/>
+      <point x="1055" y="1119"/>
+      <point x="1055" y="1013" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

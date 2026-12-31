@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Oslash" format="2">
+  <advance width="1648"/>
+  <unicode hex="00D8"/>
+  <anchor x="794" y="0" name="bottom"/>
+  <anchor x="845" y="0" name="cedilla"/>
+  <anchor x="860" y="720" name="center"/>
+  <anchor x="854" y="0" name="ogonek"/>
+  <anchor x="807" y="1418" name="top"/>
+  <anchor x="1274" y="1440" name="topright"/>
+  <outline>
+    <component base="O"/>
+    <component base="slashlongcomb.case" xOffset="79"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,416 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="opsz" name="Optical Size" minimum="5" maximum="144" default="14">
+      <map input="5" output="5"/>
+      <map input="6" output="6.59"/>
+      <map input="8" output="9.11"/>
+      <map input="10" output="11.06"/>
+      <map input="12" output="12.65"/>
+      <map input="14" output="14"/>
+      <map input="18" output="28.02"/>
+      <map input="24" output="44.06"/>
+      <map input="32" output="60.11"/>
+      <map input="48" output="82.72"/>
+      <map input="72" output="105.34"/>
+      <map input="96" output="121.38"/>
+      <map input="144" output="144"/>
+    </axis>
+    <axis tag="wght" name="Weight" minimum="100" maximum="900" default="400">
+      <map input="100" output="100"/>
+      <map input="200" output="171"/>
+      <map input="300" output="268"/>
+      <map input="400" output="400"/>
+      <map input="500" output="481"/>
+      <map input="600" output="620"/>
+      <map input="700" output="700"/>
+      <map input="800" output="783"/>
+      <map input="900" output="900"/>
+    </axis>
+  </axes>
+  <rules processing="last">
+    <rule name="astroke.light">
+      <conditionset>
+        <condition name="Weight" minimum="100" maximum="334"/>
+      </conditionset>
+      <sub name="astroke" with="astroke.light"/>
+    </rule>
+    <rule name="kip.light">
+      <conditionset>
+        <condition name="Weight" minimum="100" maximum="209.8"/>
+      </conditionset>
+      <sub name="kip" with="kip.light"/>
+    </rule>
+    <rule name="zmiddletilde.bold">
+      <conditionset>
+        <condition name="Weight" minimum="536.6" maximum="900"/>
+      </conditionset>
+      <sub name="zmiddletilde" with="zmiddletilde.bold"/>
+    </rule>
+    <rule name="tdiagonalstroke.bold">
+      <conditionset>
+        <condition name="Weight" minimum="550.5" maximum="900"/>
+      </conditionset>
+      <sub name="tdiagonalstroke" with="tdiagonalstroke.bold"/>
+    </rule>
+    <rule name="won.semibold">
+      <conditionset>
+        <condition name="Weight" minimum="550.5" maximum="659.9"/>
+      </conditionset>
+      <sub name="won" with="won.semibold"/>
+    </rule>
+    <rule name="won.bold">
+      <conditionset>
+        <condition name="Weight" minimum="660" maximum="900"/>
+      </conditionset>
+      <sub name="won" with="won.bold"/>
+    </rule>
+    <rule name="astroke.bold">
+      <conditionset>
+        <condition name="Weight" minimum="741.5" maximum="900"/>
+      </conditionset>
+      <sub name="astroke" with="astroke.bold"/>
+    </rule>
+    <rule name="naira.bold">
+      <conditionset>
+        <condition name="Weight" minimum="550.5" maximum="900"/>
+      </conditionset>
+      <sub name="naira" with="naira.bold"/>
+    </rule>
+    <rule name="rmiddletilde.bold">
+      <conditionset>
+        <condition name="Weight" minimum="660" maximum="900"/>
+      </conditionset>
+      <sub name="rmiddletilde" with="rmiddletilde.bold"/>
+    </rule>
+    <rule name="mmiddletilde.bold">
+      <conditionset>
+        <condition name="Weight" minimum="700" maximum="900"/>
+      </conditionset>
+      <sub name="mmiddletilde" with="mmiddletilde.bold"/>
+    </rule>
+  </rules>
+  <sources>
+    <source filename="Norsveiga-Italic.ufo" familyname="Norsveiga" stylename="Italic">
+      <location>
+        <dimension name="Optical Size" xvalue="14"/>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-BoldItalic.ufo" familyname="Norsveiga" stylename="Bold Italic">
+      <location>
+        <dimension name="Optical Size" xvalue="14"/>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-ThinItalic.ufo" familyname="Norsveiga" stylename="Thin Italic">
+      <location>
+        <dimension name="Optical Size" xvalue="14"/>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-ExtraLightItalic.ufo" familyname="Norsveiga" stylename="ExtraLight Italic">
+      <location>
+        <dimension name="Optical Size" xvalue="14"/>
+        <dimension name="Weight" xvalue="171"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-LightItalic.ufo" familyname="Norsveiga" stylename="Light Italic">
+      <location>
+        <dimension name="Optical Size" xvalue="14"/>
+        <dimension name="Weight" xvalue="268"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-MediumItalic.ufo" familyname="Norsveiga" stylename="Medium Italic">
+      <location>
+        <dimension name="Optical Size" xvalue="14"/>
+        <dimension name="Weight" xvalue="481"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-SemiBoldItalic.ufo" familyname="Norsveiga" stylename="SemiBold Italic">
+      <location>
+        <dimension name="Optical Size" xvalue="14"/>
+        <dimension name="Weight" xvalue="620"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-ExtraBoldItalic.ufo" familyname="Norsveiga" stylename="ExtraBold Italic">
+      <location>
+        <dimension name="Optical Size" xvalue="14"/>
+        <dimension name="Weight" xvalue="783"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-BlackItalic.ufo" familyname="Norsveiga" stylename="Black Italic">
+      <location>
+        <dimension name="Optical Size" xvalue="14"/>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-ThinItalic-opsz5.ufo" familyname="Norsveiga" stylename="Thin Italic 5pt">
+      <location>
+        <dimension name="Optical Size" xvalue="5"/>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-ThinItalic-opsz144.ufo" familyname="Norsveiga" stylename="Thin Italic 144pt">
+      <location>
+        <dimension name="Optical Size" xvalue="144"/>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-ExtraLightItalic-opsz5.ufo" familyname="Norsveiga" stylename="ExtraLight Italic 5pt">
+      <location>
+        <dimension name="Optical Size" xvalue="5"/>
+        <dimension name="Weight" xvalue="171"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-ExtraLightItalic-opsz144.ufo" familyname="Norsveiga" stylename="ExtraLight Italic 144pt">
+      <location>
+        <dimension name="Optical Size" xvalue="144"/>
+        <dimension name="Weight" xvalue="171"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-LightItalic-opsz5.ufo" familyname="Norsveiga" stylename="Light Italic 5pt">
+      <location>
+        <dimension name="Optical Size" xvalue="5"/>
+        <dimension name="Weight" xvalue="268"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-LightItalic-opsz144.ufo" familyname="Norsveiga" stylename="Light Italic 144pt">
+      <location>
+        <dimension name="Optical Size" xvalue="144"/>
+        <dimension name="Weight" xvalue="268"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-Italic-opsz5.ufo" familyname="Norsveiga" stylename="Italic 5pt">
+      <location>
+        <dimension name="Optical Size" xvalue="5"/>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-Italic-opsz144.ufo" familyname="Norsveiga" stylename="Italic 144pt">
+      <location>
+        <dimension name="Optical Size" xvalue="144"/>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-MediumItalic-opsz5.ufo" familyname="Norsveiga" stylename="Medium Italic 5pt">
+      <location>
+        <dimension name="Optical Size" xvalue="5"/>
+        <dimension name="Weight" xvalue="481"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-MediumItalic-opsz144.ufo" familyname="Norsveiga" stylename="Medium Italic 144pt">
+      <location>
+        <dimension name="Optical Size" xvalue="144"/>
+        <dimension name="Weight" xvalue="481"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-SemiBoldItalic-opsz5.ufo" familyname="Norsveiga" stylename="SemiBold Italic 5pt">
+      <location>
+        <dimension name="Optical Size" xvalue="5"/>
+        <dimension name="Weight" xvalue="620"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-SemiBoldItalic-opsz144.ufo" familyname="Norsveiga" stylename="SemiBold Italic 144pt">
+      <location>
+        <dimension name="Optical Size" xvalue="144"/>
+        <dimension name="Weight" xvalue="620"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-BoldItalic-opsz5.ufo" familyname="Norsveiga" stylename="Bold Italic 5pt">
+      <location>
+        <dimension name="Optical Size" xvalue="5"/>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-BoldItalic-opsz144.ufo" familyname="Norsveiga" stylename="Bold Italic 144pt">
+      <location>
+        <dimension name="Optical Size" xvalue="144"/>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-ExtraBoldItalic-opsz5.ufo" familyname="Norsveiga" stylename="ExtraBold Italic 5pt">
+      <location>
+        <dimension name="Optical Size" xvalue="5"/>
+        <dimension name="Weight" xvalue="783"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-ExtraBoldItalic-opsz144.ufo" familyname="Norsveiga" stylename="ExtraBold Italic 144pt">
+      <location>
+        <dimension name="Optical Size" xvalue="144"/>
+        <dimension name="Weight" xvalue="783"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-BlackItalic-opsz5.ufo" familyname="Norsveiga" stylename="Black Italic 5pt">
+      <location>
+        <dimension name="Optical Size" xvalue="5"/>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-BlackItalic-opsz144.ufo" familyname="Norsveiga" stylename="Black Italic 144pt">
+      <location>
+        <dimension name="Optical Size" xvalue="144"/>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-LightItalic.ufo" layer="brace wght281 opsz14">
+      <location>
+        <dimension name="Optical Size" xvalue="14"/>
+        <dimension name="Weight" xvalue="281"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-LightItalic-opsz144.ufo" layer="brace wght281 opsz144">
+      <location>
+        <dimension name="Optical Size" xvalue="144"/>
+        <dimension name="Weight" xvalue="281"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-Italic-opsz5.ufo" layer="brace wght410 opsz5">
+      <location>
+        <dimension name="Optical Size" xvalue="5"/>
+        <dimension name="Weight" xvalue="410"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-MediumItalic-opsz5.ufo" layer="brace wght509 opsz5">
+      <location>
+        <dimension name="Optical Size" xvalue="5"/>
+        <dimension name="Weight" xvalue="509"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-Italic.ufo" layer="brace wght410 opsz14">
+      <location>
+        <dimension name="Optical Size" xvalue="14"/>
+        <dimension name="Weight" xvalue="410"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-MediumItalic.ufo" layer="brace wght509 opsz14">
+      <location>
+        <dimension name="Optical Size" xvalue="14"/>
+        <dimension name="Weight" xvalue="509"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-Italic-opsz144.ufo" layer="brace wght410 opsz144">
+      <location>
+        <dimension name="Optical Size" xvalue="144"/>
+        <dimension name="Weight" xvalue="410"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-MediumItalic-opsz144.ufo" layer="brace wght509 opsz144">
+      <location>
+        <dimension name="Optical Size" xvalue="144"/>
+        <dimension name="Weight" xvalue="509"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-LightItalic.ufo" layer="brace wght292 opsz14">
+      <location>
+        <dimension name="Optical Size" xvalue="14"/>
+        <dimension name="Weight" xvalue="292"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-LightItalic-opsz144.ufo" layer="brace wght292 opsz144">
+      <location>
+        <dimension name="Optical Size" xvalue="144"/>
+        <dimension name="Weight" xvalue="292"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-LightItalic-opsz5.ufo" layer="brace wght268 opsz8">
+      <location>
+        <dimension name="Optical Size" xvalue="8"/>
+        <dimension name="Weight" xvalue="268"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-LightItalic-opsz5.ufo" layer="brace wght249 opsz5">
+      <location>
+        <dimension name="Optical Size" xvalue="5"/>
+        <dimension name="Weight" xvalue="249"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-Italic-opsz5.ufo" layer="brace wght427 opsz5">
+      <location>
+        <dimension name="Optical Size" xvalue="5"/>
+        <dimension name="Weight" xvalue="427"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-Italic.ufo" layer="brace wght427 opsz14">
+      <location>
+        <dimension name="Optical Size" xvalue="14"/>
+        <dimension name="Weight" xvalue="427"/>
+      </location>
+    </source>
+    <source filename="Norsveiga-Italic-opsz144.ufo" layer="brace wght427 opsz144">
+      <location>
+        <dimension name="Optical Size" xvalue="144"/>
+        <dimension name="Weight" xvalue="427"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance familyname="Norsveiga" stylename="Thin Italic" filename="instances/Norsveiga-ThinItalic.ufo" postscriptfontname="Norsveiga-ThinItalic" stylemapfamilyname="Norsveiga Thin" stylemapstylename="italic">
+      <location>
+        <dimension name="Optical Size" uservalue="14"/>
+        <dimension name="Weight" uservalue="100"/>
+      </location>
+    </instance>
+    <instance familyname="Norsveiga" stylename="ExtraLight Italic" filename="instances/Norsveiga-ExtraLightItalic.ufo" postscriptfontname="Norsveiga-ExtraLightItalic" stylemapfamilyname="Norsveiga ExtraLight" stylemapstylename="italic">
+      <location>
+        <dimension name="Optical Size" uservalue="14"/>
+        <dimension name="Weight" uservalue="200"/>
+      </location>
+    </instance>
+    <instance familyname="Norsveiga" stylename="Light Italic" filename="instances/Norsveiga-LightItalic.ufo" postscriptfontname="Norsveiga-LightItalic" stylemapfamilyname="Norsveiga Light" stylemapstylename="italic">
+      <location>
+        <dimension name="Optical Size" uservalue="14"/>
+        <dimension name="Weight" uservalue="300"/>
+      </location>
+    </instance>
+    <instance familyname="Norsveiga" stylename="Italic" filename="instances/Norsveiga-Italic.ufo" postscriptfontname="Norsveiga-Italic" stylemapfamilyname="Norsveiga" stylemapstylename="italic">
+      <location>
+        <dimension name="Optical Size" uservalue="14"/>
+        <dimension name="Weight" uservalue="400"/>
+      </location>
+    </instance>
+    <instance familyname="Norsveiga" stylename="Medium Italic" filename="instances/Norsveiga-MediumItalic.ufo" postscriptfontname="Norsveiga-MediumItalic" stylemapfamilyname="Norsveiga Medium" stylemapstylename="italic">
+      <location>
+        <dimension name="Optical Size" uservalue="14"/>
+        <dimension name="Weight" uservalue="500"/>
+      </location>
+    </instance>
+    <instance familyname="Norsveiga" stylename="SemiBold Italic" filename="instances/Norsveiga-SemiBoldItalic.ufo" postscriptfontname="Norsveiga-SemiBoldItalic" stylemapfamilyname="Norsveiga SemiBold" stylemapstylename="italic">
+      <location>
+        <dimension name="Optical Size" uservalue="14"/>
+        <dimension name="Weight" uservalue="600"/>
+      </location>
+    </instance>
+    <instance familyname="Norsveiga" stylename="Bold Italic" filename="instances/Norsveiga-BoldItalic.ufo" postscriptfontname="Norsveiga-BoldItalic" stylemapfamilyname="Norsveiga" stylemapstylename="bold italic">
+      <location>
+        <dimension name="Optical Size" uservalue="14"/>
+        <dimension name="Weight" uservalue="700"/>
+      </location>
+    </instance>
+    <instance familyname="Norsveiga" stylename="ExtraBold Italic" filename="instances/Norsveiga-ExtraBoldItalic.ufo" postscriptfontname="Norsveiga-ExtraBoldItalic" stylemapfamilyname="Norsveiga ExtraBold" stylemapstylename="italic">
+      <location>
+        <dimension name="Optical Size" uservalue="14"/>
+        <dimension name="Weight" uservalue="800"/>
+      </location>
+    </instance>
+    <instance familyname="Norsveiga" stylename="Black Italic" filename="instances/Norsveiga-BlackItalic.ufo" postscriptfontname="Norsveiga-BlackItalic" stylemapfamilyname="Norsveiga Black" stylemapstylename="italic">
+      <location>
+        <dimension name="Optical Size" uservalue="14"/>
+        <dimension name="Weight" uservalue="900"/>
+      </location>
+    </instance>
+  </instances>
+  <lib>
+    <dict>
+      <key>public.skipExportGlyphs</key>
+      <array>
+        <string>Ii-cy.tail</string>
+        <string>Ksi-cy.base</string>
+        <string>ii-cy.tail</string>
+        <string>ii-cy.tail.sc</string>
+        <string>ksi-cy.base</string>
+        <string>ksi-cy.base.sc</string>
+      </array>
+    </dict>
+  </lib>
+</designspace>

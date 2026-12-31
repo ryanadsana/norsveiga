@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tau-coptic" format="2">
+  <advance width="800"/>
+  <unicode hex="2CA7"/>
+  <anchor x="496" y="1080" name="top"/>
+  <anchor x="316" y="0" name="bottom"/>
+  <anchor x="297" y="-3" name="cedilla"/>
+  <anchor x="384" y="465" name="center"/>
+  <anchor x="360" y="0" name="ogonek"/>
+  <outline>
+    <component base="te-cy"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kcaron.sc" format="2">
+  <advance width="858"/>
+  <anchor x="480" y="1401" name="top"/>
+  <anchor x="488" y="0" name="bottom"/>
+  <anchor x="697" y="0" name="ogonek"/>
+  <outline>
+    <component base="k.sc"/>
+    <component base="caroncomb" xOffset="485" yOffset="-11"/>
+  </outline>
+</glyph>

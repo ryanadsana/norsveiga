@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zdotbelow.sc" format="2">
+  <advance width="1009"/>
+  <anchor x="509" y="1088" name="top"/>
+  <anchor x="509" y="-333" name="bottom"/>
+  <anchor x="514" y="520" name="center"/>
+  <outline>
+    <component base="z.sc"/>
+    <component base="dotbelowcomb" xOffset="509" yOffset="-22"/>
+  </outline>
+</glyph>

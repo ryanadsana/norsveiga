@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acaron" format="2">
+  <advance width="1333"/>
+  <unicode hex="01CE"/>
+  <anchor x="540" y="0" name="bottom"/>
+  <anchor x="756" y="0" name="ogonek"/>
+  <anchor x="816" y="1485" name="top"/>
+  <anchor x="533" y="0" name="cedilla"/>
+  <outline>
+    <component base="a"/>
+    <component base="caroncomb" xOffset="660" yOffset="145"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

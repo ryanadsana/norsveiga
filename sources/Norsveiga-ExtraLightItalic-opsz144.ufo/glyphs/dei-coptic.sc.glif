@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dei-coptic.sc" format="2">
+  <advance width="880"/>
+  <anchor x="531" y="1040" name="top"/>
+  <anchor x="358" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="99" y="724" type="line"/>
+      <point x="858" y="724" type="line"/>
+      <point x="870" y="799" type="line"/>
+      <point x="111" y="799" type="line"/>
+    </contour>
+    <contour>
+      <point x="75" y="581" type="line"/>
+      <point x="164" y="581" type="line"/>
+      <point x="200" y="799" type="line"/>
+      <point x="111" y="799" type="line"/>
+    </contour>
+    <contour>
+      <point x="745" y="581" type="line"/>
+      <point x="834" y="581" type="line"/>
+      <point x="870" y="799" type="line"/>
+      <point x="781" y="799" type="line"/>
+    </contour>
+    <contour>
+      <point x="312" y="0" type="line"/>
+      <point x="402" y="0" type="line"/>
+      <point x="563" y="966" type="line"/>
+      <point x="473" y="966" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

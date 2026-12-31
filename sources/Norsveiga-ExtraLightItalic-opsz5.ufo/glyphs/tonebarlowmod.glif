@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tonebarlowmod" format="2">
+  <advance width="689"/>
+  <unicode hex="02E8"/>
+  <outline>
+    <contour>
+      <point x="400" y="0" type="line"/>
+      <point x="483" y="0" type="line"/>
+      <point x="723" y="1440" type="line"/>
+      <point x="640" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="96" y="339" type="line"/>
+      <point x="540" y="339" type="line"/>
+      <point x="554" y="423" type="line"/>
+      <point x="110" y="423" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

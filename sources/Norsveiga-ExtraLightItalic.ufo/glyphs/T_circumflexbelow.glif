@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tcircumflexbelow" format="2">
+  <advance width="1175"/>
+  <unicode hex="1E70"/>
+  <anchor x="424" y="-466" name="bottom"/>
+  <anchor x="487" y="-4" name="cedilla"/>
+  <anchor x="613" y="666" name="center"/>
+  <anchor x="575" y="0" name="ogonek"/>
+  <anchor x="743" y="1452" name="top"/>
+  <outline>
+    <component base="T"/>
+    <component base="circumflexbelowcomb" xOffset="548" yOffset="-22"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

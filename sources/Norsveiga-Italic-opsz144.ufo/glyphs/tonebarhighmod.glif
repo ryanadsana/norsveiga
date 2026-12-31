@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tonebarhighmod" format="2">
+  <advance width="711"/>
+  <unicode hex="02E6"/>
+  <outline>
+    <contour>
+      <point x="396" y="0" type="line"/>
+      <point x="536" y="0" type="line"/>
+      <point x="776" y="1440" type="line"/>
+      <point x="636" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="166" y="975" type="line"/>
+      <point x="699" y="975" type="line"/>
+      <point x="722" y="1115" type="line"/>
+      <point x="189" y="1115" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

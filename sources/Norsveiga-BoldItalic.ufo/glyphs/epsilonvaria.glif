@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="epsilonvaria" format="2">
+  <advance width="983"/>
+  <unicode hex="1F72"/>
+  <anchor x="623" y="1369" name="top"/>
+  <anchor x="398" y="0" name="bottom"/>
+  <anchor x="599" y="0" name="ogonek"/>
+  <anchor x="427" y="5" name="cedilla"/>
+  <outline>
+    <component base="epsilon"/>
+    <component base="gravecomb" xOffset="501" yOffset="55"/>
+  </outline>
+</glyph>

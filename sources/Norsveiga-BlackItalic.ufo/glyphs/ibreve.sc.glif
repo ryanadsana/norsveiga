@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ibreve.sc" format="2">
+  <advance width="581"/>
+  <anchor x="442" y="1455" name="top"/>
+  <anchor x="199" y="0" name="bottom"/>
+  <anchor x="58" y="0" name="ogonek"/>
+  <anchor x="110" y="0" name="cedilla"/>
+  <outline>
+    <component base="i.sc"/>
+    <component base="brevecomb" xOffset="310" yOffset="60"/>
+  </outline>
+</glyph>

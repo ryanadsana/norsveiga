@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="softsign-cy.sc" format="2">
+  <advance width="1047"/>
+  <anchor x="648" y="1101" name="top"/>
+  <anchor x="465" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="511" y="1067" type="line"/>
+      <point x="211" y="1067" type="line"/>
+      <point x="34" y="0" type="line"/>
+      <point x="500" y="0" type="line" smooth="yes"/>
+      <point x="611" y="0"/>
+      <point x="801" y="81"/>
+      <point x="937" y="241"/>
+      <point x="954" y="343" type="qcurve" smooth="yes"/>
+      <point x="974" y="463"/>
+      <point x="874" y="664"/>
+      <point x="656" y="783"/>
+      <point x="518" y="783" type="qcurve" smooth="yes"/>
+      <point x="463" y="783" type="line"/>
+    </contour>
+    <contour>
+      <point x="380" y="281" type="line"/>
+      <point x="415" y="495" type="line"/>
+      <point x="500" y="495" type="line" smooth="yes"/>
+      <point x="554" y="495"/>
+      <point x="628" y="467"/>
+      <point x="663" y="416"/>
+      <point x="657" y="380" type="qcurve" smooth="yes"/>
+      <point x="652" y="350"/>
+      <point x="610" y="303"/>
+      <point x="544" y="281"/>
+      <point x="497" y="281" type="qcurve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

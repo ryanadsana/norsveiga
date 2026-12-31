@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upsilon" format="2">
+  <advance width="1461"/>
+  <unicode hex="03C5"/>
+  <anchor x="731" y="1132" name="top"/>
+  <anchor x="731" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="450" y="1097" type="line"/>
+      <point x="171" y="1097" type="line"/>
+      <point x="171" y="549" type="line" smooth="yes"/>
+      <point x="171" y="310"/>
+      <point x="335" y="142" type="qcurve" smooth="yes"/>
+      <point x="499" y="-26"/>
+      <point x="731" y="-26" type="qcurve" smooth="yes"/>
+      <point x="963" y="-26"/>
+      <point x="1127" y="142" type="qcurve" smooth="yes"/>
+      <point x="1291" y="310"/>
+      <point x="1291" y="548" type="qcurve" smooth="yes"/>
+      <point x="1291" y="1097" type="line"/>
+      <point x="1012" y="1097" type="line"/>
+      <point x="1012" y="549" type="line" smooth="yes"/>
+      <point x="1012" y="420"/>
+      <point x="929" y="327" type="qcurve" smooth="yes"/>
+      <point x="847" y="236"/>
+      <point x="731" y="236" type="qcurve" smooth="yes"/>
+      <point x="614" y="236"/>
+      <point x="532" y="327" type="qcurve" smooth="yes"/>
+      <point x="449" y="420"/>
+      <point x="450" y="549" type="qcurve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

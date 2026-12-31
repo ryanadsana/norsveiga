@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="khei-coptic" format="2">
+  <advance width="1099"/>
+  <unicode hex="03E7"/>
+  <anchor x="548" y="1056" name="top"/>
+  <anchor x="549" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="129" y="0" type="line"/>
+      <point x="452" y="0" type="line"/>
+      <point x="452" y="1230" type="line"/>
+      <point x="129" y="1230" type="line"/>
+    </contour>
+    <contour>
+      <point x="130" y="705" type="line"/>
+      <point x="452" y="705" type="line"/>
+      <point x="452" y="733" type="line" smooth="yes"/>
+      <point x="452" y="816"/>
+      <point x="469" y="926"/>
+      <point x="502" y="962"/>
+      <point x="543" y="962" type="qcurve" smooth="yes"/>
+      <point x="583" y="962"/>
+      <point x="622" y="929"/>
+      <point x="644" y="844"/>
+      <point x="644" y="771" type="qcurve"/>
+      <point x="644" y="11" type="line" smooth="yes"/>
+      <point x="644" y="-21"/>
+      <point x="627" y="-75"/>
+      <point x="611" y="-96" type="qcurve" smooth="yes"/>
+      <point x="596" y="-122"/>
+      <point x="564" y="-145"/>
+      <point x="545" y="-145" type="qcurve"/>
+      <point x="346" y="-145" type="line"/>
+      <point x="346" y="-415" type="line"/>
+      <point x="537" y="-415" type="line"/>
+      <point x="655" y="-415"/>
+      <point x="852" y="-303"/>
+      <point x="969" y="-108"/>
+      <point x="969" y="7" type="qcurve" smooth="yes"/>
+      <point x="969" y="755" type="line"/>
+      <point x="969" y="922"/>
+      <point x="877" y="1128"/>
+      <point x="672" y="1253"/>
+      <point x="546" y="1253" type="qcurve" smooth="yes"/>
+      <point x="422" y="1253"/>
+      <point x="222" y="1134"/>
+      <point x="130" y="927"/>
+      <point x="130" y="767" type="qcurve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

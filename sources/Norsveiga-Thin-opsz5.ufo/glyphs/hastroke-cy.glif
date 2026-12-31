@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hastroke-cy" format="2">
+  <advance width="1153"/>
+  <unicode hex="04FF"/>
+  <anchor x="577" y="1115" name="top"/>
+  <anchor x="577" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="1021" y="1039" type="line"/>
+      <point x="924" y="1039" type="line"/>
+      <point x="113" y="0" type="line"/>
+      <point x="212" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="243" y="1039" type="line"/>
+      <point x="142" y="1039" type="line"/>
+      <point x="939" y="0" type="line"/>
+      <point x="1041" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="296" y="487" type="line"/>
+      <point x="858" y="487" type="line"/>
+      <point x="858" y="552" type="line"/>
+      <point x="296" y="552" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

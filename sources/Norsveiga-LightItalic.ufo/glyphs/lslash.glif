@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lslash" format="2">
+  <advance width="453"/>
+  <unicode hex="0142"/>
+  <anchor x="141" y="0" name="bottom"/>
+  <anchor x="140" y="0" name="cedilla"/>
+  <anchor x="271" y="850" name="center"/>
+  <anchor x="204" y="0" name="ogonek"/>
+  <anchor x="399" y="1550" name="top"/>
+  <anchor x="558" y="1550" name="topright"/>
+  <outline>
+    <contour>
+      <point x="42" y="643" type="line"/>
+      <point x="269" y="777" type="line"/>
+      <point x="287" y="777" type="line"/>
+      <point x="501" y="909" type="line"/>
+      <point x="524" y="1040" type="line"/>
+      <point x="297" y="902" type="line"/>
+      <point x="277" y="902" type="line"/>
+      <point x="63" y="769" type="line"/>
+    </contour>
+    <contour>
+      <point x="77" y="0" type="line"/>
+      <point x="206" y="0" type="line"/>
+      <point x="466" y="1550" type="line"/>
+      <point x="337" y="1550" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

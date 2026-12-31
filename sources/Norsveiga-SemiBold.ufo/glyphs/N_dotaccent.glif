@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ndotaccent" format="2">
+  <advance width="1588"/>
+  <unicode hex="1E44"/>
+  <anchor x="794" y="0" name="bottom"/>
+  <anchor x="1406" y="0" name="ogonek"/>
+  <anchor x="794" y="1779" name="top"/>
+  <outline>
+    <component base="N"/>
+    <component base="dotaccentcomb.case" xOffset="794" yOffset="29"/>
+  </outline>
+</glyph>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gravecomb_macroncomb.case" format="2">
+  <anchor x="150" y="1461" name="_top"/>
+  <anchor x="190" y="1845" name="top"/>
+  <outline>
+    <component base="gravecomb.case" xOffset="-10"/>
+    <component base="macroncomb.case" xOffset="9" yOffset="247"/>
+  </outline>
+</glyph>

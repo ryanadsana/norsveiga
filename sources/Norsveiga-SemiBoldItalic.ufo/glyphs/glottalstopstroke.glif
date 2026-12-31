@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="glottalstopstroke" format="2">
+  <advance width="1105"/>
+  <unicode hex="02A1"/>
+  <anchor x="694" y="1430" name="top"/>
+  <anchor x="454" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="319" y="0" type="line"/>
+      <point x="564" y="0" type="line"/>
+      <point x="669" y="630" type="line"/>
+      <point x="748" y="631"/>
+      <point x="896" y="684"/>
+      <point x="1018" y="784"/>
+      <point x="1097" y="924"/>
+      <point x="1110" y="1002" type="qcurve" smooth="yes"/>
+      <point x="1125" y="1094"/>
+      <point x="1071" y="1261"/>
+      <point x="938" y="1395"/>
+      <point x="759" y="1466"/>
+      <point x="652" y="1466" type="qcurve" smooth="yes"/>
+      <point x="552" y="1466"/>
+      <point x="375" y="1404"/>
+      <point x="238" y="1286"/>
+      <point x="162" y="1130"/>
+      <point x="158" y="1039" type="qcurve"/>
+      <point x="428" y="1039" type="line"/>
+      <point x="428" y="1091"/>
+      <point x="483" y="1177"/>
+      <point x="584" y="1227"/>
+      <point x="644" y="1227" type="qcurve" smooth="yes"/>
+      <point x="691" y="1227"/>
+      <point x="766" y="1197"/>
+      <point x="821" y="1137"/>
+      <point x="843" y="1062"/>
+      <point x="836" y="1017" type="qcurve" smooth="yes"/>
+      <point x="829" y="975"/>
+      <point x="787" y="902"/>
+      <point x="716" y="846"/>
+      <point x="625" y="817"/>
+      <point x="569" y="817" type="qcurve" smooth="yes"/>
+      <point x="546" y="817"/>
+      <point x="501" y="822"/>
+      <point x="480" y="831"/>
+      <point x="459" y="839" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="145" y="336" type="line"/>
+      <point x="879" y="336" type="line"/>
+      <point x="911" y="528" type="line"/>
+      <point x="177" y="528" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

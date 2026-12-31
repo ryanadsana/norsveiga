@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hmod" format="2">
+  <advance width="882"/>
+  <unicode hex="02B0"/>
+  <outline>
+    <contour>
+      <point x="118" y="552" type="line"/>
+      <point x="284" y="552" type="line"/>
+      <point x="359" y="1000" type="line"/>
+      <point x="367" y="1048"/>
+      <point x="416" y="1115"/>
+      <point x="492" y="1151"/>
+      <point x="540" y="1151" type="qcurve" smooth="yes"/>
+      <point x="595" y="1151"/>
+      <point x="667" y="1104"/>
+      <point x="696" y="1018"/>
+      <point x="686" y="958" type="qcurve" smooth="yes"/>
+      <point x="618" y="552" type="line"/>
+      <point x="784" y="552" type="line"/>
+      <point x="856" y="984" type="line"/>
+      <point x="871" y="1074"/>
+      <point x="816" y="1216"/>
+      <point x="693" y="1297"/>
+      <point x="611" y="1297" type="qcurve" smooth="yes"/>
+      <point x="540" y="1297"/>
+      <point x="420" y="1233"/>
+      <point x="386" y="1182" type="qcurve"/>
+      <point x="389" y="1182" type="line"/>
+      <point x="467" y="1644" type="line"/>
+      <point x="301" y="1644" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

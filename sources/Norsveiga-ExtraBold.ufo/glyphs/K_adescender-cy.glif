@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Kadescender-cy" format="2">
+  <advance width="1351"/>
+  <unicode hex="049A"/>
+  <anchor x="750" y="1423" name="top"/>
+  <anchor x="750" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="161" y="0" type="line"/>
+      <point x="482" y="0" type="line"/>
+      <point x="482" y="316" type="line"/>
+      <point x="483" y="316" type="line"/>
+      <point x="647" y="541" type="line"/>
+      <point x="969" y="0" type="line"/>
+      <point x="1341" y="0" type="line"/>
+      <point x="852" y="824" type="line"/>
+      <point x="1303" y="1440" type="line"/>
+      <point x="897" y="1440" type="line"/>
+      <point x="483" y="875" type="line"/>
+      <point x="482" y="875" type="line"/>
+      <point x="482" y="1440" type="line"/>
+      <point x="161" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="1340" y="-317" type="line"/>
+      <point x="1340" y="0" type="line"/>
+      <point x="1328" y="20" type="line"/>
+      <point x="1000" y="20" type="line"/>
+      <point x="1000" y="0" type="line"/>
+      <point x="1000" y="-317" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

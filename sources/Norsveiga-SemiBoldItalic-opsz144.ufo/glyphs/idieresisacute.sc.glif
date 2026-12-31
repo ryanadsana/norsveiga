@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="idieresisacute.sc" format="2">
+  <advance width="462"/>
+  <anchor x="446" y="1824" name="top"/>
+  <anchor x="141" y="0" name="bottom"/>
+  <anchor x="41" y="0" name="ogonek"/>
+  <anchor x="54" y="0" name="cedilla"/>
+  <outline>
+    <component base="i.sc"/>
+    <component base="dieresiscomb" xOffset="230" yOffset="-5"/>
+    <component base="acutecomb" xOffset="309" yOffset="498"/>
+  </outline>
+</glyph>

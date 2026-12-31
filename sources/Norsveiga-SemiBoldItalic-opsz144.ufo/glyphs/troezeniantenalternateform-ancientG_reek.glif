@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="troezeniantenalternateform-ancientGreek" format="2">
+  <advance width="1374"/>
+  <unicode hex="10161"/>
+  <anchor x="838" y="1431" name="top"/>
+  <anchor x="600" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="514" y="1200" type="line"/>
+      <point x="1084" y="1200" type="line"/>
+      <point x="1390" y="1440" type="line"/>
+      <point x="289" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="49" y="0" type="line"/>
+      <point x="1150" y="0" type="line"/>
+      <point x="924" y="240" type="line"/>
+      <point x="354" y="240" type="line"/>
+    </contour>
+    <contour>
+      <point x="534" y="1440" type="line"/>
+      <point x="289" y="1440" type="line"/>
+      <point x="906" y="0" type="line"/>
+      <point x="1150" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1390" y="1440" type="line"/>
+      <point x="1145" y="1440" type="line"/>
+      <point x="49" y="0" type="line"/>
+      <point x="294" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

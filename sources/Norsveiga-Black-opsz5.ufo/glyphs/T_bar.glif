@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tbar" format="2">
+  <advance width="1446"/>
+  <unicode hex="0166"/>
+  <anchor x="721" y="0" name="bottom"/>
+  <anchor x="730" y="0" name="cedilla"/>
+  <anchor x="721" y="666" name="center"/>
+  <anchor x="807" y="0" name="ogonek"/>
+  <anchor x="721" y="1420" name="top"/>
+  <outline>
+    <contour>
+      <point x="171" y="583" type="line"/>
+      <point x="1274" y="583" type="line"/>
+      <point x="1274" y="842" type="line"/>
+      <point x="171" y="842" type="line"/>
+    </contour>
+    <contour>
+      <point x="548" y="0" type="line"/>
+      <point x="899" y="0" type="line"/>
+      <point x="899" y="1280" type="line"/>
+      <point x="548" y="1280" type="line"/>
+    </contour>
+    <contour>
+      <point x="142" y="1096" type="line"/>
+      <point x="1301" y="1096" type="line"/>
+      <point x="1301" y="1440" type="line"/>
+      <point x="142" y="1440" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

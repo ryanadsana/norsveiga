@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="abrevetilde.sc" format="2">
+  <advance width="1095"/>
+  <anchor x="765" y="1845" name="top"/>
+  <anchor x="456" y="0" name="bottom"/>
+  <anchor x="803" y="0" name="ogonek"/>
+  <anchor x="461" y="0" name="cedilla"/>
+  <outline>
+    <component base="a.sc"/>
+    <component base="brevecomb_tildecomb" xOffset="579" yOffset="55"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

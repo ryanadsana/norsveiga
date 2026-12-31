@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="u1DF00" format="2">
+  <advance width="1689"/>
+  <unicode hex="1DF00"/>
+  <anchor x="1301" y="1550" name="top"/>
+  <anchor x="1001" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="1069" y="382" type="qcurve" smooth="yes"/>
+      <point x="1205" y="382"/>
+      <point x="1382" y="452"/>
+      <point x="1458" y="552"/>
+      <point x="1458" y="616" type="qcurve"/>
+      <point x="1209" y="616" type="line"/>
+      <point x="1208" y="588"/>
+      <point x="1176" y="544"/>
+      <point x="1116" y="520"/>
+      <point x="1069" y="520" type="qcurve" smooth="yes"/>
+      <point x="1026" y="520"/>
+      <point x="967" y="538"/>
+      <point x="773" y="622"/>
+      <point x="617" y="653"/>
+      <point x="510" y="653" type="qcurve" smooth="yes"/>
+      <point x="374" y="653"/>
+      <point x="198" y="586"/>
+      <point x="121" y="485"/>
+      <point x="121" y="420" type="qcurve"/>
+      <point x="352" y="420" type="line"/>
+      <point x="354" y="446"/>
+      <point x="390" y="491"/>
+      <point x="460" y="515"/>
+      <point x="512" y="515" type="qcurve" smooth="yes"/>
+      <point x="560" y="515"/>
+      <point x="617" y="497"/>
+      <point x="802" y="413"/>
+      <point x="958" y="382"/>
+    </contour>
+    <component base="fengdigraph"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

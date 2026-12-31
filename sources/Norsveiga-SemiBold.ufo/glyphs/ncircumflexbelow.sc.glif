@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ncircumflexbelow.sc" format="2">
+  <advance width="1245"/>
+  <anchor x="622" y="1092" name="top"/>
+  <anchor x="622" y="-498" name="bottom"/>
+  <anchor x="1088" y="0" name="ogonek"/>
+  <outline>
+    <component base="n.sc"/>
+    <component base="circumflexbelowcomb" xOffset="620" yOffset="-22"/>
+  </outline>
+</glyph>

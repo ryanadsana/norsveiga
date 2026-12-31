@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="daggerdbl" format="2">
+  <advance width="1270"/>
+  <unicode hex="2021"/>
+  <outline>
+    <contour>
+      <point x="486" y="-345" type="line"/>
+      <point x="784" y="-345" type="line"/>
+      <point x="784" y="1465" type="line"/>
+      <point x="486" y="1465" type="line"/>
+    </contour>
+    <contour>
+      <point x="136" y="6" type="line"/>
+      <point x="1134" y="6" type="line"/>
+      <point x="1134" y="291" type="line"/>
+      <point x="136" y="291" type="line"/>
+    </contour>
+    <contour>
+      <point x="136" y="829" type="line"/>
+      <point x="1134" y="829" type="line"/>
+      <point x="1134" y="1114" type="line"/>
+      <point x="136" y="1114" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

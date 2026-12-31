@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ge-cy" format="2">
+  <advance width="749"/>
+  <unicode hex="0433"/>
+  <anchor x="528" y="1038" name="top"/>
+  <anchor x="355" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="65" y="0" type="line"/>
+      <point x="134" y="0" type="line"/>
+      <point x="292" y="959" type="line"/>
+      <point x="224" y="959" type="line"/>
+    </contour>
+    <contour>
+      <point x="214" y="898" type="line"/>
+      <point x="794" y="898" type="line"/>
+      <point x="805" y="959" type="line"/>
+      <point x="224" y="959" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

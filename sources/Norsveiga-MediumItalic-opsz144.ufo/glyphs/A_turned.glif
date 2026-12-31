@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Aturned" format="2">
+  <advance width="1317"/>
+  <unicode hex="2C6F"/>
+  <anchor x="819" y="1437" name="top"/>
+  <anchor x="578" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="1507" y="1440" type="line"/>
+      <point x="1261" y="1440" type="line"/>
+      <point x="1009" y="1022" type="line"/>
+      <point x="987" y="981" type="line"/>
+      <point x="623" y="376" type="line"/>
+      <point x="465" y="983" type="line"/>
+      <point x="456" y="1023" type="line"/>
+      <point x="342" y="1440" type="line"/>
+      <point x="117" y="1440" type="line"/>
+      <point x="562" y="-52" type="line"/>
+    </contour>
+    <contour>
+      <point x="1153" y="1066" type="line"/>
+      <point x="362" y="1066" type="line"/>
+      <point x="329" y="871" type="line"/>
+      <point x="1120" y="871" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

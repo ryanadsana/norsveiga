@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cstroke" format="2">
+  <advance width="1105"/>
+  <unicode hex="023C"/>
+  <anchor x="625" y="1086" name="top"/>
+  <anchor x="626" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="90" y="20" type="line"/>
+      <point x="186" y="-52" type="line"/>
+      <point x="1028" y="1012" type="line"/>
+      <point x="934" y="1086" type="line"/>
+    </contour>
+    <component base="c"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

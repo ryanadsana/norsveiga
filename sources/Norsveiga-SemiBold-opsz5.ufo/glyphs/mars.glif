@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mars" format="2">
+  <advance width="1786"/>
+  <unicode hex="2642"/>
+  <anchor x="893" y="1430" name="top"/>
+  <anchor x="893" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="1051" y="432" type="qcurve"/>
+      <point x="1051" y="611"/>
+      <point x="798" y="864"/>
+      <point x="440" y="864"/>
+      <point x="187" y="611"/>
+      <point x="187" y="253"/>
+      <point x="440" y="0"/>
+      <point x="798" y="0"/>
+      <point x="1051" y="253"/>
+    </contour>
+    <contour>
+      <point x="858" y="432" type="qcurve"/>
+      <point x="858" y="333"/>
+      <point x="718" y="193"/>
+      <point x="520" y="193"/>
+      <point x="380" y="333"/>
+      <point x="380" y="531"/>
+      <point x="520" y="671"/>
+      <point x="718" y="671"/>
+      <point x="858" y="531"/>
+    </contour>
+    <contour>
+      <point x="857" y="787" type="line"/>
+      <point x="974" y="670" type="line"/>
+      <point x="1578" y="1273" type="line"/>
+      <point x="1461" y="1390" type="line"/>
+    </contour>
+    <contour>
+      <point x="1139" y="1252" type="line"/>
+      <point x="1599" y="1252" type="line"/>
+      <point x="1599" y="1411" type="line"/>
+      <point x="1139" y="1411" type="line"/>
+    </contour>
+    <contour>
+      <point x="1440" y="951" type="line"/>
+      <point x="1599" y="951" type="line"/>
+      <point x="1599" y="1411" type="line"/>
+      <point x="1440" y="1411" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

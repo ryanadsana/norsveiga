@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tenge" format="2">
+  <advance width="1280"/>
+  <unicode hex="20B8"/>
+  <outline>
+    <contour>
+      <point x="71" y="1240" type="line"/>
+      <point x="1207" y="1240" type="line"/>
+      <point x="1207" y="1440" type="line"/>
+      <point x="71" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="71" y="865" type="line"/>
+      <point x="1207" y="865" type="line"/>
+      <point x="1207" y="1132" type="line"/>
+      <point x="71" y="1132" type="line"/>
+    </contour>
+    <contour>
+      <point x="480" y="0" type="line"/>
+      <point x="801" y="0" type="line"/>
+      <point x="801" y="999" type="line"/>
+      <point x="480" y="999" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

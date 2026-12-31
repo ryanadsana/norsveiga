@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="etadasiavariaypogegrammeni" format="2">
+  <advance width="1126"/>
+  <unicode hex="1F93"/>
+  <anchor x="570" y="1533" name="top"/>
+  <anchor x="570" y="-406" name="bottom"/>
+  <outline>
+    <component base="eta"/>
+    <component base="dasiavariacomb" xOffset="570" yOffset="-12"/>
+    <component base="ypogegrammenicomb" xOffset="570" yOffset="-55"/>
+  </outline>
+</glyph>

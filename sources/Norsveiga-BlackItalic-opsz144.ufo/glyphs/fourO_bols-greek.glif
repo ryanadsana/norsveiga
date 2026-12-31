@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fourObols-greek" format="2">
+  <advance width="1219"/>
+  <unicode hex="1017F"/>
+  <anchor x="755" y="1416" name="top"/>
+  <anchor x="520" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="28" y="0" type="line"/>
+      <point x="393" y="0" type="line"/>
+      <point x="545" y="914" type="line" smooth="yes"/>
+      <point x="555" y="974"/>
+      <point x="596" y="1017" type="qcurve" smooth="yes"/>
+      <point x="638" y="1061"/>
+      <point x="695" y="1076" type="qcurve" smooth="yes"/>
+      <point x="748" y="1090"/>
+      <point x="796" y="1069" type="qcurve" smooth="yes"/>
+      <point x="844" y="1048"/>
+      <point x="863" y="999" type="qcurve"/>
+      <point x="1210" y="1176" type="line"/>
+      <point x="1147" y="1331"/>
+      <point x="992" y="1400" type="qcurve" smooth="yes"/>
+      <point x="837" y="1469"/>
+      <point x="656" y="1422" type="qcurve" smooth="yes"/>
+      <point x="475" y="1375"/>
+      <point x="342" y="1233" type="qcurve" smooth="yes"/>
+      <point x="209" y="1091"/>
+      <point x="179" y="910" type="qcurve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="294" y="497" type="line"/>
+      <point x="658" y="497" type="line"/>
+      <point x="717" y="856" type="line"/>
+      <point x="353" y="856" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

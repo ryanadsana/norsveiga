@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iinvertedbreve.sc" format="2">
+  <advance width="685"/>
+  <anchor x="497" y="1511" name="top"/>
+  <anchor x="252" y="0" name="bottom"/>
+  <anchor x="116" y="0" name="ogonek"/>
+  <anchor x="163" y="0" name="cedilla"/>
+  <outline>
+    <component base="i.sc"/>
+    <component base="breveinvertedcomb" xOffset="375" yOffset="143"/>
+  </outline>
+</glyph>

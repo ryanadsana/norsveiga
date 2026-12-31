@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upancora" format="2">
+  <advance width="1462"/>
+  <unicode hex="2E15"/>
+  <anchor x="731" y="1330" name="top"/>
+  <anchor x="731" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="175" y="0" type="line"/>
+      <point x="481" y="0" type="line"/>
+      <point x="1075" y="990" type="line"/>
+      <point x="856" y="1122" type="line"/>
+    </contour>
+    <contour>
+      <point x="1023" y="728" type="qcurve"/>
+      <point x="1287" y="727" type="line"/>
+      <point x="1290" y="906"/>
+      <point x="1175" y="1047" type="qcurve" smooth="yes"/>
+      <point x="1056" y="1193"/>
+      <point x="872" y="1228" type="qcurve" smooth="yes"/>
+      <point x="683" y="1264"/>
+      <point x="518" y="1172" type="qcurve"/>
+      <point x="652" y="963" type="line"/>
+      <point x="729" y="1007"/>
+      <point x="817" y="990" type="qcurve" smooth="yes"/>
+      <point x="905" y="973"/>
+      <point x="964" y="899" type="qcurve" smooth="yes"/>
+      <point x="1023" y="825"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

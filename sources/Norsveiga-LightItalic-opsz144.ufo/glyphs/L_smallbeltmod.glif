@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lsmallbeltmod" format="2">
+  <advance width="697"/>
+  <unicode hex="1079C"/>
+  <outline>
+    <contour>
+      <point x="239" y="552" type="line"/>
+      <point x="657" y="552" type="line"/>
+      <point x="674" y="649" type="line"/>
+      <point x="359" y="649" type="line"/>
+      <point x="462" y="1267" type="line"/>
+      <point x="358" y="1267" type="line"/>
+    </contour>
+    <contour>
+      <point x="378" y="1075" type="line"/>
+      <point x="258" y="1075" type="line" smooth="yes"/>
+      <point x="215" y="1075"/>
+      <point x="139" y="1033"/>
+      <point x="85" y="964"/>
+      <point x="78" y="921" type="qcurve" smooth="yes"/>
+      <point x="71" y="878"/>
+      <point x="101" y="809"/>
+      <point x="164" y="767"/>
+      <point x="207" y="767" type="qcurve" smooth="yes"/>
+      <point x="425" y="767" type="line"/>
+      <point x="441" y="862" type="line"/>
+      <point x="227" y="862" type="line" smooth="yes"/>
+      <point x="203" y="862"/>
+      <point x="174" y="897"/>
+      <point x="178" y="921" type="qcurve" smooth="yes"/>
+      <point x="182" y="945"/>
+      <point x="222" y="980"/>
+      <point x="247" y="980" type="qcurve" smooth="yes"/>
+      <point x="362" y="980" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

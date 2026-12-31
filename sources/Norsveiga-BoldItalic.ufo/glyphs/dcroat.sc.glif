@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dcroat.sc" format="2">
+  <advance width="1193"/>
+  <anchor x="655" y="1098" name="top"/>
+  <anchor x="471" y="0" name="bottom"/>
+  <anchor x="537" y="528" name="center"/>
+  <outline>
+    <contour>
+      <point x="-23" y="419" type="line"/>
+      <point x="670" y="419" type="line"/>
+      <point x="703" y="616" type="line"/>
+      <point x="10" y="616" type="line"/>
+    </contour>
+    <contour>
+      <point x="36" y="0" type="line"/>
+      <point x="513" y="0" type="line" smooth="yes"/>
+      <point x="674" y="0"/>
+      <point x="921" y="105"/>
+      <point x="1091" y="314"/>
+      <point x="1114" y="452" type="qcurve" smooth="yes"/>
+      <point x="1142" y="620"/>
+      <point x="1019" y="902"/>
+      <point x="732" y="1059"/>
+      <point x="524" y="1059" type="qcurve" smooth="yes"/>
+      <point x="211" y="1059" type="line"/>
+    </contour>
+    <contour>
+      <point x="349" y="256" type="line"/>
+      <point x="440" y="799" type="line"/>
+      <point x="504" y="799" type="line" smooth="yes"/>
+      <point x="642" y="799"/>
+      <point x="801" y="732"/>
+      <point x="861" y="593"/>
+      <point x="844" y="491" type="qcurve" smooth="yes"/>
+      <point x="830" y="407"/>
+      <point x="752" y="303"/>
+      <point x="618" y="256"/>
+      <point x="507" y="256" type="qcurve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="heraeumoneplethron-ancientGreek" format="2">
+  <advance width="1633"/>
+  <unicode hex="10158"/>
+  <anchor x="817" y="1423" name="top"/>
+  <anchor x="817" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="120" y="0" type="line"/>
+      <point x="411" y="0" type="line"/>
+      <point x="411" y="1440" type="line"/>
+      <point x="120" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="266" y="1137" type="line"/>
+      <point x="1353" y="1137" type="line"/>
+      <point x="1353" y="1440" type="line"/>
+      <point x="266" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="1192" y="835" type="line"/>
+      <point x="1513" y="835" type="line"/>
+      <point x="1513" y="1440" type="line"/>
+      <point x="1192" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="1012" y="842" type="qcurve" smooth="yes"/>
+      <point x="1012" y="883"/>
+      <point x="981" y="958"/>
+      <point x="923" y="1015"/>
+      <point x="849" y="1046"/>
+      <point x="808" y="1046" type="qcurve" smooth="yes"/>
+      <point x="767" y="1046"/>
+      <point x="693" y="1015"/>
+      <point x="635" y="958"/>
+      <point x="604" y="883"/>
+      <point x="604" y="842" type="qcurve" smooth="yes"/>
+      <point x="604" y="802"/>
+      <point x="635" y="727"/>
+      <point x="693" y="670"/>
+      <point x="767" y="639"/>
+      <point x="808" y="639" type="qcurve" smooth="yes"/>
+      <point x="849" y="639"/>
+      <point x="923" y="670"/>
+      <point x="981" y="727"/>
+      <point x="1012" y="802"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

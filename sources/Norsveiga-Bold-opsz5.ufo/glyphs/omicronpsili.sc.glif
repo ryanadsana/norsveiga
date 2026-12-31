@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omicronpsili.sc" format="2">
+  <advance width="1398"/>
+  <anchor x="699" y="1653" name="top"/>
+  <anchor x="699" y="0" name="bottom"/>
+  <anchor x="713" y="0" name="cedilla"/>
+  <anchor x="713" y="549" name="center"/>
+  <anchor x="720" y="0" name="ogonek"/>
+  <anchor x="1038" y="1097" name="topright"/>
+  <outline>
+    <component base="omicron.sc"/>
+    <component base="commaabovecomb" xOffset="699" yOffset="129"/>
+  </outline>
+</glyph>

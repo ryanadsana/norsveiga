@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Alphamacron" format="2">
+  <advance width="1296"/>
+  <unicode hex="1FB9"/>
+  <anchor x="554" y="0" name="bottom"/>
+  <anchor x="1111" y="0" name="ogonek"/>
+  <anchor x="824" y="1612" name="top"/>
+  <anchor x="629" y="0" name="cedilla"/>
+  <outline>
+    <component base="Alpha"/>
+    <component base="macroncomb.case" xOffset="644" yOffset="-9"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

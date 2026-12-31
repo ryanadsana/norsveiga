@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Pdotaccent" format="2">
+  <advance width="1122"/>
+  <unicode hex="1E56"/>
+  <anchor x="264" y="0" name="bottom"/>
+  <anchor x="344" y="0" name="ogonek"/>
+  <anchor x="568" y="1584" name="top"/>
+  <outline>
+    <component base="P"/>
+    <component base="dotaccentcomb.case" xOffset="567" yOffset="32"/>
+  </outline>
+</glyph>

@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ohornhookabove" format="2">
+  <advance width="1182"/>
+  <unicode hex="1EDF"/>
+  <anchor x="507" y="0" name="bottom"/>
+  <anchor x="559" y="0" name="cedilla"/>
+  <anchor x="598" y="518" name="center"/>
+  <anchor x="560" y="0" name="ogonek"/>
+  <anchor x="734" y="1422" name="top"/>
+  <anchor x="972" y="1030" name="topright"/>
+  <outline>
+    <component base="o"/>
+    <component base="horncomb" xOffset="558" yOffset="-1"/>
+    <component base="hookabovecomb" xOffset="604" yOffset="55"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

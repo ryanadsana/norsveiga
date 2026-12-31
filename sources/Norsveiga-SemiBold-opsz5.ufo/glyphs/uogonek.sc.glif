@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uogonek.sc" format="2">
+  <advance width="1241"/>
+  <anchor x="620" y="1130" name="top"/>
+  <anchor x="620" y="0" name="bottom"/>
+  <anchor x="644" y="2" name="ogonek"/>
+  <anchor x="1087" y="1089" name="topright"/>
+  <anchor x="620" y="0" name="cedilla"/>
+  <outline>
+    <component base="u.sc"/>
+    <component base="ogonekcomb" xOffset="585"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

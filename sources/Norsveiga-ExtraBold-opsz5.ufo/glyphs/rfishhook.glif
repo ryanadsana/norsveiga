@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rfishhook" format="2">
+  <advance width="890"/>
+  <unicode hex="027E"/>
+  <anchor x="504" y="1134" name="top"/>
+  <anchor x="504" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="208" y="709" type="qcurve"/>
+      <point x="208" y="0" type="line"/>
+      <point x="512" y="0" type="line"/>
+      <point x="512" y="690" type="line" smooth="yes"/>
+      <point x="512" y="762"/>
+      <point x="605" y="855"/>
+      <point x="683" y="855" type="qcurve" smooth="yes"/>
+      <point x="711" y="855"/>
+      <point x="785" y="844"/>
+      <point x="798" y="838" type="qcurve"/>
+      <point x="798" y="1108" type="line"/>
+      <point x="765" y="1114"/>
+      <point x="660" y="1122"/>
+      <point x="623" y="1122" type="qcurve" smooth="yes"/>
+      <point x="499" y="1122"/>
+      <point x="317" y="1015"/>
+      <point x="208" y="824"/>
+    </contour>
+  </outline>
+</glyph>

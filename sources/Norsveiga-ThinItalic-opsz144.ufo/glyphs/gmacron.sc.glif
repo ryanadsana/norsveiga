@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gmacron.sc" format="2">
+  <advance width="1167"/>
+  <anchor x="740" y="1320" name="top"/>
+  <anchor x="514" y="0" name="bottom"/>
+  <anchor x="757" y="12" name="ogonek"/>
+  <outline>
+    <component base="g.sc"/>
+    <component base="macroncomb" xOffset="597" yOffset="-11"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

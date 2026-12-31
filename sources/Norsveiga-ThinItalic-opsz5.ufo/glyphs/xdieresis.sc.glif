@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="xdieresis.sc" format="2">
+  <advance width="1076"/>
+  <anchor x="743" y="1713" name="top"/>
+  <anchor x="455" y="0" name="bottom"/>
+  <outline>
+    <component base="x.sc"/>
+    <component base="dieresiscomb" xOffset="551" yOffset="115"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

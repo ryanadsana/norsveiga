@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="epsilonoxia" format="2">
+  <advance width="862"/>
+  <unicode hex="1F73"/>
+  <anchor x="561" y="1362" name="top"/>
+  <anchor x="333" y="0" name="bottom"/>
+  <anchor x="508" y="0" name="ogonek"/>
+  <anchor x="410" y="-2" name="cedilla"/>
+  <outline>
+    <component base="epsilon"/>
+    <component base="acutecomb" xOffset="420" yOffset="55"/>
+  </outline>
+</glyph>

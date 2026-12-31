@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cyrenaictwodrachmas-ancientGreek" format="2">
+  <advance width="1141"/>
+  <unicode hex="1015D"/>
+  <anchor x="720" y="1426" name="top"/>
+  <anchor x="483" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="52" y="0" type="line"/>
+      <point x="342" y="0" type="line"/>
+      <point x="582" y="1440" type="line"/>
+      <point x="292" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="390" y="1162" type="line"/>
+      <point x="1109" y="1162" type="line"/>
+      <point x="1156" y="1440" type="line"/>
+      <point x="437" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="197" y="0" type="line"/>
+      <point x="916" y="0" type="line"/>
+      <point x="962" y="278" type="line"/>
+      <point x="243" y="278" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

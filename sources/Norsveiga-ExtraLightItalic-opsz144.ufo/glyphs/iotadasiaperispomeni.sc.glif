@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iotadasiaperispomeni.sc" format="2">
+  <advance width="322"/>
+  <anchor x="364" y="1712" name="top"/>
+  <anchor x="78" y="0" name="bottom"/>
+  <anchor x="41" y="0" name="ogonek"/>
+  <outline>
+    <component base="iota.sc"/>
+    <component base="dasiaperispomenicomb" xOffset="78" yOffset="-11"/>
+  </outline>
+</glyph>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="epsilonpsili" format="2">
+  <advance width="1052"/>
+  <unicode hex="1F10"/>
+  <anchor x="710" y="1656" name="top"/>
+  <anchor x="434" y="0" name="bottom"/>
+  <anchor x="647" y="0" name="ogonek"/>
+  <anchor x="438" y="8" name="cedilla"/>
+  <outline>
+    <component base="epsilon"/>
+    <component base="commaabovecomb" xOffset="444" yOffset="55"/>
+  </outline>
+</glyph>

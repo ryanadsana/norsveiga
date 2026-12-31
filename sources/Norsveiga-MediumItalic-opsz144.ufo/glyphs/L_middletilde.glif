@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lmiddletilde" format="2">
+  <advance width="1054"/>
+  <unicode hex="2C62"/>
+  <anchor x="474" y="0" name="bottom"/>
+  <anchor x="499" y="1" name="cedilla"/>
+  <anchor x="650" y="762" name="center"/>
+  <anchor x="863" y="0" name="ogonek"/>
+  <anchor x="410" y="1437" name="top"/>
+  <anchor x="758" y="1440" name="topright"/>
+  <outline>
+    <contour>
+      <point x="68" y="0" type="line"/>
+      <point x="865" y="0" type="line"/>
+      <point x="898" y="195" type="line"/>
+      <point x="310" y="195" type="line"/>
+      <point x="517" y="1440" type="line"/>
+      <point x="308" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="56" y="622" type="line"/>
+      <point x="60" y="645"/>
+      <point x="90" y="693"/>
+      <point x="133" y="726"/>
+      <point x="157" y="726" type="qcurve" smooth="yes"/>
+      <point x="187" y="726"/>
+      <point x="223" y="690"/>
+      <point x="240" y="672" type="qcurve" smooth="yes"/>
+      <point x="276" y="634"/>
+      <point x="346" y="583"/>
+      <point x="406" y="583" type="qcurve" smooth="yes"/>
+      <point x="472" y="583"/>
+      <point x="572" y="650"/>
+      <point x="635" y="758"/>
+      <point x="645" y="818" type="qcurve"/>
+      <point x="529" y="818" type="line"/>
+      <point x="525" y="795"/>
+      <point x="496" y="747"/>
+      <point x="452" y="714"/>
+      <point x="428" y="714" type="qcurve" smooth="yes"/>
+      <point x="399" y="714"/>
+      <point x="362" y="750"/>
+      <point x="345" y="768" type="qcurve" smooth="yes"/>
+      <point x="310" y="806"/>
+      <point x="240" y="857"/>
+      <point x="179" y="857" type="qcurve" smooth="yes"/>
+      <point x="113" y="857"/>
+      <point x="14" y="790"/>
+      <point x="-49" y="682"/>
+      <point x="-59" y="622" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

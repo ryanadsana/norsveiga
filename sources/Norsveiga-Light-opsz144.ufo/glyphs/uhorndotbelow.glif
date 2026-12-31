@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uhorndotbelow" format="2">
+  <advance width="1113"/>
+  <unicode hex="1EF1"/>
+  <anchor x="521" y="-254" name="bottom"/>
+  <anchor x="803" y="0" name="ogonek"/>
+  <anchor x="550" y="1041" name="top"/>
+  <anchor x="960" y="990" name="topright"/>
+  <anchor x="521" y="0" name="cedilla"/>
+  <outline>
+    <component base="uhorn"/>
+    <component base="dotbelowcomb" xOffset="521" yOffset="-12"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

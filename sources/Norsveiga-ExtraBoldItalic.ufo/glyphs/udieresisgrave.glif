@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="udieresisgrave" format="2">
+  <advance width="1279"/>
+  <unicode hex="01DC"/>
+  <anchor x="525" y="0" name="bottom"/>
+  <anchor x="869" y="0" name="ogonek"/>
+  <anchor x="864" y="1894" name="top"/>
+  <anchor x="1218" y="1031" name="topright"/>
+  <anchor x="538" y="0" name="cedilla"/>
+  <outline>
+    <component base="u"/>
+    <component base="dieresiscomb" xOffset="655" yOffset="55"/>
+    <component base="gravecomb" xOffset="742" yOffset="580"/>
+  </outline>
+</glyph>

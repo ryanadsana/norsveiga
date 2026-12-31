@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Emacronacute" format="2">
+  <advance width="1126"/>
+  <unicode hex="1E16"/>
+  <anchor x="615" y="0" name="bottom"/>
+  <anchor x="820" y="0" name="ogonek"/>
+  <anchor x="587" y="2018" name="top"/>
+  <anchor x="615" y="0" name="cedilla"/>
+  <outline>
+    <component base="E"/>
+    <component base="macroncomb.case" xOffset="603" yOffset="-8"/>
+    <component base="acutecomb.case" xOffset="594" yOffset="302"/>
+  </outline>
+</glyph>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hermionianfifty-ancientGreek" format="2">
+  <advance width="1476"/>
+  <unicode hex="10168"/>
+  <anchor x="738" y="1418" name="top"/>
+  <anchor x="738" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="133" y="0" type="line"/>
+      <point x="498" y="0" type="line"/>
+      <point x="498" y="1440" type="line"/>
+      <point x="133" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="592" y="1440" type="line"/>
+      <point x="141" y="1440" type="line"/>
+      <point x="1343" y="148" type="line"/>
+      <point x="1343" y="1440" type="line"/>
+      <point x="978" y="1440" type="line"/>
+      <point x="978" y="1025" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

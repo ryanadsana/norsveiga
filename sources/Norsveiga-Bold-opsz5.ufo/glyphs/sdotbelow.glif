@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sdotbelow" format="2">
+  <advance width="1155"/>
+  <unicode hex="1E63"/>
+  <anchor x="585" y="-410" name="bottom"/>
+  <anchor x="755" y="0" name="ogonek"/>
+  <anchor x="597" y="1132" name="top"/>
+  <outline>
+    <component base="s"/>
+    <component base="dotbelowcomb" xOffset="579" yOffset="-60"/>
+  </outline>
+</glyph>

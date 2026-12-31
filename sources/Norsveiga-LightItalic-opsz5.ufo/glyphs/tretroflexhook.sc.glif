@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tretroflexhook.sc" format="2">
+  <advance width="1038"/>
+  <anchor x="619" y="1122" name="top"/>
+  <anchor x="431" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="467" y="-206" type="qcurve" smooth="yes"/>
+      <point x="665" y="991" type="line"/>
+      <point x="530" y="991" type="line"/>
+      <point x="328" y="-228" type="line"/>
+      <point x="313" y="-318"/>
+      <point x="354" y="-425"/>
+      <point x="472" y="-485"/>
+      <point x="564" y="-485" type="qcurve" smooth="yes"/>
+      <point x="596" y="-485"/>
+      <point x="652" y="-477"/>
+      <point x="701" y="-466" type="qcurve"/>
+      <point x="697" y="-343" type="line"/>
+      <point x="672" y="-350"/>
+      <point x="626" y="-357"/>
+      <point x="600" y="-357" type="qcurve" smooth="yes"/>
+      <point x="544" y="-357"/>
+      <point x="478" y="-323"/>
+      <point x="458" y="-260"/>
+    </contour>
+    <contour>
+      <point x="202" y="929" type="line"/>
+      <point x="974" y="929" type="line"/>
+      <point x="995" y="1057" type="line"/>
+      <point x="224" y="1057" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

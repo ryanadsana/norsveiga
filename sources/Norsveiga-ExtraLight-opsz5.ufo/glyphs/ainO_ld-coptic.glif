@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ainOld-coptic" format="2">
+  <advance width="995"/>
+  <unicode hex="2CB5"/>
+  <anchor x="520" y="1124" name="top"/>
+  <anchor x="520" y="-20" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="875" y="1047" type="line"/>
+      <point x="742" y="1047" type="line"/>
+      <point x="135" y="524" type="line"/>
+      <point x="742" y="0" type="line"/>
+      <point x="875" y="0" type="line"/>
+      <point x="268" y="524" type="line"/>
+    </contour>
+    <contour>
+      <point x="595" y="452" type="qcurve" smooth="yes"/>
+      <point x="627" y="452"/>
+      <point x="670" y="495"/>
+      <point x="670" y="525" type="qcurve" smooth="yes"/>
+      <point x="670" y="554"/>
+      <point x="627" y="595"/>
+      <point x="595" y="595" type="qcurve" smooth="yes"/>
+      <point x="563" y="595"/>
+      <point x="521" y="554"/>
+      <point x="521" y="525" type="qcurve" smooth="yes"/>
+      <point x="521" y="495"/>
+      <point x="564" y="452"/>
+    </contour>
+  </outline>
+</glyph>

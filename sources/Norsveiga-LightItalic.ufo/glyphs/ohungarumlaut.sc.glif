@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ohungarumlaut.sc" format="2">
+  <advance width="1217"/>
+  <anchor x="766" y="1461" name="top"/>
+  <anchor x="522" y="0" name="bottom"/>
+  <anchor x="575" y="0" name="cedilla"/>
+  <anchor x="603" y="508" name="center"/>
+  <anchor x="582" y="0" name="ogonek"/>
+  <anchor x="965" y="1015" name="topright"/>
+  <outline>
+    <component base="o.sc"/>
+    <component base="hungarumlautcomb" xOffset="614" yOffset="55"/>
+  </outline>
+</glyph>

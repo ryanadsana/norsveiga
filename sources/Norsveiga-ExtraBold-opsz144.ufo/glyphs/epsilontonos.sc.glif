@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="epsilontonos.sc" format="2">
+  <advance width="883"/>
+  <anchor x="447" y="1320" name="top"/>
+  <anchor x="448" y="0" name="bottom"/>
+  <anchor x="641" y="0" name="ogonek"/>
+  <anchor x="499" y="4" name="cedilla"/>
+  <outline>
+    <component base="epsilon.sc"/>
+    <component base="acutecomb" xOffset="446"/>
+  </outline>
+</glyph>

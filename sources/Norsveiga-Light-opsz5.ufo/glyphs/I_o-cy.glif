@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Io-cy" format="2">
+  <advance width="1253"/>
+  <unicode hex="0401"/>
+  <anchor x="679" y="0" name="bottom"/>
+  <anchor x="883" y="0" name="ogonek"/>
+  <anchor x="660" y="1711" name="top"/>
+  <anchor x="679" y="0" name="cedilla"/>
+  <outline>
+    <component base="Ie-cy"/>
+    <component base="dieresiscomb.case" xOffset="660" yOffset="46"/>
+  </outline>
+</glyph>

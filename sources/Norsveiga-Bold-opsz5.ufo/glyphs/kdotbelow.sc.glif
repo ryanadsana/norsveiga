@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kdotbelow.sc" format="2">
+  <advance width="1182"/>
+  <anchor x="649" y="1132" name="top"/>
+  <anchor x="655" y="-410" name="bottom"/>
+  <anchor x="900" y="0" name="ogonek"/>
+  <outline>
+    <component base="k.sc"/>
+    <component base="dotbelowcomb" xOffset="649" yOffset="-60"/>
+  </outline>
+</glyph>

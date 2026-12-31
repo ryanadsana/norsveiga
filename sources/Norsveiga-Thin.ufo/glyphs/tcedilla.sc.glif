@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tcedilla.sc" format="2">
+  <advance width="862"/>
+  <anchor x="431" y="1078" name="top"/>
+  <anchor x="539" y="-438" name="bottom"/>
+  <anchor x="412" y="-3" name="cedilla"/>
+  <anchor x="426" y="462" name="center"/>
+  <anchor x="478" y="0" name="ogonek"/>
+  <outline>
+    <component base="t.sc"/>
+    <component base="cedillacomb" xOffset="378" yOffset="-31"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

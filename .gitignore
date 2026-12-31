@@ -1,0 +1,17 @@
+.venv/
+.venv-qa/
+venv/
+build/
+instance_ufo/
+instance_ufos/
+master_ufo/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
+out/
+build.stamp
+build.ninja
+.ninja_log
+.norsveiga/

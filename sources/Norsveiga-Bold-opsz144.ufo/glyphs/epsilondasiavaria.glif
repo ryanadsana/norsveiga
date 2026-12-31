@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="epsilondasiavaria" format="2">
+  <advance width="951"/>
+  <unicode hex="1F13"/>
+  <anchor x="470" y="1576" name="top"/>
+  <anchor x="470" y="0" name="bottom"/>
+  <anchor x="671" y="0" name="ogonek"/>
+  <anchor x="498" y="5" name="cedilla"/>
+  <outline>
+    <component base="epsilon"/>
+    <component base="dasiavariacomb" xOffset="470" yOffset="-1"/>
+  </outline>
+</glyph>

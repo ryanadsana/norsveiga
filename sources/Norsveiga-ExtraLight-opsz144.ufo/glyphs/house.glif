@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="house" format="2">
+  <advance width="1245"/>
+  <unicode hex="2302"/>
+  <anchor x="622" y="1080" name="top"/>
+  <anchor x="622" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="167" y="0" type="line"/>
+      <point x="1077" y="0" type="line"/>
+      <point x="1077" y="519" type="line"/>
+      <point x="622" y="985" type="line"/>
+      <point x="167" y="519" type="line"/>
+    </contour>
+    <contour>
+      <point x="253" y="86" type="line"/>
+      <point x="253" y="484" type="line"/>
+      <point x="622" y="861" type="line"/>
+      <point x="991" y="484" type="line"/>
+      <point x="991" y="86" type="line"/>
+    </contour>
+  </outline>
+</glyph>

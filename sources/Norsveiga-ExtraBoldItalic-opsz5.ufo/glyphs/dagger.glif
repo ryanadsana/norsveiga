@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dagger" format="2">
+  <advance width="1249"/>
+  <unicode hex="2020"/>
+  <outline>
+    <contour>
+      <point x="342" y="-345" type="line"/>
+      <point x="609" y="-345" type="line"/>
+      <point x="910" y="1465" type="line"/>
+      <point x="643" y="1465" type="line"/>
+    </contour>
+    <contour>
+      <point x="191" y="853" type="line"/>
+      <point x="1158" y="853" type="line"/>
+      <point x="1200" y="1104" type="line"/>
+      <point x="233" y="1104" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

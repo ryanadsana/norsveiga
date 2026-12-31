@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="obreve.sc" format="2">
+  <advance width="1218"/>
+  <anchor x="609" y="1352" name="top"/>
+  <anchor x="609" y="0" name="bottom"/>
+  <anchor x="623" y="0" name="cedilla"/>
+  <anchor x="611" y="497" name="center"/>
+  <anchor x="630" y="0" name="ogonek"/>
+  <anchor x="933" y="996" name="topright"/>
+  <outline>
+    <component base="o.sc"/>
+    <component base="brevecomb" xOffset="615" yOffset="-9"/>
+  </outline>
+</glyph>

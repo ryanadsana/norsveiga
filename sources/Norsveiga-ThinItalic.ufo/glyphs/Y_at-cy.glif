@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Yat-cy" format="2">
+  <advance width="1159"/>
+  <unicode hex="0462"/>
+  <anchor x="691" y="1456" name="top"/>
+  <anchor x="449" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="464" y="1550" type="line"/>
+      <point x="396" y="1550" type="line"/>
+      <point x="138" y="0" type="line"/>
+      <point x="600" y="0" type="line" smooth="yes"/>
+      <point x="720" y="0"/>
+      <point x="900" y="81"/>
+      <point x="1022" y="232"/>
+      <point x="1039" y="334" type="qcurve" smooth="yes"/>
+      <point x="1061" y="466"/>
+      <point x="971" y="669"/>
+      <point x="769" y="782"/>
+      <point x="608" y="782" type="qcurve" smooth="yes"/>
+      <point x="336" y="782" type="line"/>
+    </contour>
+    <contour>
+      <point x="216" y="62" type="line"/>
+      <point x="326" y="720" type="line"/>
+      <point x="585" y="720" type="line" smooth="yes"/>
+      <point x="725" y="720"/>
+      <point x="907" y="635"/>
+      <point x="990" y="463"/>
+      <point x="971" y="349" type="qcurve" smooth="yes"/>
+      <point x="956" y="259"/>
+      <point x="849" y="126"/>
+      <point x="690" y="62"/>
+      <point x="582" y="62" type="qcurve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="138" y="1349" type="line"/>
+      <point x="654" y="1349" type="line"/>
+      <point x="663" y="1402" type="line"/>
+      <point x="147" y="1402" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

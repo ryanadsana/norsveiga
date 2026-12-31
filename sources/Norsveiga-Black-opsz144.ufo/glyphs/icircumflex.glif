@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="icircumflex" format="2">
+  <advance width="615"/>
+  <unicode hex="00EE"/>
+  <anchor x="307" y="0" name="bottom"/>
+  <anchor x="152" y="0" name="ogonek"/>
+  <anchor x="330" y="1408" name="top"/>
+  <anchor x="298" y="0" name="cedilla"/>
+  <outline>
+    <component base="idotless"/>
+    <component base="circumflexcomb" xOffset="311" yOffset="-4"/>
+  </outline>
+</glyph>

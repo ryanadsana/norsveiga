@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Pi-coptic" format="2">
+  <advance width="1491"/>
+  <unicode hex="2CA0"/>
+  <anchor x="746" y="1446" name="top"/>
+  <anchor x="746" y="0" name="bottom"/>
+  <outline>
+    <component base="Pi"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

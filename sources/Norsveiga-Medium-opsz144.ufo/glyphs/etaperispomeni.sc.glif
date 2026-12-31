@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="etaperispomeni.sc" format="2">
+  <advance width="1112"/>
+  <anchor x="556" y="1484" name="top"/>
+  <anchor x="556" y="0" name="bottom"/>
+  <anchor x="580" y="-12" name="ogonek"/>
+  <outline>
+    <component base="eta.sc"/>
+    <component base="perispomenicomb" xOffset="556" yOffset="-9"/>
+  </outline>
+</glyph>

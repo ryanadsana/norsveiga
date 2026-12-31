@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="notedbl-musical" format="2">
+  <advance width="1723"/>
+  <unicode hex="266B"/>
+  <outline>
+    <contour>
+      <point x="574" y="1057" type="line"/>
+      <point x="1507" y="1195" type="line"/>
+      <point x="1507" y="1468" type="line"/>
+      <point x="574" y="1329" type="line"/>
+    </contour>
+    <contour>
+      <point x="453" y="-151" type="qcurve" smooth="yes"/>
+      <point x="530" y="-138"/>
+      <point x="654" y="-57"/>
+      <point x="711" y="55"/>
+      <point x="688" y="161"/>
+      <point x="586" y="234"/>
+      <point x="445" y="244"/>
+      <point x="289" y="182"/>
+      <point x="200" y="82"/>
+      <point x="187" y="-37"/>
+      <point x="252" y="-125"/>
+      <point x="376" y="-164"/>
+    </contour>
+    <contour>
+      <point x="574" y="78" type="line"/>
+      <point x="703" y="78" type="line"/>
+      <point x="703" y="1252" type="line"/>
+      <point x="574" y="1252" type="line"/>
+    </contour>
+    <contour>
+      <point x="1257" y="-32" type="qcurve" smooth="yes"/>
+      <point x="1334" y="-19"/>
+      <point x="1458" y="62"/>
+      <point x="1515" y="174"/>
+      <point x="1493" y="281"/>
+      <point x="1391" y="353"/>
+      <point x="1249" y="363"/>
+      <point x="1093" y="301"/>
+      <point x="1004" y="201"/>
+      <point x="991" y="82"/>
+      <point x="1056" y="-6"/>
+      <point x="1180" y="-45"/>
+    </contour>
+    <contour>
+      <point x="1378" y="197" type="line"/>
+      <point x="1507" y="197" type="line"/>
+      <point x="1507" y="1372" type="line"/>
+      <point x="1378" y="1372" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

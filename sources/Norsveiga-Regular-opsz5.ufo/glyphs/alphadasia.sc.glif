@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="alphadasia.sc" format="2">
+  <advance width="1126"/>
+  <anchor x="563" y="1594" name="top"/>
+  <anchor x="563" y="0" name="bottom"/>
+  <anchor x="940" y="0" name="ogonek"/>
+  <outline>
+    <component base="alpha.sc"/>
+    <component base="commareversedabovecomb" xOffset="563" yOffset="119"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

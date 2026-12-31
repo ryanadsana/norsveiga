@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Emacrongrave" format="2">
+  <advance width="1096"/>
+  <unicode hex="1E14"/>
+  <anchor x="601" y="0" name="bottom"/>
+  <anchor x="804" y="0" name="ogonek"/>
+  <anchor x="580" y="1802" name="top"/>
+  <anchor x="601" y="0" name="cedilla"/>
+  <outline>
+    <component base="E"/>
+    <component base="macroncomb.case" xOffset="583" yOffset="-10"/>
+    <component base="gravecomb.case" xOffset="577" yOffset="127"/>
+  </outline>
+</glyph>

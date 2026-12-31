@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Uhorn" format="2">
+  <advance width="1568"/>
+  <unicode hex="01AF"/>
+  <anchor x="780" y="0" name="bottom"/>
+  <anchor x="836" y="3" name="ogonek"/>
+  <anchor x="788" y="1427" name="top"/>
+  <anchor x="1429" y="1440" name="topright"/>
+  <anchor x="780" y="2" name="cedilla"/>
+  <outline>
+    <contour>
+      <point x="1305" y="1236" type="line"/>
+      <point x="1437" y="1229"/>
+      <point x="1622" y="1304"/>
+      <point x="1722" y="1448"/>
+      <point x="1722" y="1544" type="qcurve" smooth="yes"/>
+      <point x="1722" y="1577"/>
+      <point x="1710" y="1656"/>
+      <point x="1702" y="1680" type="qcurve"/>
+      <point x="1460" y="1680" type="line"/>
+      <point x="1470" y="1649"/>
+      <point x="1480" y="1597"/>
+      <point x="1480" y="1572" type="qcurve" smooth="yes"/>
+      <point x="1480" y="1526"/>
+      <point x="1449" y="1466"/>
+      <point x="1390" y="1440"/>
+      <point x="1337" y="1440" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="785" y="-26" type="qcurve" smooth="yes"/>
+      <point x="960" y="-26"/>
+      <point x="1221" y="115"/>
+      <point x="1365" y="369"/>
+      <point x="1365" y="534" type="qcurve" smooth="yes"/>
+      <point x="1365" y="1440" type="line"/>
+      <point x="1080" y="1440" type="line"/>
+      <point x="1080" y="565" type="line" smooth="yes"/>
+      <point x="1080" y="409"/>
+      <point x="933" y="238"/>
+      <point x="785" y="238" type="qcurve" smooth="yes"/>
+      <point x="637" y="238"/>
+      <point x="487" y="409"/>
+      <point x="487" y="565" type="qcurve" smooth="yes"/>
+      <point x="487" y="1440" type="line"/>
+      <point x="202" y="1440" type="line"/>
+      <point x="202" y="534" type="line" smooth="yes"/>
+      <point x="202" y="369"/>
+      <point x="348" y="115"/>
+      <point x="610" y="-26"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

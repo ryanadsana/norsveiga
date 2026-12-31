@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ohorntilde.sc" format="2">
+  <advance width="1314"/>
+  <anchor x="573" y="1549" name="top"/>
+  <anchor x="687" y="0" name="bottom"/>
+  <anchor x="671" y="0" name="cedilla"/>
+  <anchor x="683" y="540" name="center"/>
+  <anchor x="678" y="0" name="ogonek"/>
+  <anchor x="1012" y="1079" name="topright"/>
+  <outline>
+    <component base="ohorn.sc"/>
+    <component base="tildecomb" xOffset="569" yOffset="69"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

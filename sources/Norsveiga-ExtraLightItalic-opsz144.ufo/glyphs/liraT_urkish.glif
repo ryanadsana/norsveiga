@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="liraTurkish" format="2">
+  <advance width="1125"/>
+  <unicode hex="20BA"/>
+  <outline>
+    <contour>
+      <point x="213" y="0" type="line"/>
+      <point x="307" y="0" type="line"/>
+      <point x="548" y="1440" type="line"/>
+      <point x="454" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="249" y="0" type="line"/>
+      <point x="374" y="0" type="line" smooth="yes"/>
+      <point x="498" y="0"/>
+      <point x="733" y="88"/>
+      <point x="934" y="251"/>
+      <point x="1066" y="466"/>
+      <point x="1088" y="598" type="qcurve"/>
+      <point x="990" y="598" type="line"/>
+      <point x="974" y="499"/>
+      <point x="861" y="312"/>
+      <point x="690" y="167"/>
+      <point x="483" y="86"/>
+      <point x="374" y="86" type="qcurve" smooth="yes"/>
+      <point x="249" y="86" type="line"/>
+    </contour>
+    <contour>
+      <point x="168" y="719" type="line"/>
+      <point x="1033" y="890" type="line"/>
+      <point x="1046" y="967" type="line"/>
+      <point x="181" y="795" type="line"/>
+    </contour>
+    <contour>
+      <point x="204" y="929" type="line"/>
+      <point x="1068" y="1101" type="line"/>
+      <point x="1081" y="1177" type="line"/>
+      <point x="217" y="1006" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

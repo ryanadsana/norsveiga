@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="wdotbelow.sc" format="2">
+  <advance width="1600"/>
+  <anchor x="800" y="1052" name="top"/>
+  <anchor x="806" y="-414" name="bottom"/>
+  <outline>
+    <component base="w.sc"/>
+    <component base="dotbelowcomb" xOffset="800" yOffset="-12"/>
+  </outline>
+</glyph>

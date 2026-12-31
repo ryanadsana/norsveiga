@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iotadialytikavaria.sc" format="2">
+  <advance width="581"/>
+  <anchor x="290" y="1739" name="top"/>
+  <anchor x="290" y="0" name="bottom"/>
+  <anchor x="147" y="0" name="ogonek"/>
+  <outline>
+    <component base="iota.sc"/>
+    <component base="dialytikavariacomb" xOffset="285" yOffset="104"/>
+  </outline>
+</glyph>

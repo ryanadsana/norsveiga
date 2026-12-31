@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fifty-atticGreek" format="2">
+  <advance width="1603"/>
+  <unicode hex="10144"/>
+  <anchor x="802" y="1427" name="top"/>
+  <anchor x="802" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="139" y="0" type="line"/>
+      <point x="429" y="0" type="line"/>
+      <point x="429" y="1440" type="line"/>
+      <point x="139" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="139" y="1162" type="line"/>
+      <point x="1464" y="1162" type="line"/>
+      <point x="1464" y="1440" type="line"/>
+      <point x="139" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="1174" y="835" type="line"/>
+      <point x="1464" y="835" type="line"/>
+      <point x="1464" y="1440" type="line"/>
+      <point x="1174" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="545" y="574" type="line"/>
+      <point x="1058" y="574" type="line"/>
+      <point x="802" y="1111" type="line"/>
+    </contour>
+    <contour>
+      <point x="704" y="674" type="line"/>
+      <point x="802" y="878" type="line"/>
+      <point x="899" y="674" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

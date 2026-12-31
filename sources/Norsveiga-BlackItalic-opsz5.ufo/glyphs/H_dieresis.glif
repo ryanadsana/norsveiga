@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Hdieresis" format="2">
+  <advance width="1622"/>
+  <unicode hex="1E26"/>
+  <anchor x="720" y="0" name="bottom"/>
+  <anchor x="753" y="-16" name="ogonek"/>
+  <anchor x="1051" y="1930" name="top"/>
+  <outline>
+    <component base="H"/>
+    <component base="dieresiscomb.case" xOffset="825" yOffset="43"/>
+  </outline>
+</glyph>

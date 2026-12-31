@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="phi.sc" format="2">
+  <advance width="1350"/>
+  <anchor x="675" y="1134" name="top"/>
+  <anchor x="675" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="1067" y="243" type="qcurve" smooth="yes"/>
+      <point x="1230" y="380"/>
+      <point x="1230" y="574" type="qcurve" smooth="yes"/>
+      <point x="1230" y="768"/>
+      <point x="1067" y="906" type="qcurve" smooth="yes"/>
+      <point x="905" y="1043"/>
+      <point x="675" y="1043" type="qcurve" smooth="yes"/>
+      <point x="445" y="1043"/>
+      <point x="283" y="906" type="qcurve" smooth="yes"/>
+      <point x="120" y="769"/>
+      <point x="120" y="574" type="qcurve" smooth="yes"/>
+      <point x="120" y="380"/>
+      <point x="283" y="242" type="qcurve" smooth="yes"/>
+      <point x="446" y="104"/>
+      <point x="675" y="104" type="qcurve" smooth="yes"/>
+      <point x="904" y="104"/>
+    </contour>
+    <contour>
+      <point x="941" y="574" type="qcurve" smooth="yes"/>
+      <point x="941" y="496"/>
+      <point x="863" y="440" type="qcurve" smooth="yes"/>
+      <point x="785" y="384"/>
+      <point x="675" y="384" type="qcurve" smooth="yes"/>
+      <point x="565" y="384"/>
+      <point x="488" y="441" type="qcurve" smooth="yes"/>
+      <point x="411" y="498"/>
+      <point x="411" y="574" type="qcurve" smooth="yes"/>
+      <point x="411" y="650"/>
+      <point x="488" y="706" type="qcurve" smooth="yes"/>
+      <point x="566" y="763"/>
+      <point x="676" y="763" type="qcurve" smooth="yes"/>
+      <point x="785" y="763"/>
+      <point x="862" y="708" type="qcurve" smooth="yes"/>
+      <point x="941" y="652"/>
+    </contour>
+    <contour>
+      <point x="535" y="0" type="line"/>
+      <point x="815" y="0" type="line"/>
+      <point x="815" y="1104" type="line"/>
+      <point x="535" y="1104" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

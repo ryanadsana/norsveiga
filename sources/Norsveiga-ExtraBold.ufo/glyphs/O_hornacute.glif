@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ohornacute" format="2">
+  <advance width="1644"/>
+  <unicode hex="1EDA"/>
+  <anchor x="824" y="0" name="bottom"/>
+  <anchor x="843" y="0" name="cedilla"/>
+  <anchor x="849" y="720" name="center"/>
+  <anchor x="852" y="0" name="ogonek"/>
+  <anchor x="816" y="1707" name="top"/>
+  <anchor x="1265" y="1440" name="topright"/>
+  <outline>
+    <component base="O"/>
+    <component base="horncomb.case" xOffset="858" yOffset="-27"/>
+    <component base="acutecomb.case" xOffset="823" yOffset="5"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

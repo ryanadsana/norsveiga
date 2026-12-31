@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="xdotaccent.sc" format="2">
+  <advance width="1109"/>
+  <anchor x="719" y="1483" name="top"/>
+  <anchor x="471" y="0" name="bottom"/>
+  <outline>
+    <component base="x.sc"/>
+    <component base="dotaccentcomb" xOffset="575" yOffset="116"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

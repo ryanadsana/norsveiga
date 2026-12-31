@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Thorn" format="2">
+  <advance width="1426"/>
+  <unicode hex="00DE"/>
+  <anchor x="231" y="0" name="bottom"/>
+  <anchor x="353" y="0" name="ogonek"/>
+  <anchor x="839" y="1418" name="top"/>
+  <outline>
+    <contour>
+      <point x="125" y="0" type="line"/>
+      <point x="478" y="0" type="line"/>
+      <point x="516" y="227" type="line"/>
+      <point x="749" y="227" type="line" smooth="yes"/>
+      <point x="883" y="227"/>
+      <point x="1128" y="341"/>
+      <point x="1289" y="534"/>
+      <point x="1310" y="660" type="qcurve" smooth="yes"/>
+      <point x="1336" y="816"/>
+      <point x="1209" y="1072"/>
+      <point x="942" y="1220"/>
+      <point x="766" y="1220" type="qcurve" smooth="yes"/>
+      <point x="681" y="1220" type="line"/>
+      <point x="718" y="1440" type="line"/>
+      <point x="365" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="571" y="567" type="line"/>
+      <point x="623" y="884" type="line"/>
+      <point x="740" y="884" type="line" smooth="yes"/>
+      <point x="817" y="884"/>
+      <point x="926" y="838"/>
+      <point x="976" y="749"/>
+      <point x="968" y="701" type="qcurve" smooth="yes"/>
+      <point x="961" y="659"/>
+      <point x="905" y="601"/>
+      <point x="807" y="567"/>
+      <point x="746" y="567" type="qcurve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

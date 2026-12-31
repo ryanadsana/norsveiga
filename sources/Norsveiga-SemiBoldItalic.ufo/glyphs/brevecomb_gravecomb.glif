@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brevecomb_gravecomb" format="2">
+  <anchor x="64" y="1040" name="_top"/>
+  <anchor x="167" y="1652" name="top"/>
+  <outline>
+    <component base="brevecomb" xOffset="-15"/>
+    <component base="gravecomb" xOffset="42" yOffset="338"/>
+  </outline>
+</glyph>

@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="deleterightKey" format="2">
+  <advance width="2132"/>
+  <unicode hex="2326"/>
+  <anchor x="1066" y="1448" name="top"/>
+  <anchor x="1066" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="1368" y="0" type="line"/>
+      <point x="2002" y="720" type="line"/>
+      <point x="1368" y="1440" type="line"/>
+      <point x="130" y="1440" type="line"/>
+      <point x="130" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1882" y="720" type="line"/>
+      <point x="1326" y="90" type="line"/>
+      <point x="220" y="90" type="line"/>
+      <point x="220" y="1350" type="line"/>
+      <point x="1326" y="1350" type="line"/>
+    </contour>
+    <contour>
+      <point x="1017" y="443" type="line"/>
+      <point x="1081" y="507" type="line"/>
+      <point x="591" y="997" type="line"/>
+      <point x="527" y="933" type="line"/>
+    </contour>
+    <contour>
+      <point x="1081" y="933" type="line"/>
+      <point x="1017" y="997" type="line"/>
+      <point x="527" y="507" type="line"/>
+      <point x="591" y="443" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

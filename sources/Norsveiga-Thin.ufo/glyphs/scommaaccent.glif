@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="scommaaccent" format="2">
+  <advance width="923"/>
+  <unicode hex="0219"/>
+  <anchor x="463" y="-400" name="bottom"/>
+  <anchor x="599" y="0" name="ogonek"/>
+  <anchor x="475" y="1078" name="top"/>
+  <outline>
+    <component base="s"/>
+    <component base="commaaccentcomb" xOffset="455" yOffset="-22"/>
+  </outline>
+</glyph>

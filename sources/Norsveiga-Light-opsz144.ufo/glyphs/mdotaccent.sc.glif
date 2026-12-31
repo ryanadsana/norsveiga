@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mdotaccent.sc" format="2">
+  <advance width="1395"/>
+  <anchor x="698" y="1402" name="top"/>
+  <anchor x="698" y="0" name="bottom"/>
+  <anchor x="670" y="110" name="cedilla"/>
+  <anchor x="1158" y="0" name="ogonek"/>
+  <outline>
+    <component base="m.sc"/>
+    <component base="dotaccentcomb" xOffset="698" yOffset="-13"/>
+  </outline>
+</glyph>

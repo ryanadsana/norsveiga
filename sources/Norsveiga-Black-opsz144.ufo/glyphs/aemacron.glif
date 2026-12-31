@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="aemacron" format="2">
+  <advance width="1850"/>
+  <unicode hex="01E3"/>
+  <anchor x="895" y="0" name="bottom"/>
+  <anchor x="1294" y="-2" name="ogonek"/>
+  <anchor x="892" y="1418" name="top"/>
+  <outline>
+    <component base="ae"/>
+    <component base="macroncomb" xOffset="915" yOffset="2"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

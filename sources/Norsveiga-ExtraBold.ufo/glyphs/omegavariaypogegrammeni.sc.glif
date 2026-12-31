@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omegavariaypogegrammeni.sc" format="2">
+  <advance width="1374"/>
+  <anchor x="683" y="1369" name="top"/>
+  <anchor x="687" y="-448" name="bottom"/>
+  <outline>
+    <component base="omega.sc"/>
+    <component base="gravecomb" xOffset="693" yOffset="55"/>
+    <component base="ypogegrammenicomb" xOffset="687" yOffset="-65"/>
+  </outline>
+</glyph>

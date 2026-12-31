@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Pi" format="2">
+  <advance width="1492"/>
+  <unicode hex="03A0"/>
+  <anchor x="901" y="1448" name="top"/>
+  <anchor x="659" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="94" y="0" type="line"/>
+      <point x="224" y="0" type="line"/>
+      <point x="463" y="1440" type="line"/>
+      <point x="334" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="1101" y="0" type="line"/>
+      <point x="1230" y="0" type="line"/>
+      <point x="1467" y="1440" type="line"/>
+      <point x="1340" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="314" y="1322" type="line"/>
+      <point x="1447" y="1322" type="line"/>
+      <point x="1466" y="1440" type="line"/>
+      <point x="334" y="1440" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

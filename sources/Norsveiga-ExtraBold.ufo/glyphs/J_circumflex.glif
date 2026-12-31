@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Jcircumflex" format="2">
+  <advance width="1007"/>
+  <unicode hex="0134"/>
+  <anchor x="417" y="0" name="bottom"/>
+  <anchor x="570" y="0" name="ogonek"/>
+  <anchor x="698" y="1792" name="top"/>
+  <outline>
+    <component base="J"/>
+    <component base="circumflexcomb.case" xOffset="714" yOffset="-11"/>
+  </outline>
+</glyph>

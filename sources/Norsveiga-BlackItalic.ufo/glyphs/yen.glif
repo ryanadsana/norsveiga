@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="yen" format="2">
+  <advance width="1369"/>
+  <unicode hex="00A5"/>
+  <anchor x="600" y="0" name="bottom"/>
+  <anchor x="838" y="1416" name="top"/>
+  <outline>
+    <contour>
+      <point x="55" y="256" type="line"/>
+      <point x="1215" y="256" type="line"/>
+      <point x="1240" y="406" type="line"/>
+      <point x="80" y="406" type="line"/>
+    </contour>
+    <contour>
+      <point x="97" y="512" type="line"/>
+      <point x="1257" y="512" type="line"/>
+      <point x="1282" y="662" type="line"/>
+      <point x="122" y="662" type="line"/>
+    </contour>
+    <component base="Y" xOffset="10"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

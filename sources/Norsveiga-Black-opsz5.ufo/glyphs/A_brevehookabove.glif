@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Abrevehookabove" format="2">
+  <advance width="1562"/>
+  <unicode hex="1EB2"/>
+  <anchor x="783" y="0" name="bottom"/>
+  <anchor x="1198" y="0" name="ogonek"/>
+  <anchor x="783" y="2151" name="top"/>
+  <anchor x="833" y="0" name="cedilla"/>
+  <outline>
+    <component base="A"/>
+    <component base="brevecomb_hookabovecomb.case" xOffset="811" yOffset="58"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

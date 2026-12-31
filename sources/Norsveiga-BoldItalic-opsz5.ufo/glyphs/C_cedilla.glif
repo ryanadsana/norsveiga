@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ccedilla" format="2">
+  <advance width="1564"/>
+  <unicode hex="00C7"/>
+  <anchor x="855" y="-419" name="bottom"/>
+  <anchor x="812" y="5" name="cedilla"/>
+  <anchor x="1073" y="0" name="ogonek"/>
+  <anchor x="1056" y="1426" name="top"/>
+  <outline>
+    <component base="C"/>
+    <component base="cedillacomb" xOffset="919"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Rsmall" format="2">
+  <advance width="952"/>
+  <unicode hex="0280"/>
+  <anchor x="536" y="1082" name="top"/>
+  <anchor x="536" y="0" name="bottom"/>
+  <anchor x="731" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="162" y="0" type="line"/>
+      <point x="285" y="0" type="line"/>
+      <point x="285" y="439" type="line"/>
+      <point x="501" y="439" type="line"/>
+      <point x="438" y="479" type="line"/>
+      <point x="764" y="0" type="line"/>
+      <point x="911" y="0" type="line"/>
+      <point x="583" y="480" type="line"/>
+      <point x="552" y="439" type="line"/>
+      <point x="653" y="439"/>
+      <point x="800" y="515"/>
+      <point x="883" y="649"/>
+      <point x="883" y="733" type="qcurve" smooth="yes"/>
+      <point x="883" y="816"/>
+      <point x="794" y="949"/>
+      <point x="652" y="1016"/>
+      <point x="551" y="1016" type="qcurve" smooth="yes"/>
+      <point x="162" y="1016" type="line"/>
+    </contour>
+    <contour>
+      <point x="285" y="548" type="line"/>
+      <point x="285" y="903" type="line"/>
+      <point x="532" y="903" type="line" smooth="yes"/>
+      <point x="634" y="903"/>
+      <point x="756" y="808"/>
+      <point x="756" y="726" type="qcurve" smooth="yes"/>
+      <point x="756" y="645"/>
+      <point x="636" y="548"/>
+      <point x="535" y="548" type="qcurve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

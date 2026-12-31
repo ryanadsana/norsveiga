@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="onedrachma-atticGreek" format="2">
+  <advance width="1290"/>
+  <unicode hex="10142"/>
+  <anchor x="805" y="1454" name="top"/>
+  <anchor x="563" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="131" y="0" type="line"/>
+      <point x="213" y="0" type="line"/>
+      <point x="453" y="1440" type="line"/>
+      <point x="371" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="291" y="712" type="line"/>
+      <point x="1114" y="712" type="line"/>
+      <point x="1126" y="788" type="line"/>
+      <point x="303" y="788" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

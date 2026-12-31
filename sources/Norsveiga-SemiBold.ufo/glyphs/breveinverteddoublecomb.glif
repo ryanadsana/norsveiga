@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="breveinverteddoublecomb" format="2">
+  <unicode hex="0361"/>
+  <anchor x="0" y="1037" name="_top"/>
+  <anchor x="0" y="1528" name="top"/>
+  <outline>
+    <contour>
+      <point x="-584" y="1148" type="line"/>
+      <point x="-454" y="1234"/>
+      <point x="-305" y="1279" type="qcurve" smooth="yes"/>
+      <point x="-156" y="1324"/>
+      <point x="0" y="1324" type="qcurve" smooth="yes"/>
+      <point x="156" y="1324"/>
+      <point x="305" y="1279" type="qcurve" smooth="yes"/>
+      <point x="454" y="1234"/>
+      <point x="584" y="1148" type="qcurve"/>
+      <point x="675" y="1285" type="line"/>
+      <point x="526" y="1385"/>
+      <point x="353" y="1437" type="qcurve" smooth="yes"/>
+      <point x="180" y="1489"/>
+      <point x="0" y="1489" type="qcurve" smooth="yes"/>
+      <point x="-180" y="1489"/>
+      <point x="-353" y="1437" type="qcurve" smooth="yes"/>
+      <point x="-526" y="1385"/>
+      <point x="-675" y="1285" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

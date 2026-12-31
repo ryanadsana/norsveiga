@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Aring" format="2">
+  <advance width="1518"/>
+  <unicode hex="00C5"/>
+  <anchor x="761" y="0" name="bottom"/>
+  <anchor x="1206" y="0" name="ogonek"/>
+  <anchor x="757" y="1926" name="top"/>
+  <anchor x="792" y="0" name="cedilla"/>
+  <outline>
+    <component base="A"/>
+    <component base="ringcomb" xOffset="768" yOffset="428"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

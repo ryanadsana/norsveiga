@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="emacrongrave" format="2">
+  <advance width="1265"/>
+  <unicode hex="1E15"/>
+  <anchor x="655" y="0" name="bottom"/>
+  <anchor x="713" y="12" name="ogonek"/>
+  <anchor x="651" y="1768" name="top"/>
+  <anchor x="620" y="0" name="cedilla"/>
+  <outline>
+    <component base="e"/>
+    <component base="macroncomb" xOffset="663" yOffset="55"/>
+    <component base="gravecomb" xOffset="663" yOffset="454"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

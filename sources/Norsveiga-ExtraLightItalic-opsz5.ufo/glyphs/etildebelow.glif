@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="etildebelow" format="2">
+  <advance width="1265"/>
+  <unicode hex="1E1B"/>
+  <anchor x="522" y="-314" name="bottom"/>
+  <anchor x="668" y="12" name="ogonek"/>
+  <anchor x="756" y="1118" name="top"/>
+  <anchor x="547" y="0" name="cedilla"/>
+  <outline>
+    <component base="e"/>
+    <component base="tildebelowcomb" xOffset="648" yOffset="-60"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

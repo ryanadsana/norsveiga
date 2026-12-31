@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hcircumflex" format="2">
+  <advance width="1314"/>
+  <unicode hex="0125"/>
+  <anchor x="591" y="0" name="bottom"/>
+  <anchor x="879" y="0" name="ogonek"/>
+  <anchor x="529" y="1874" name="top"/>
+  <outline>
+    <component base="h"/>
+    <component base="circumflexcomb.case" xOffset="346" yOffset="178"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ehookabove" format="2">
+  <advance width="1246"/>
+  <unicode hex="1EBB"/>
+  <anchor x="646" y="0" name="bottom"/>
+  <anchor x="702" y="12" name="ogonek"/>
+  <anchor x="654" y="1568" name="top"/>
+  <anchor x="618" y="0" name="cedilla"/>
+  <outline>
+    <component base="e"/>
+    <component base="hookabovecomb" xOffset="640" yOffset="57"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

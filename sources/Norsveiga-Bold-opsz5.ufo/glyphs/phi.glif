@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="phi" format="2">
+  <advance width="1541"/>
+  <unicode hex="03C6"/>
+  <anchor x="771" y="1550" name="top"/>
+  <anchor x="771" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="771" y="-26" type="qcurve" smooth="yes"/>
+      <point x="950" y="-26"/>
+      <point x="1235" y="119"/>
+      <point x="1398" y="383"/>
+      <point x="1398" y="547" type="qcurve" smooth="yes"/>
+      <point x="1398" y="669"/>
+      <point x="1303" y="883"/>
+      <point x="1133" y="1044"/>
+      <point x="908" y="1121"/>
+      <point x="771" y="1121" type="qcurve" smooth="yes"/>
+      <point x="590" y="1121"/>
+      <point x="307" y="984"/>
+      <point x="144" y="712"/>
+      <point x="144" y="548" type="qcurve" smooth="yes"/>
+      <point x="144" y="426"/>
+      <point x="237" y="215"/>
+      <point x="409" y="56"/>
+      <point x="637" y="-26"/>
+    </contour>
+    <contour>
+      <point x="771" y="239" type="qcurve" smooth="yes"/>
+      <point x="671" y="239"/>
+      <point x="513" y="314"/>
+      <point x="423" y="452"/>
+      <point x="423" y="547" type="qcurve" smooth="yes"/>
+      <point x="423" y="643"/>
+      <point x="513" y="784"/>
+      <point x="671" y="861"/>
+      <point x="771" y="861" type="qcurve" smooth="yes"/>
+      <point x="873" y="861"/>
+      <point x="1030" y="784"/>
+      <point x="1119" y="643"/>
+      <point x="1119" y="547" type="qcurve" smooth="yes"/>
+      <point x="1119" y="452"/>
+      <point x="1030" y="314"/>
+      <point x="873" y="239"/>
+    </contour>
+    <contour>
+      <point x="631" y="-460" type="line"/>
+      <point x="910" y="-460" type="line"/>
+      <point x="910" y="1550" type="line"/>
+      <point x="631" y="1550" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

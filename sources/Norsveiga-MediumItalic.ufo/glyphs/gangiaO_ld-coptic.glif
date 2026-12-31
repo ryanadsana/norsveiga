@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gangiaOld-coptic" format="2">
+  <advance width="934"/>
+  <unicode hex="2CD7"/>
+  <anchor x="562" y="1086" name="top"/>
+  <anchor x="382" y="7" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="321" y="239" type="line"/>
+      <point x="527" y="239" type="line"/>
+      <point x="660" y="1037" type="line"/>
+      <point x="454" y="1037" type="line"/>
+    </contour>
+    <contour>
+      <point x="358" y="224" type="line"/>
+      <point x="796" y="224" type="line"/>
+      <point x="828" y="418" type="line"/>
+      <point x="391" y="418" type="line"/>
+    </contour>
+    <contour>
+      <point x="238" y="-26" type="qcurve" smooth="yes"/>
+      <point x="339" y="-26"/>
+      <point x="505" y="112"/>
+      <point x="522" y="214" type="qcurve" smooth="yes"/>
+      <point x="539" y="316"/>
+      <point x="419" y="453"/>
+      <point x="318" y="453" type="qcurve" smooth="yes"/>
+      <point x="216" y="453"/>
+      <point x="49" y="310"/>
+      <point x="33" y="214" type="qcurve" smooth="yes"/>
+      <point x="16" y="112"/>
+      <point x="137" y="-26"/>
+    </contour>
+    <contour>
+      <point x="270" y="169" type="qcurve" smooth="yes"/>
+      <point x="250" y="169"/>
+      <point x="226" y="195"/>
+      <point x="229" y="213" type="qcurve" smooth="yes"/>
+      <point x="232" y="231"/>
+      <point x="265" y="257"/>
+      <point x="285" y="257" type="qcurve" smooth="yes"/>
+      <point x="305" y="257"/>
+      <point x="330" y="231"/>
+      <point x="327" y="213" type="qcurve" smooth="yes"/>
+      <point x="324" y="195"/>
+      <point x="291" y="169"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

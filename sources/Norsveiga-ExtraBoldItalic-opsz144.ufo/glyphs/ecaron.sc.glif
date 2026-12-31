@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ecaron.sc" format="2">
+  <advance width="882"/>
+  <anchor x="609" y="1403" name="top"/>
+  <anchor x="360" y="0" name="bottom"/>
+  <anchor x="549" y="0" name="ogonek"/>
+  <anchor x="271" y="0" name="cedilla"/>
+  <outline>
+    <component base="e.sc"/>
+    <component base="caroncomb" xOffset="444" yOffset="2"/>
+  </outline>
+</glyph>

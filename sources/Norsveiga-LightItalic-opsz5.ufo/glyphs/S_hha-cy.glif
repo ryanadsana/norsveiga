@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Shha-cy" format="2">
+  <advance width="1350"/>
+  <unicode hex="04BA"/>
+  <anchor x="830" y="1446" name="top"/>
+  <anchor x="588" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="139" y="0" type="line"/>
+      <point x="283" y="0" type="line"/>
+      <point x="384" y="610" type="line"/>
+      <point x="396" y="683"/>
+      <point x="480" y="790"/>
+      <point x="627" y="853"/>
+      <point x="724" y="853" type="qcurve" smooth="yes"/>
+      <point x="829" y="853"/>
+      <point x="957" y="778"/>
+      <point x="1008" y="638"/>
+      <point x="992" y="542" type="qcurve" smooth="yes"/>
+      <point x="902" y="0" type="line"/>
+      <point x="1046" y="0" type="line"/>
+      <point x="1139" y="559" type="line"/>
+      <point x="1160" y="685"/>
+      <point x="1084" y="869"/>
+      <point x="905" y="969"/>
+      <point x="768" y="969" type="qcurve" smooth="yes"/>
+      <point x="642" y="969"/>
+      <point x="460" y="879"/>
+      <point x="402" y="796" type="qcurve"/>
+      <point x="415" y="796" type="line"/>
+      <point x="524" y="1440" type="line"/>
+      <point x="380" y="1440" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

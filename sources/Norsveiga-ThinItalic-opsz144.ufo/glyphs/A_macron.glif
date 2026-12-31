@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Amacron" format="2">
+  <advance width="1219"/>
+  <unicode hex="0100"/>
+  <anchor x="516" y="0" name="bottom"/>
+  <anchor x="1185" y="41" name="ogonek"/>
+  <anchor x="780" y="1577" name="top"/>
+  <anchor x="629" y="0" name="cedilla"/>
+  <outline>
+    <component base="A"/>
+    <component base="macroncomb.case" xOffset="599" yOffset="-10"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

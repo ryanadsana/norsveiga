@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omicrondasiaoxia" format="2">
+  <advance width="1263"/>
+  <unicode hex="1F45"/>
+  <anchor x="629" y="0" name="bottom"/>
+  <anchor x="649" y="0" name="cedilla"/>
+  <anchor x="642" y="539" name="center"/>
+  <anchor x="650" y="0" name="ogonek"/>
+  <anchor x="629" y="1610" name="top"/>
+  <anchor x="946" y="1068" name="topright"/>
+  <outline>
+    <component base="omicron"/>
+    <component base="dasiaoxiacomb" xOffset="629" yOffset="115"/>
+  </outline>
+</glyph>

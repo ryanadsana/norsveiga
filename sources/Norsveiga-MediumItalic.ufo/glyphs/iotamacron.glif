@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iotamacron" format="2">
+  <advance width="768"/>
+  <unicode hex="1FD1"/>
+  <anchor x="586" y="1408" name="top"/>
+  <anchor x="350" y="0" name="bottom"/>
+  <outline>
+    <component base="iota"/>
+    <component base="macroncomb" xOffset="453" yOffset="55"/>
+  </outline>
+</glyph>

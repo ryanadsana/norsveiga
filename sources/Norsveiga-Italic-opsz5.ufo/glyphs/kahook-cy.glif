@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kahook-cy" format="2">
+  <advance width="1202"/>
+  <unicode hex="04C4"/>
+  <anchor x="723" y="1126" name="top"/>
+  <anchor x="534" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="130" y="0" type="line"/>
+      <point x="311" y="0" type="line"/>
+      <point x="361" y="300" type="line"/>
+      <point x="362" y="300" type="line"/>
+      <point x="1112" y="1068" type="line"/>
+      <point x="860" y="1068" type="line"/>
+      <point x="413" y="612" type="line"/>
+      <point x="412" y="612" type="line"/>
+      <point x="488" y="1068" type="line"/>
+      <point x="308" y="1068" type="line"/>
+    </contour>
+    <contour>
+      <point x="899" y="-213" type="qcurve"/>
+      <point x="966" y="191" type="line" smooth="yes"/>
+      <point x="994" y="359"/>
+      <point x="898" y="479" type="qcurve" smooth="yes"/>
+      <point x="801" y="600"/>
+      <point x="632" y="600" type="qcurve" smooth="yes"/>
+      <point x="464" y="600"/>
+      <point x="324" y="477" type="qcurve" smooth="yes"/>
+      <point x="191" y="360"/>
+      <point x="162" y="191" type="qcurve"/>
+      <point x="342" y="191" type="line"/>
+      <point x="357" y="291"/>
+      <point x="439" y="363" type="qcurve" smooth="yes"/>
+      <point x="513" y="428"/>
+      <point x="603" y="428" type="qcurve" smooth="yes"/>
+      <point x="692" y="428"/>
+      <point x="746" y="362" type="qcurve" smooth="yes"/>
+      <point x="803" y="292"/>
+      <point x="786" y="190" type="qcurve" smooth="yes"/>
+      <point x="723" y="-186" type="line" smooth="yes"/>
+      <point x="711" y="-258"/>
+      <point x="631" y="-323"/>
+      <point x="558" y="-323" type="qcurve" smooth="yes"/>
+      <point x="534" y="-323"/>
+      <point x="491" y="-316"/>
+      <point x="461" y="-307" type="qcurve"/>
+      <point x="406" y="-466" type="line"/>
+      <point x="452" y="-477"/>
+      <point x="518" y="-486"/>
+      <point x="554" y="-486" type="qcurve" smooth="yes"/>
+      <point x="697" y="-486"/>
+      <point x="876" y="-352"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="alphaypogegrammeni.sc" format="2">
+  <advance width="908"/>
+  <anchor x="454" y="1040" name="top"/>
+  <anchor x="454" y="-402" name="bottom"/>
+  <anchor x="853" y="0" name="ogonek"/>
+  <outline>
+    <component base="alpha.sc"/>
+    <component base="ypogegrammenicomb" xOffset="454" yOffset="-55"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

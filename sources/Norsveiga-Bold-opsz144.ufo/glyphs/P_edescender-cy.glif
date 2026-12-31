@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Pedescender-cy" format="2">
+  <advance width="1469"/>
+  <unicode hex="0524"/>
+  <anchor x="734" y="1427" name="top"/>
+  <anchor x="734" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="147" y="0" type="line"/>
+      <point x="437" y="0" type="line"/>
+      <point x="437" y="1440" type="line"/>
+      <point x="147" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="1032" y="0" type="line"/>
+      <point x="1321" y="0" type="line"/>
+      <point x="1321" y="1440" type="line"/>
+      <point x="1032" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="147" y="1162" type="line"/>
+      <point x="1321" y="1162" type="line"/>
+      <point x="1321" y="1440" type="line"/>
+      <point x="147" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="1032" y="-317" type="line"/>
+      <point x="1321" y="-317" type="line"/>
+      <point x="1321" y="173" type="line"/>
+      <point x="1032" y="173" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

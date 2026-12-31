@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acutecomb_macroncomb.case" format="2">
+  <anchor x="130" y="1381" name="_top"/>
+  <anchor x="223" y="1942" name="top"/>
+  <outline>
+    <component base="acutecomb.case" xOffset="-14"/>
+    <component base="macroncomb.case" xOffset="49" yOffset="317"/>
+  </outline>
+</glyph>

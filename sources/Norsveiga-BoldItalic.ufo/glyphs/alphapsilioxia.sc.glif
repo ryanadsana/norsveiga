@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="alphapsilioxia.sc" format="2">
+  <advance width="1095"/>
+  <anchor x="727" y="1616" name="top"/>
+  <anchor x="456" y="0" name="bottom"/>
+  <anchor x="803" y="0" name="ogonek"/>
+  <outline>
+    <component base="alpha.sc"/>
+    <component base="psilioxiacomb" xOffset="461" yOffset="55"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

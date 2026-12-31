@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Iegrave-cy" format="2">
+  <advance width="1098"/>
+  <unicode hex="0400"/>
+  <anchor x="520" y="0" name="bottom"/>
+  <anchor x="716" y="0" name="ogonek"/>
+  <anchor x="779" y="1666" name="top"/>
+  <anchor x="513" y="0" name="cedilla"/>
+  <outline>
+    <component base="Ie-cy"/>
+    <component base="gravecomb.case" xOffset="582" yOffset="-9"/>
+  </outline>
+</glyph>

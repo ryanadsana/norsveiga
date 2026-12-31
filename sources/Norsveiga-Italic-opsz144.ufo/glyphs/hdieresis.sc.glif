@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hdieresis.sc" format="2">
+  <advance width="1102"/>
+  <anchor x="728" y="1571" name="top"/>
+  <anchor x="465" y="0" name="bottom"/>
+  <anchor x="489" y="-11" name="ogonek"/>
+  <outline>
+    <component base="h.sc"/>
+    <component base="dieresiscomb" xOffset="546" yOffset="-12"/>
+  </outline>
+</glyph>

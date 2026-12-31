@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lcaron" format="2">
+  <advance width="752"/>
+  <unicode hex="013E"/>
+  <anchor x="352" y="0" name="bottom"/>
+  <anchor x="345" y="6" name="cedilla"/>
+  <anchor x="356" y="881" name="center"/>
+  <anchor x="509" y="0" name="ogonek"/>
+  <anchor x="363" y="1570" name="top"/>
+  <anchor x="659" y="1550" name="topright"/>
+  <outline>
+    <component base="l"/>
+    <component base="caroncomb.alt" xOffset="561" yOffset="123"/>
+  </outline>
+</glyph>

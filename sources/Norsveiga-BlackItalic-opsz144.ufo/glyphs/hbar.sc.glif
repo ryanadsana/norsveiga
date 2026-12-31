@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hbar.sc" format="2">
+  <advance width="1167"/>
+  <anchor x="672" y="1067" name="top"/>
+  <anchor x="494" y="0" name="bottom"/>
+  <anchor x="519" y="-12" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="33" y="764" type="line"/>
+      <point x="1213" y="764" type="line"/>
+      <point x="1242" y="934" type="line"/>
+      <point x="61" y="934" type="line"/>
+    </contour>
+    <contour>
+      <point x="14" y="0" type="line"/>
+      <point x="353" y="0" type="line"/>
+      <point x="414" y="359" type="line"/>
+      <point x="693" y="359" type="line"/>
+      <point x="633" y="0" type="line"/>
+      <point x="972" y="0" type="line"/>
+      <point x="1145" y="1036" type="line"/>
+      <point x="806" y="1036" type="line"/>
+      <point x="743" y="661" type="line"/>
+      <point x="464" y="661" type="line"/>
+      <point x="527" y="1036" type="line"/>
+      <point x="187" y="1036" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

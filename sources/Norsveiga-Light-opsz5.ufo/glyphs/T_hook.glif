@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Thook" format="2">
+  <advance width="1321"/>
+  <unicode hex="01AC"/>
+  <anchor x="660" y="1444" name="top"/>
+  <anchor x="660" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="588" y="0" type="line"/>
+      <point x="732" y="0" type="line"/>
+      <point x="732" y="1373" type="line"/>
+      <point x="588" y="1373" type="line"/>
+    </contour>
+    <contour>
+      <point x="1160" y="1440" type="line"/>
+      <point x="554" y="1440" type="line"/>
+      <point x="459" y="1440"/>
+      <point x="318" y="1391"/>
+      <point x="216" y="1290"/>
+      <point x="160" y="1151"/>
+      <point x="160" y="1077" type="qcurve" smooth="yes"/>
+      <point x="160" y="1042"/>
+      <point x="174" y="965"/>
+      <point x="186" y="937" type="qcurve"/>
+      <point x="306" y="937" type="line"/>
+      <point x="297" y="957"/>
+      <point x="284" y="1031"/>
+      <point x="284" y="1065" type="qcurve" smooth="yes"/>
+      <point x="284" y="1144"/>
+      <point x="344" y="1249"/>
+      <point x="480" y="1308"/>
+      <point x="564" y="1308" type="qcurve" smooth="yes"/>
+      <point x="1160" y="1308" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

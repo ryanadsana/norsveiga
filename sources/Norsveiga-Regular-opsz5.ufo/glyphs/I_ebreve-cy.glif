@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Iebreve-cy" format="2">
+  <advance width="1258"/>
+  <unicode hex="04D6"/>
+  <anchor x="681" y="0" name="bottom"/>
+  <anchor x="885" y="0" name="ogonek"/>
+  <anchor x="662" y="1667" name="top"/>
+  <anchor x="681" y="0" name="cedilla"/>
+  <outline>
+    <component base="Ie-cy"/>
+    <component base="brevecomb.case" xOffset="668" yOffset="46"/>
+  </outline>
+</glyph>

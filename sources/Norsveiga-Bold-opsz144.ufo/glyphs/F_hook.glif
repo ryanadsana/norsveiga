@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Fhook" format="2">
+  <advance width="1103"/>
+  <unicode hex="0191"/>
+  <anchor x="595" y="1427" name="top"/>
+  <anchor x="21" y="-473" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="-28" y="-473" type="qcurve" smooth="yes"/>
+      <point x="109" y="-473"/>
+      <point x="324" y="-369"/>
+      <point x="428" y="-175"/>
+      <point x="428" y="-30" type="qcurve" smooth="yes"/>
+      <point x="428" y="579" type="line"/>
+      <point x="975" y="579" type="line"/>
+      <point x="975" y="854" type="line"/>
+      <point x="428" y="854" type="line"/>
+      <point x="428" y="1164" type="line"/>
+      <point x="985" y="1164" type="line"/>
+      <point x="985" y="1440" type="line"/>
+      <point x="139" y="1440" type="line"/>
+      <point x="139" y="-55" type="line" smooth="yes"/>
+      <point x="139" y="-99"/>
+      <point x="102" y="-166"/>
+      <point x="33" y="-205"/>
+      <point x="-10" y="-205" type="qcurve" smooth="yes"/>
+      <point x="-55" y="-205"/>
+      <point x="-136" y="-163"/>
+      <point x="-167" y="-123" type="qcurve"/>
+      <point x="-347" y="-359" type="line"/>
+      <point x="-286" y="-415"/>
+      <point x="-125" y="-473"/>
+    </contour>
+  </outline>
+</glyph>

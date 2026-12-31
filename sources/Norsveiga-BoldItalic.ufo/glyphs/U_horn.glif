@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Uhorn" format="2">
+  <advance width="1452"/>
+  <unicode hex="01AF"/>
+  <anchor x="648" y="0" name="bottom"/>
+  <anchor x="723" y="3" name="ogonek"/>
+  <anchor x="894" y="1426" name="top"/>
+  <anchor x="1521" y="1440" name="topright"/>
+  <anchor x="648" y="2" name="cedilla"/>
+  <outline>
+    <contour>
+      <point x="1364" y="1238" type="line"/>
+      <point x="1495" y="1222"/>
+      <point x="1691" y="1282"/>
+      <point x="1815" y="1422"/>
+      <point x="1832" y="1524" type="qcurve" smooth="yes"/>
+      <point x="1838" y="1560"/>
+      <point x="1839" y="1653"/>
+      <point x="1834" y="1680" type="qcurve"/>
+      <point x="1586" y="1680" type="line"/>
+      <point x="1593" y="1650"/>
+      <point x="1595" y="1589"/>
+      <point x="1590" y="1557" type="qcurve"/>
+      <point x="1583" y="1512"/>
+      <point x="1548" y="1463"/>
+      <point x="1484" y="1440"/>
+      <point x="1430" y="1440" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="711" y="-26" type="qcurve" smooth="yes"/>
+      <point x="864" y="-26"/>
+      <point x="1111" y="98"/>
+      <point x="1272" y="317"/>
+      <point x="1296" y="460" type="qcurve" smooth="yes"/>
+      <point x="1460" y="1440" type="line"/>
+      <point x="1171" y="1440" type="line"/>
+      <point x="1018" y="522" type="line" smooth="yes"/>
+      <point x="996" y="389"/>
+      <point x="846" y="241"/>
+      <point x="717" y="241" type="qcurve" smooth="yes"/>
+      <point x="549" y="241"/>
+      <point x="416" y="434"/>
+      <point x="445" y="606" type="qcurve"/>
+      <point x="584" y="1440" type="line"/>
+      <point x="296" y="1440" type="line"/>
+      <point x="157" y="608" type="line" smooth="yes"/>
+      <point x="126" y="421"/>
+      <point x="242" y="135"/>
+      <point x="511" y="-26"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

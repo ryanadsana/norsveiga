@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iotapsilivaria.sc" format="2">
+  <advance width="546"/>
+  <anchor x="456" y="1610" name="top"/>
+  <anchor x="186" y="0" name="bottom"/>
+  <anchor x="115" y="0" name="ogonek"/>
+  <outline>
+    <component base="iota.sc"/>
+    <component base="psilivariacomb" xOffset="208" yOffset="118"/>
+  </outline>
+</glyph>

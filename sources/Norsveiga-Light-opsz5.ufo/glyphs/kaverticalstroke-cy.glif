@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kaverticalstroke-cy" format="2">
+  <advance width="1084"/>
+  <unicode hex="049D"/>
+  <anchor x="610" y="1120" name="top"/>
+  <anchor x="610" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="219" y="0" type="line"/>
+      <point x="361" y="0" type="line"/>
+      <point x="361" y="329" type="line"/>
+      <point x="362" y="329" type="line"/>
+      <point x="496" y="480" type="line"/>
+      <point x="839" y="0" type="line"/>
+      <point x="1014" y="0" type="line"/>
+      <point x="591" y="593" type="line"/>
+      <point x="981" y="1057" type="line"/>
+      <point x="792" y="1057" type="line"/>
+      <point x="370" y="554" type="line"/>
+      <point x="361" y="554" type="line"/>
+      <point x="361" y="1057" type="line"/>
+      <point x="219" y="1057" type="line"/>
+    </contour>
+    <contour>
+      <point x="429" y="188" type="line"/>
+      <point x="499" y="188" type="line"/>
+      <point x="499" y="862" type="line"/>
+      <point x="429" y="862" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

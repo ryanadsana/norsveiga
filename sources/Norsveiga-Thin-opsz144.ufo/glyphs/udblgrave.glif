@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="udblgrave" format="2">
+  <advance width="1063"/>
+  <unicode hex="0215"/>
+  <anchor x="508" y="0" name="bottom"/>
+  <anchor x="758" y="0" name="ogonek"/>
+  <anchor x="527" y="1403" name="top"/>
+  <anchor x="912" y="991" name="topright"/>
+  <anchor x="489" y="0" name="cedilla"/>
+  <outline>
+    <component base="u"/>
+    <component base="dblgravecomb" xOffset="516" yOffset="-17"/>
+  </outline>
+</glyph>

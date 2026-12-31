@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iotapsilioxia.sc" format="2">
+  <advance width="393"/>
+  <anchor x="366" y="1531" name="top"/>
+  <anchor x="111" y="0" name="bottom"/>
+  <anchor x="41" y="0" name="ogonek"/>
+  <outline>
+    <component base="iota.sc"/>
+    <component base="psilioxiacomb" xOffset="105" yOffset="-12"/>
+  </outline>
+</glyph>

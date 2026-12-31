@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ecircumflexacute" format="2">
+  <advance width="1249"/>
+  <unicode hex="1EBE"/>
+  <anchor x="677" y="0" name="bottom"/>
+  <anchor x="881" y="0" name="ogonek"/>
+  <anchor x="755" y="2056" name="top"/>
+  <anchor x="677" y="0" name="cedilla"/>
+  <outline>
+    <component base="E"/>
+    <component base="circumflexcomb.case" xOffset="650" yOffset="90"/>
+    <component base="acutecomb.case" xOffset="743" yOffset="414"/>
+  </outline>
+</glyph>

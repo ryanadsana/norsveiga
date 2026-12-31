@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Alpha" format="2">
+  <advance width="1426"/>
+  <unicode hex="0391"/>
+  <anchor x="619" y="0" name="bottom"/>
+  <anchor x="1033" y="0" name="ogonek"/>
+  <anchor x="857" y="1422" name="top"/>
+  <anchor x="619" y="0" name="cedilla"/>
+  <outline>
+    <component base="A"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

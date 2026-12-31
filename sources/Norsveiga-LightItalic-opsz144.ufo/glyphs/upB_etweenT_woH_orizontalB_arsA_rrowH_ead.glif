@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upBetweenTwoHorizontalBarsArrowHead" format="2">
+  <advance width="1270"/>
+  <unicode hex="2324"/>
+  <anchor x="635" y="1446" name="top"/>
+  <anchor x="635" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="59" y="371" type="line"/>
+      <point x="149" y="292" type="line"/>
+      <point x="635" y="946" type="line"/>
+      <point x="1121" y="292" type="line"/>
+      <point x="1211" y="371" type="line"/>
+      <point x="635" y="1148" type="line"/>
+    </contour>
+    <contour>
+      <point x="59" y="1313" type="line"/>
+      <point x="1211" y="1313" type="line"/>
+      <point x="1211" y="1440" type="line"/>
+      <point x="59" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="59" y="0" type="line"/>
+      <point x="1211" y="0" type="line"/>
+      <point x="1211" y="127" type="line"/>
+      <point x="59" y="127" type="line"/>
+    </contour>
+  </outline>
+</glyph>

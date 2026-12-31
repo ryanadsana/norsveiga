@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="istroke.dotless" format="2">
+  <advance width="978"/>
+  <anchor x="489" y="1137" name="top"/>
+  <anchor x="489" y="0" name="bottom"/>
+  <anchor x="489" y="0" name="cedilla"/>
+  <outline>
+    <contour>
+      <point x="318" y="0" type="line"/>
+      <point x="661" y="0" type="line"/>
+      <point x="661" y="1114" type="line"/>
+      <point x="318" y="1114" type="line"/>
+    </contour>
+    <contour>
+      <point x="58" y="429" type="line"/>
+      <point x="920" y="429" type="line"/>
+      <point x="920" y="685" type="line"/>
+      <point x="58" y="685" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

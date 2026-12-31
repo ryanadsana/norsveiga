@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Entail-cy" format="2">
+  <advance width="1615"/>
+  <unicode hex="04C9"/>
+  <anchor x="808" y="1430" name="top"/>
+  <anchor x="808" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="224" y="0" type="line"/>
+      <point x="483" y="0" type="line"/>
+      <point x="483" y="623" type="line"/>
+      <point x="1132" y="623" type="line"/>
+      <point x="1132" y="0" type="line"/>
+      <point x="1391" y="0" type="line"/>
+      <point x="1391" y="1440" type="line"/>
+      <point x="1132" y="1440" type="line"/>
+      <point x="1132" y="870" type="line"/>
+      <point x="483" y="870" type="line"/>
+      <point x="483" y="1440" type="line"/>
+      <point x="224" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="1134" y="173" type="line"/>
+      <point x="1132" y="0" type="line"/>
+      <point x="975" y="-317" type="line"/>
+      <point x="1208" y="-317" type="line"/>
+      <point x="1391" y="0" type="line"/>
+      <point x="1389" y="173" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

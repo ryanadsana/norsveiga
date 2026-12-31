@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jstroke.sc" format="2">
+  <advance width="733"/>
+  <anchor x="392" y="1045" name="top"/>
+  <anchor x="392" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="265" y="-20" type="qcurve"/>
+      <point x="363" y="-20"/>
+      <point x="501" y="47"/>
+      <point x="574" y="173"/>
+      <point x="574" y="263" type="qcurve" smooth="yes"/>
+      <point x="574" y="988" type="line"/>
+      <point x="406" y="988" type="line"/>
+      <point x="406" y="268" type="line" smooth="yes"/>
+      <point x="406" y="227"/>
+      <point x="372" y="164"/>
+      <point x="307" y="129"/>
+      <point x="264" y="129" type="qcurve" smooth="yes"/>
+      <point x="226" y="129"/>
+      <point x="162" y="155"/>
+      <point x="142" y="179" type="qcurve"/>
+      <point x="36" y="51" type="line"/>
+      <point x="84" y="14"/>
+      <point x="194" y="-20"/>
+    </contour>
+    <contour>
+      <point x="270" y="441" type="line"/>
+      <point x="749" y="441" type="line"/>
+      <point x="749" y="564" type="line"/>
+      <point x="270" y="564" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="te-cy" format="2">
+  <advance width="802"/>
+  <unicode hex="0442"/>
+  <anchor x="401" y="1041" name="top"/>
+  <anchor x="401" y="0" name="bottom"/>
+  <anchor x="394" y="-1" name="cedilla"/>
+  <anchor x="390" y="451" name="center"/>
+  <anchor x="445" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="337" y="0" type="line"/>
+      <point x="465" y="0" type="line"/>
+      <point x="465" y="919" type="line"/>
+      <point x="337" y="919" type="line"/>
+    </contour>
+    <contour>
+      <point x="26" y="861" type="line"/>
+      <point x="777" y="861" type="line"/>
+      <point x="777" y="975" type="line"/>
+      <point x="26" y="975" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

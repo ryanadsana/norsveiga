@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rho.sc" format="2">
+  <advance width="1022"/>
+  <anchor x="636" y="1098" name="top"/>
+  <anchor x="452" y="0" name="bottom"/>
+  <anchor x="221" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="35" y="0" type="line"/>
+      <point x="306" y="0" type="line"/>
+      <point x="355" y="289" type="line"/>
+      <point x="540" y="289" type="line" smooth="yes"/>
+      <point x="645" y="289"/>
+      <point x="836" y="377"/>
+      <point x="959" y="526"/>
+      <point x="975" y="622" type="qcurve" smooth="yes"/>
+      <point x="994" y="736"/>
+      <point x="898" y="943"/>
+      <point x="690" y="1059"/>
+      <point x="551" y="1059" type="qcurve" smooth="yes"/>
+      <point x="212" y="1059" type="line"/>
+    </contour>
+    <contour>
+      <point x="398" y="548" type="line"/>
+      <point x="439" y="799" type="line"/>
+      <point x="533" y="799" type="line" smooth="yes"/>
+      <point x="591" y="799"/>
+      <point x="676" y="761"/>
+      <point x="714" y="695"/>
+      <point x="707" y="653" type="qcurve" smooth="yes"/>
+      <point x="701" y="617"/>
+      <point x="657" y="572"/>
+      <point x="584" y="548"/>
+      <point x="535" y="548" type="qcurve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

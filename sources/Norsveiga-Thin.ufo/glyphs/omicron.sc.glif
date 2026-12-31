@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omicron.sc" format="2">
+  <advance width="1192"/>
+  <anchor x="596" y="1078" name="top"/>
+  <anchor x="596" y="0" name="bottom"/>
+  <anchor x="610" y="0" name="cedilla"/>
+  <anchor x="579" y="500" name="center"/>
+  <anchor x="616" y="0" name="ogonek"/>
+  <anchor x="893" y="999" name="topright"/>
+  <outline>
+    <contour>
+      <point x="595" y="-18" type="qcurve" smooth="yes"/>
+      <point x="706" y="-18"/>
+      <point x="898" y="61"/>
+      <point x="1042" y="203"/>
+      <point x="1122" y="391"/>
+      <point x="1122" y="501" type="qcurve" smooth="yes"/>
+      <point x="1122" y="610"/>
+      <point x="1042" y="798"/>
+      <point x="898" y="938"/>
+      <point x="707" y="1017"/>
+      <point x="596" y="1017" type="qcurve" smooth="yes"/>
+      <point x="485" y="1017"/>
+      <point x="293" y="938"/>
+      <point x="149" y="796"/>
+      <point x="69" y="606"/>
+      <point x="69" y="496" type="qcurve" smooth="yes"/>
+      <point x="69" y="387"/>
+      <point x="149" y="200"/>
+      <point x="293" y="60"/>
+      <point x="484" y="-18"/>
+    </contour>
+    <contour>
+      <point x="598" y="44" type="qcurve" smooth="yes"/>
+      <point x="500" y="44"/>
+      <point x="332" y="113"/>
+      <point x="206" y="236"/>
+      <point x="135" y="401"/>
+      <point x="135" y="496" type="qcurve" smooth="yes"/>
+      <point x="135" y="593"/>
+      <point x="205" y="760"/>
+      <point x="331" y="885"/>
+      <point x="499" y="955"/>
+      <point x="596" y="955" type="qcurve" smooth="yes"/>
+      <point x="693" y="955"/>
+      <point x="860" y="886"/>
+      <point x="986" y="762"/>
+      <point x="1056" y="596"/>
+      <point x="1056" y="500" type="qcurve" smooth="yes"/>
+      <point x="1056" y="372"/>
+      <point x="935" y="165"/>
+      <point x="727" y="44"/>
+    </contour>
+  </outline>
+</glyph>

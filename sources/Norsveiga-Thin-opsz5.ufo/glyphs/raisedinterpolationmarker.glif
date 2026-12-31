@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="raisedinterpolationmarker" format="2">
+  <advance width="1199"/>
+  <unicode hex="2E06"/>
+  <anchor x="600" y="1452" name="top"/>
+  <anchor x="600" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="240" y="1367" type="line"/>
+      <point x="960" y="1367" type="line"/>
+      <point x="960" y="1440" type="line"/>
+      <point x="240" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="562" y="864" type="line"/>
+      <point x="637" y="864" type="line"/>
+      <point x="637" y="1404" type="line"/>
+      <point x="562" y="1404" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

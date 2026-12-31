@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="colonsign" format="2">
+  <advance width="1416"/>
+  <unicode hex="20A1"/>
+  <outline>
+    <contour>
+      <point x="546" y="-144" type="line"/>
+      <point x="604" y="-144" type="line"/>
+      <point x="790" y="1626" type="line"/>
+      <point x="732" y="1626" type="line"/>
+    </contour>
+    <contour>
+      <point x="844" y="-144" type="line"/>
+      <point x="902" y="-144" type="line"/>
+      <point x="1088" y="1626" type="line"/>
+      <point x="1030" y="1626" type="line"/>
+    </contour>
+    <component base="C"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

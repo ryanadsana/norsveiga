@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iotavaria.sc" format="2">
+  <advance width="481"/>
+  <anchor x="243" y="1406" name="top"/>
+  <anchor x="241" y="0" name="bottom"/>
+  <anchor x="197" y="0" name="ogonek"/>
+  <outline>
+    <component base="iota.sc"/>
+    <component base="gravecomb" xOffset="241" yOffset="116"/>
+  </outline>
+</glyph>

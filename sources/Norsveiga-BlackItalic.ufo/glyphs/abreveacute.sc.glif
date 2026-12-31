@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="abreveacute.sc" format="2">
+  <advance width="1135"/>
+  <anchor x="772" y="1742" name="top"/>
+  <anchor x="480" y="0" name="bottom"/>
+  <anchor x="789" y="0" name="ogonek"/>
+  <anchor x="480" y="0" name="cedilla"/>
+  <outline>
+    <component base="a.sc"/>
+    <component base="brevecomb_acutecomb" xOffset="608" yOffset="60"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

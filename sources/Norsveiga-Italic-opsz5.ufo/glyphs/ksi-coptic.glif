@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ksi-coptic" format="2">
+  <advance width="1039"/>
+  <unicode hex="2C9D"/>
+  <anchor x="622" y="1126" name="top"/>
+  <anchor x="434" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="229" y="925" type="line"/>
+      <point x="954" y="925" type="line"/>
+      <point x="978" y="1068" type="line"/>
+      <point x="253" y="1068" type="line"/>
+    </contour>
+    <contour>
+      <point x="253" y="704" type="line"/>
+      <point x="731" y="704" type="line"/>
+      <point x="753" y="841" type="line"/>
+      <point x="276" y="841" type="line"/>
+    </contour>
+    <contour>
+      <point x="342" y="329" type="line"/>
+      <point x="506" y="329" type="line"/>
+      <point x="880" y="841" type="line"/>
+      <point x="716" y="841" type="line"/>
+    </contour>
+    <contour>
+      <point x="472" y="472" type="line"/>
+      <point x="449" y="329" type="line"/>
+      <point x="600" y="329" type="line"/>
+      <point x="633" y="329"/>
+      <point x="688" y="301"/>
+      <point x="714" y="255"/>
+      <point x="710" y="229" type="qcurve"/>
+      <point x="705" y="199"/>
+      <point x="651" y="146"/>
+      <point x="590" y="128"/>
+      <point x="527" y="128" type="qcurve"/>
+      <point x="460" y="128"/>
+      <point x="332" y="147"/>
+      <point x="210" y="184"/>
+      <point x="154" y="212" type="qcurve"/>
+      <point x="73" y="81" type="line"/>
+      <point x="138" y="50"/>
+      <point x="278" y="7"/>
+      <point x="426" y="-15"/>
+      <point x="503" y="-15" type="qcurve"/>
+      <point x="603" y="-15"/>
+      <point x="730" y="35"/>
+      <point x="841" y="155"/>
+      <point x="853" y="228" type="qcurve"/>
+      <point x="864" y="295"/>
+      <point x="810" y="407"/>
+      <point x="694" y="472"/>
+      <point x="620" y="472" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

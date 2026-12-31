@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iogonek.dotless" format="2">
+  <advance width="517"/>
+  <anchor x="169" y="0" name="bottom"/>
+  <anchor x="470" y="1091" name="top"/>
+  <outline>
+    <contour>
+      <point x="69" y="0" type="line"/>
+      <point x="274" y="0" type="line"/>
+      <point x="448" y="1037" type="line"/>
+      <point x="242" y="1037" type="line"/>
+    </contour>
+    <contour>
+      <point x="162" y="-468" type="qcurve" smooth="yes"/>
+      <point x="232" y="-468"/>
+      <point x="290" y="-448" type="qcurve"/>
+      <point x="277" y="-295" type="line"/>
+      <point x="247" y="-305"/>
+      <point x="208" y="-305" type="qcurve" smooth="yes"/>
+      <point x="162" y="-305"/>
+      <point x="101" y="-275"/>
+      <point x="80" y="-229"/>
+      <point x="87" y="-187" type="qcurve" smooth="yes"/>
+      <point x="98" y="-121"/>
+      <point x="192" y="-28"/>
+      <point x="274" y="0" type="qcurve"/>
+      <point x="242" y="11" type="line"/>
+      <point x="149" y="37" type="line"/>
+      <point x="75" y="-11" type="line"/>
+      <point x="1" y="-59"/>
+      <point x="-80" y="-168"/>
+      <point x="-90" y="-228" type="qcurve" smooth="yes"/>
+      <point x="-101" y="-294"/>
+      <point x="-46" y="-407"/>
+      <point x="75" y="-468"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

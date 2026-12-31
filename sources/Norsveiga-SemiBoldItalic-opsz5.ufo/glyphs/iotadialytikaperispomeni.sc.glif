@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iotadialytikaperispomeni.sc" format="2">
+  <advance width="609"/>
+  <anchor x="550" y="2000" name="top"/>
+  <anchor x="215" y="0" name="bottom"/>
+  <anchor x="115" y="0" name="ogonek"/>
+  <outline>
+    <component base="iota.sc"/>
+    <component base="dialytikaperispomenicomb" xOffset="237" yOffset="125"/>
+  </outline>
+</glyph>

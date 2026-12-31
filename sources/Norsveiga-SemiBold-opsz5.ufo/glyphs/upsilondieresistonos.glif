@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upsilondieresistonos" format="2">
+  <advance width="1450"/>
+  <unicode hex="03B0"/>
+  <anchor x="726" y="1795" name="top"/>
+  <anchor x="726" y="0" name="bottom"/>
+  <outline>
+    <component base="upsilon"/>
+    <component base="dialytikatonoscomb" xOffset="726" yOffset="125"/>
+  </outline>
+</glyph>

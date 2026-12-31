@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ShimaOld-coptic" format="2">
+  <advance width="1405"/>
+  <unicode hex="2CDA"/>
+  <anchor x="857" y="1441" name="top"/>
+  <anchor x="617" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="-61" y="0" type="line"/>
+      <point x="1361" y="0" type="line"/>
+      <point x="898" y="1492" type="line"/>
+    </contour>
+    <contour>
+      <point x="226" y="164" type="line"/>
+      <point x="835" y="1109" type="line"/>
+      <point x="1128" y="164" type="line"/>
+    </contour>
+    <contour>
+      <point x="-32" y="569" type="line"/>
+      <point x="982" y="28" type="line"/>
+      <point x="1057" y="142" type="line"/>
+      <point x="44" y="684" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

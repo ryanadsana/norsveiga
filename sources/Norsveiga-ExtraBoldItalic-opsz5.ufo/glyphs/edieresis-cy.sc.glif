@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="edieresis-cy.sc" format="2">
+  <advance width="1248"/>
+  <anchor x="802" y="1657" name="top"/>
+  <anchor x="526" y="0" name="bottom"/>
+  <outline>
+    <component base="ereversed-cy.sc"/>
+    <component base="dieresiscomb" xOffset="641" yOffset="134"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

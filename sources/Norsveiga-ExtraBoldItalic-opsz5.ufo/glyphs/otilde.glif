@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="otilde" format="2">
+  <advance width="1429"/>
+  <unicode hex="00F5"/>
+  <anchor x="623" y="0" name="bottom"/>
+  <anchor x="686" y="0" name="cedilla"/>
+  <anchor x="694" y="526" name="center"/>
+  <anchor x="687" y="0" name="ogonek"/>
+  <anchor x="884" y="1588" name="top"/>
+  <anchor x="1156" y="1068" name="topright"/>
+  <outline>
+    <component base="o"/>
+    <component base="tildecomb" xOffset="723" yOffset="135"/>
+  </outline>
+</glyph>

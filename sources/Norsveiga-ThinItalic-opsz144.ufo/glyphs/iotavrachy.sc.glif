@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iotavrachy.sc" format="2">
+  <advance width="298"/>
+  <anchor x="286" y="1306" name="top"/>
+  <anchor x="67" y="0" name="bottom"/>
+  <anchor x="41" y="0" name="ogonek"/>
+  <outline>
+    <component base="iota.sc"/>
+    <component base="brevecomb" xOffset="152" yOffset="-11"/>
+  </outline>
+</glyph>

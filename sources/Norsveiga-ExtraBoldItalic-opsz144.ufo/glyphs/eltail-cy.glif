@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="eltail-cy" format="2">
+  <advance width="1216"/>
+  <unicode hex="04C6"/>
+  <anchor x="675" y="1058" name="top"/>
+  <anchor x="497" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="1" y="0" type="line"/>
+      <point x="315" y="0" type="line"/>
+      <point x="596" y="1024" type="line"/>
+      <point x="283" y="1024" type="line"/>
+    </contour>
+    <contour>
+      <point x="238" y="755" type="line"/>
+      <point x="1121" y="755" type="line"/>
+      <point x="1166" y="1024" type="line"/>
+      <point x="283" y="1024" type="line"/>
+    </contour>
+    <contour>
+      <point x="685" y="0" type="line"/>
+      <point x="995" y="0" type="line"/>
+      <point x="1166" y="1024" type="line"/>
+      <point x="856" y="1024" type="line"/>
+    </contour>
+    <contour>
+      <point x="708" y="126" type="line"/>
+      <point x="685" y="0" type="line"/>
+      <point x="522" y="-235" type="line"/>
+      <point x="803" y="-235" type="line"/>
+      <point x="995" y="0" type="line"/>
+      <point x="1014" y="126" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Nje-cy" format="2">
+  <advance width="2201"/>
+  <unicode hex="040A"/>
+  <anchor x="1144" y="1444" name="top"/>
+  <anchor x="1144" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="234" y="0" type="line"/>
+      <point x="377" y="0" type="line"/>
+      <point x="377" y="1440" type="line"/>
+      <point x="234" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="377" y="682" type="line"/>
+      <point x="1145" y="682" type="line"/>
+      <point x="1145" y="815" type="line"/>
+      <point x="377" y="815" type="line"/>
+    </contour>
+    <contour>
+      <point x="1289" y="1440" type="line"/>
+      <point x="1145" y="1440" type="line"/>
+      <point x="1145" y="0" type="line"/>
+      <point x="1579" y="0" type="line" smooth="yes"/>
+      <point x="1725" y="0"/>
+      <point x="1937" y="107"/>
+      <point x="2053" y="297"/>
+      <point x="2053" y="422" type="qcurve" smooth="yes"/>
+      <point x="2053" y="547"/>
+      <point x="1939" y="737"/>
+      <point x="1722" y="847"/>
+      <point x="1576" y="847" type="qcurve" smooth="yes"/>
+      <point x="1289" y="847" type="line"/>
+    </contour>
+    <contour>
+      <point x="1289" y="133" type="line"/>
+      <point x="1289" y="715" type="line"/>
+      <point x="1561" y="715" type="line" smooth="yes"/>
+      <point x="1666" y="715"/>
+      <point x="1821" y="646"/>
+      <point x="1906" y="512"/>
+      <point x="1906" y="421" type="qcurve" smooth="yes"/>
+      <point x="1906" y="330"/>
+      <point x="1821" y="201"/>
+      <point x="1666" y="133"/>
+      <point x="1561" y="133" type="qcurve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Semisoftsign-cy" format="2">
+  <advance width="1425"/>
+  <unicode hex="048C"/>
+  <anchor x="835" y="1426" name="top"/>
+  <anchor x="597" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="699" y="1440" type="line"/>
+      <point x="412" y="1440" type="line"/>
+      <point x="172" y="0" type="line"/>
+      <point x="732" y="0" type="line" smooth="yes"/>
+      <point x="864" y="0"/>
+      <point x="1094" y="111"/>
+      <point x="1246" y="306"/>
+      <point x="1266" y="426" type="qcurve" smooth="yes"/>
+      <point x="1291" y="576"/>
+      <point x="1176" y="831"/>
+      <point x="925" y="975"/>
+      <point x="751" y="975" type="qcurve" smooth="yes"/>
+      <point x="622" y="975" type="line"/>
+    </contour>
+    <contour>
+      <point x="505" y="274" type="line"/>
+      <point x="576" y="700" type="line"/>
+      <point x="726" y="700" type="line" smooth="yes"/>
+      <point x="817" y="700"/>
+      <point x="942" y="642"/>
+      <point x="998" y="535"/>
+      <point x="986" y="463" type="qcurve" smooth="yes"/>
+      <point x="976" y="403"/>
+      <point x="908" y="322"/>
+      <point x="794" y="274"/>
+      <point x="725" y="274" type="qcurve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="174" y="1041" type="line"/>
+      <point x="805" y="1041" type="line"/>
+      <point x="829" y="1186" type="line"/>
+      <point x="198" y="1186" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Alfa-coptic" format="2">
+  <advance width="1774"/>
+  <unicode hex="2C80"/>
+  <anchor x="1084" y="1437" name="top"/>
+  <anchor x="845" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="902" y="1440" type="line"/>
+      <point x="645" y="1440" type="line"/>
+      <point x="1440" y="0" type="line"/>
+      <point x="1698" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1209" y="671" type="line"/>
+      <point x="1105" y="829" type="line"/>
+      <point x="-40" y="0" type="line"/>
+      <point x="1500" y="0" type="line"/>
+      <point x="1533" y="198" type="line"/>
+      <point x="558" y="198" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

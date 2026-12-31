@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cheverticalstroke-cy" format="2">
+  <advance width="1339"/>
+  <unicode hex="04B9"/>
+  <anchor x="760" y="1143" name="top"/>
+  <anchor x="569" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="577" y="1114" type="line"/>
+      <point x="242" y="1114" type="line"/>
+      <point x="174" y="710" type="line" smooth="yes"/>
+      <point x="155" y="596"/>
+      <point x="244" y="396"/>
+      <point x="421" y="273"/>
+      <point x="535" y="273" type="qcurve" smooth="yes"/>
+      <point x="748" y="273" type="line"/>
+      <point x="702" y="0" type="line"/>
+      <point x="1045" y="0" type="line"/>
+      <point x="1231" y="1114" type="line"/>
+      <point x="897" y="1114" type="line"/>
+      <point x="810" y="596" type="line"/>
+      <point x="603" y="596" type="line" smooth="yes"/>
+      <point x="581" y="596"/>
+      <point x="544" y="616"/>
+      <point x="518" y="650"/>
+      <point x="507" y="694"/>
+      <point x="511" y="718" type="qcurve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="508" y="189" type="line"/>
+      <point x="658" y="189" type="line"/>
+      <point x="747" y="723" type="line"/>
+      <point x="597" y="723" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

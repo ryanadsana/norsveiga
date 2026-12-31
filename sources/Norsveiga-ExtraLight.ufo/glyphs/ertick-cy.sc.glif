@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ertick-cy.sc" format="2">
+  <advance width="858"/>
+  <anchor x="447" y="1080" name="top"/>
+  <anchor x="447" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="132" y="0" type="line"/>
+      <point x="221" y="0" type="line"/>
+      <point x="221" y="422" type="line"/>
+      <point x="444" y="422" type="line" smooth="yes"/>
+      <point x="550" y="422"/>
+      <point x="709" y="494"/>
+      <point x="789" y="630"/>
+      <point x="789" y="717" type="qcurve" smooth="yes"/>
+      <point x="789" y="803"/>
+      <point x="705" y="935"/>
+      <point x="551" y="1006"/>
+      <point x="445" y="1006" type="qcurve" smooth="yes"/>
+      <point x="132" y="1006" type="line"/>
+    </contour>
+    <contour>
+      <point x="221" y="505" type="line"/>
+      <point x="221" y="925" type="line"/>
+      <point x="433" y="925" type="line" smooth="yes"/>
+      <point x="515" y="925"/>
+      <point x="635" y="873"/>
+      <point x="697" y="778"/>
+      <point x="697" y="713" type="qcurve" smooth="yes"/>
+      <point x="697" y="648"/>
+      <point x="632" y="555"/>
+      <point x="515" y="505"/>
+      <point x="434" y="505" type="qcurve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="679" y="353" type="line"/>
+      <point x="778" y="353" type="line"/>
+      <point x="553" y="651" type="line"/>
+      <point x="454" y="651" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

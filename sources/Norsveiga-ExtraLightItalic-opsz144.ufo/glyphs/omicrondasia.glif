@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omicrondasia" format="2">
+  <advance width="1125"/>
+  <unicode hex="1F41"/>
+  <anchor x="477" y="0" name="bottom"/>
+  <anchor x="529" y="0" name="cedilla"/>
+  <anchor x="572" y="499" name="center"/>
+  <anchor x="530" y="0" name="ogonek"/>
+  <anchor x="722" y="1463" name="top"/>
+  <anchor x="926" y="990" name="topright"/>
+  <outline>
+    <component base="omicron"/>
+    <component base="commareversedabovecomb" xOffset="476" yOffset="-11"/>
+  </outline>
+</glyph>

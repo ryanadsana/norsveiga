@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ainvertedbreve" format="2">
+  <advance width="1043"/>
+  <unicode hex="0203"/>
+  <anchor x="392" y="0" name="bottom"/>
+  <anchor x="703" y="0" name="ogonek"/>
+  <anchor x="631" y="1385" name="top"/>
+  <anchor x="413" y="0" name="cedilla"/>
+  <outline>
+    <component base="a"/>
+    <component base="breveinvertedcomb" xOffset="484" yOffset="-11"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

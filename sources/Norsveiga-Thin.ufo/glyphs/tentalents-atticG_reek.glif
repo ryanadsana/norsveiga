@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tentalents-atticGreek" format="2">
+  <advance width="1033"/>
+  <unicode hex="10149"/>
+  <anchor x="516" y="1453" name="top"/>
+  <anchor x="516" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="64" y="455" type="line"/>
+      <point x="972" y="455" type="line"/>
+      <point x="520" y="1492" type="line"/>
+      <point x="520" y="1492" type="line"/>
+    </contour>
+    <contour>
+      <point x="192" y="608" type="line"/>
+      <point x="520" y="1354" type="line"/>
+      <point x="845" y="608" type="line"/>
+      <point x="890" y="506" type="line"/>
+      <point x="147" y="506" type="line"/>
+    </contour>
+    <contour>
+      <point x="482" y="0" type="line"/>
+      <point x="551" y="0" type="line"/>
+      <point x="551" y="490" type="line"/>
+      <point x="482" y="490" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

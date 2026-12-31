@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omicronpsilivaria" format="2">
+  <advance width="1356"/>
+  <unicode hex="1F42"/>
+  <anchor x="674" y="0" name="bottom"/>
+  <anchor x="697" y="0" name="cedilla"/>
+  <anchor x="672" y="532" name="center"/>
+  <anchor x="698" y="0" name="ogonek"/>
+  <anchor x="678" y="1612" name="top"/>
+  <anchor x="1039" y="1069" name="topright"/>
+  <outline>
+    <component base="omicron"/>
+    <component base="psilivariacomb" xOffset="678" yOffset="121"/>
+  </outline>
+</glyph>

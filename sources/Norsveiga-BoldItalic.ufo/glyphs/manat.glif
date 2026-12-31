@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="manat" format="2">
+  <advance width="1280"/>
+  <unicode hex="20BC"/>
+  <outline>
+    <contour>
+      <point x="279" y="0" type="line"/>
+      <point x="418" y="832" type="line" smooth="yes"/>
+      <point x="431" y="910"/>
+      <point x="529" y="1029"/>
+      <point x="681" y="1103"/>
+      <point x="756" y="1103" type="qcurve" smooth="yes"/>
+      <point x="823" y="1103"/>
+      <point x="932" y="1044"/>
+      <point x="981" y="942"/>
+      <point x="970" y="876" type="qcurve" smooth="yes"/>
+      <point x="824" y="0" type="line"/>
+      <point x="1096" y="0" type="line"/>
+      <point x="1236" y="837" type="line" smooth="yes"/>
+      <point x="1260" y="981"/>
+      <point x="1140" y="1213"/>
+      <point x="901" y="1348"/>
+      <point x="756" y="1348" type="qcurve" smooth="yes"/>
+      <point x="620" y="1348"/>
+      <point x="359" y="1227"/>
+      <point x="177" y="1013"/>
+      <point x="154" y="876" type="qcurve" smooth="yes"/>
+      <point x="7" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="458" y="0" type="line"/>
+      <point x="645" y="0" type="line"/>
+      <point x="886" y="1440" type="line"/>
+      <point x="699" y="1440" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jdotlessstrokehook" format="2">
+  <advance width="781"/>
+  <unicode hex="0284"/>
+  <anchor x="362" y="1053" name="top"/>
+  <anchor x="362" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="132" y="1167" type="qcurve"/>
+      <point x="132" y="-108" type="line" smooth="yes"/>
+      <point x="132" y="-135"/>
+      <point x="108" y="-180"/>
+      <point x="66" y="-203"/>
+      <point x="38" y="-203" type="qcurve" smooth="yes"/>
+      <point x="22" y="-203"/>
+      <point x="-14" y="-196"/>
+      <point x="-31" y="-189" type="qcurve"/>
+      <point x="-74" y="-469" type="line"/>
+      <point x="-27" y="-480"/>
+      <point x="59" y="-491"/>
+      <point x="95" y="-491" type="qcurve" smooth="yes"/>
+      <point x="195" y="-491"/>
+      <point x="350" y="-400"/>
+      <point x="443" y="-234"/>
+      <point x="443" y="-134" type="qcurve" smooth="yes"/>
+      <point x="443" y="1149" type="line" smooth="yes"/>
+      <point x="443" y="1194"/>
+      <point x="486" y="1264"/>
+      <point x="562" y="1304"/>
+      <point x="617" y="1304" type="qcurve" smooth="yes"/>
+      <point x="645" y="1304"/>
+      <point x="707" y="1294"/>
+      <point x="725" y="1288" type="qcurve"/>
+      <point x="725" y="1554" type="line"/>
+      <point x="692" y="1560"/>
+      <point x="593" y="1568"/>
+      <point x="556" y="1568" type="qcurve" smooth="yes"/>
+      <point x="458" y="1568"/>
+      <point x="314" y="1514"/>
+      <point x="194" y="1399"/>
+      <point x="132" y="1251"/>
+    </contour>
+    <contour>
+      <point x="-16" y="401" type="line"/>
+      <point x="797" y="401" type="line"/>
+      <point x="797" y="623" type="line"/>
+      <point x="-16" y="623" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

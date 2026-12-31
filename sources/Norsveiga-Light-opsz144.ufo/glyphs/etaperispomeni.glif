@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="etaperispomeni" format="2">
+  <advance width="1126"/>
+  <unicode hex="1FC6"/>
+  <anchor x="570" y="1442" name="top"/>
+  <anchor x="570" y="0" name="bottom"/>
+  <outline>
+    <component base="eta"/>
+    <component base="perispomenicomb" xOffset="570" yOffset="-12"/>
+  </outline>
+</glyph>

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rhopsili" format="2">
+  <advance width="1360"/>
+  <unicode hex="1FE4"/>
+  <anchor x="880" y="1631" name="top"/>
+  <anchor x="607" y="0" name="bottom"/>
+  <outline>
+    <component base="rho"/>
+    <component base="commaabovecomb" xOffset="617" yOffset="55"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

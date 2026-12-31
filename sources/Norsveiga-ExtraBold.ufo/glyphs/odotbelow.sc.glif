@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="odotbelow.sc" format="2">
+  <advance width="1295"/>
+  <anchor x="648" y="1096" name="top"/>
+  <anchor x="656" y="-445" name="bottom"/>
+  <anchor x="662" y="0" name="cedilla"/>
+  <anchor x="667" y="534" name="center"/>
+  <anchor x="669" y="0" name="ogonek"/>
+  <anchor x="994" y="1067" name="topright"/>
+  <outline>
+    <component base="o.sc"/>
+    <component base="dotbelowcomb" xOffset="648" yOffset="-22"/>
+  </outline>
+</glyph>

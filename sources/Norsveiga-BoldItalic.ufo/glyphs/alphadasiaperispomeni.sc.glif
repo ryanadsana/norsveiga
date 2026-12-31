@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="alphadasiaperispomeni.sc" format="2">
+  <advance width="1095"/>
+  <anchor x="798" y="2036" name="top"/>
+  <anchor x="456" y="0" name="bottom"/>
+  <anchor x="803" y="0" name="ogonek"/>
+  <outline>
+    <component base="alpha.sc"/>
+    <component base="dasiaperispomenicomb" xOffset="467" yOffset="55"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

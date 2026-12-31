@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Dsmall" format="2">
+  <advance width="1222"/>
+  <unicode hex="1D05"/>
+  <anchor x="659" y="1115" name="top"/>
+  <anchor x="659" y="0" name="bottom"/>
+  <anchor x="581" y="518" name="center"/>
+  <outline>
+    <contour>
+      <point x="224" y="0" type="line"/>
+      <point x="522" y="0" type="line" smooth="yes"/>
+      <point x="685" y="0"/>
+      <point x="935" y="108"/>
+      <point x="1096" y="349"/>
+      <point x="1096" y="515" type="qcurve" smooth="yes"/>
+      <point x="1096" y="681"/>
+      <point x="937" y="921"/>
+      <point x="685" y="1039"/>
+      <point x="522" y="1039" type="qcurve" smooth="yes"/>
+      <point x="224" y="1039" type="line"/>
+    </contour>
+    <contour>
+      <point x="300" y="71" type="line"/>
+      <point x="300" y="967" type="line"/>
+      <point x="531" y="967" type="line" smooth="yes"/>
+      <point x="672" y="967"/>
+      <point x="894" y="855"/>
+      <point x="1017" y="652"/>
+      <point x="1017" y="515" type="qcurve" smooth="yes"/>
+      <point x="1017" y="377"/>
+      <point x="893" y="179"/>
+      <point x="672" y="71"/>
+      <point x="530" y="71" type="qcurve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

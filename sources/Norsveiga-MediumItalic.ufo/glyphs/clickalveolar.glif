@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="clickalveolar" format="2">
+  <advance width="954"/>
+  <unicode hex="01C2"/>
+  <anchor x="568" y="1091" name="top"/>
+  <anchor x="386" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="232" y="-325" type="qcurve" smooth="yes"/>
+      <point x="226" y="-360"/>
+      <point x="216" y="-426"/>
+      <point x="209" y="-460" type="qcurve"/>
+      <point x="415" y="-460" type="line"/>
+      <point x="423" y="-426"/>
+      <point x="433" y="-360"/>
+      <point x="439" y="-325" type="qcurve" smooth="yes"/>
+      <point x="443" y="-302"/>
+      <point x="460" y="-197"/>
+      <point x="478" y="-89"/>
+      <point x="483" y="-62" type="qcurve" smooth="yes"/>
+      <point x="752" y="1550" type="line"/>
+      <point x="546" y="1550" type="line"/>
+      <point x="278" y="-57" type="line" smooth="yes"/>
+      <point x="270" y="-106"/>
+      <point x="256" y="-193"/>
+      <point x="240" y="-276"/>
+    </contour>
+    <contour>
+      <point x="60" y="355" type="line"/>
+      <point x="839" y="355" type="line"/>
+      <point x="866" y="516" type="line"/>
+      <point x="87" y="516" type="line"/>
+    </contour>
+    <contour>
+      <point x="122" y="728" type="line"/>
+      <point x="902" y="728" type="line"/>
+      <point x="929" y="889" type="line"/>
+      <point x="149" y="889" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

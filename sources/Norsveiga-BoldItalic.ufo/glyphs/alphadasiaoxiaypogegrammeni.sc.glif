@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="alphadasiaoxiaypogegrammeni.sc" format="2">
+  <advance width="1095"/>
+  <anchor x="727" y="1617" name="top"/>
+  <anchor x="384" y="-437" name="bottom"/>
+  <anchor x="803" y="0" name="ogonek"/>
+  <outline>
+    <component base="alpha.sc"/>
+    <component base="dasiaoxiacomb" xOffset="460" yOffset="55"/>
+    <component base="ypogegrammenicomb" xOffset="445" yOffset="-65"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

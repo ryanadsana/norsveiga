@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Sha-cy" format="2">
+  <advance width="2117"/>
+  <unicode hex="0428"/>
+  <anchor x="1217" y="1448" name="top"/>
+  <anchor x="975" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="78" y="0" type="line"/>
+      <point x="208" y="0" type="line"/>
+      <point x="448" y="1440" type="line"/>
+      <point x="318" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="910" y="0" type="line"/>
+      <point x="1040" y="0" type="line"/>
+      <point x="1280" y="1440" type="line"/>
+      <point x="1150" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="1741" y="0" type="line"/>
+      <point x="1871" y="0" type="line"/>
+      <point x="2111" y="1440" type="line"/>
+      <point x="1981" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="78" y="0" type="line"/>
+      <point x="1871" y="0" type="line"/>
+      <point x="1891" y="118" type="line"/>
+      <point x="98" y="118" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

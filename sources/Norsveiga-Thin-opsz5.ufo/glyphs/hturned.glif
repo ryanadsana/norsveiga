@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hturned" format="2">
+  <advance width="1238"/>
+  <unicode hex="0265"/>
+  <anchor x="612" y="1115" name="top"/>
+  <anchor x="612" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="1015" y="1039" type="line"/>
+      <point x="936" y="1039" type="line"/>
+      <point x="936" y="391" type="line" smooth="yes"/>
+      <point x="936" y="234"/>
+      <point x="737" y="55"/>
+      <point x="587" y="55" type="qcurve" smooth="yes"/>
+      <point x="438" y="55"/>
+      <point x="289" y="235"/>
+      <point x="289" y="390" type="qcurve" smooth="yes"/>
+      <point x="289" y="1039" type="line"/>
+      <point x="209" y="1039" type="line"/>
+      <point x="209" y="375" type="line" smooth="yes"/>
+      <point x="209" y="245"/>
+      <point x="299" y="65"/>
+      <point x="464" y="-20"/>
+      <point x="585" y="-20" type="qcurve" smooth="yes"/>
+      <point x="678" y="-20"/>
+      <point x="808" y="29"/>
+      <point x="897" y="122"/>
+      <point x="936" y="200" type="qcurve"/>
+      <point x="936" y="178" type="line"/>
+      <point x="936" y="-460" type="line"/>
+      <point x="1015" y="-460" type="line"/>
+    </contour>
+  </outline>
+</glyph>

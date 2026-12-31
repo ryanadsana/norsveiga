@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Dshortstrokeoverlay" format="2">
+  <advance width="1595"/>
+  <unicode hex="A7C7"/>
+  <anchor x="949" y="1446" name="top"/>
+  <anchor x="707" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="161" y="0" type="line"/>
+      <point x="684" y="0" type="line" smooth="yes"/>
+      <point x="878" y="0"/>
+      <point x="1209" y="147"/>
+      <point x="1430" y="427"/>
+      <point x="1463" y="625" type="qcurve" smooth="yes"/>
+      <point x="1506" y="883"/>
+      <point x="1338" y="1249"/>
+      <point x="974" y="1440"/>
+      <point x="722" y="1440" type="qcurve" smooth="yes"/>
+      <point x="401" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="327" y="132" type="line"/>
+      <point x="524" y="1308" type="line"/>
+      <point x="732" y="1308" type="line" smooth="yes"/>
+      <point x="938" y="1308"/>
+      <point x="1227" y="1148"/>
+      <point x="1356" y="850"/>
+      <point x="1321" y="640" type="qcurve" smooth="yes"/>
+      <point x="1295" y="484"/>
+      <point x="1118" y="254"/>
+      <point x="854" y="132"/>
+      <point x="695" y="132" type="qcurve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="172" y="682" type="line"/>
+      <point x="526" y="682" type="line"/>
+      <point x="545" y="793" type="line"/>
+      <point x="190" y="793" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

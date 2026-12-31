@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iinvertedbreve" format="2">
+  <advance width="517"/>
+  <unicode hex="020B"/>
+  <anchor x="257" y="0" name="bottom"/>
+  <anchor x="170" y="0" name="ogonek"/>
+  <anchor x="259" y="1444" name="top"/>
+  <anchor x="257" y="0" name="cedilla"/>
+  <outline>
+    <component base="idotless"/>
+    <component base="breveinvertedcomb" xOffset="266" yOffset="55"/>
+  </outline>
+</glyph>

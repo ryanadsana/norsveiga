@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="schwadieresis-cy" format="2">
+  <advance width="1265"/>
+  <unicode hex="04DB"/>
+  <anchor x="537" y="0" name="bottom"/>
+  <anchor x="823" y="1699" name="top"/>
+  <anchor x="598" y="0" name="ogonek"/>
+  <anchor x="589" y="0" name="cedilla"/>
+  <outline>
+    <component base="schwa-cy"/>
+    <component base="dieresiscomb" xOffset="634" yOffset="115"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

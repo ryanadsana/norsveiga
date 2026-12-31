@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="boxDoubleHorizontal" format="2">
+  <advance width="1200"/>
+  <unicode hex="2550"/>
+  <anchor x="600" y="1099" name="top"/>
+  <anchor x="600" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="0" y="331" type="line"/>
+      <point x="1200" y="331" type="line"/>
+      <point x="1200" y="551" type="line"/>
+      <point x="0" y="551" type="line"/>
+    </contour>
+    <contour>
+      <point x="0" y="889" type="line"/>
+      <point x="1200" y="889" type="line"/>
+      <point x="1200" y="1109" type="line"/>
+      <point x="0" y="1109" type="line"/>
+    </contour>
+  </outline>
+</glyph>

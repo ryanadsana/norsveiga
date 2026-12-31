@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="thespianfivethousand-ancientGreek" format="2">
+  <advance width="2193"/>
+  <unicode hex="10172"/>
+  <anchor x="1244" y="1422" name="top"/>
+  <anchor x="1008" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="694" y="0" type="line"/>
+      <point x="1015" y="0" type="line"/>
+      <point x="1171" y="938" type="line"/>
+      <point x="851" y="938" type="line"/>
+    </contour>
+    <contour>
+      <point x="645" y="1440" type="line"/>
+      <point x="219" y="1440" type="line"/>
+      <point x="860" y="671" type="line"/>
+      <point x="1109" y="884" type="line"/>
+    </contour>
+    <contour>
+      <point x="895" y="884" type="line"/>
+      <point x="1073" y="671" type="line"/>
+      <point x="1609" y="1130" type="line"/>
+      <point x="1903" y="1130" type="line"/>
+      <point x="1854" y="835" type="line"/>
+      <point x="2175" y="835" type="line"/>
+      <point x="2275" y="1440" type="line"/>
+      <point x="1544" y="1440" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

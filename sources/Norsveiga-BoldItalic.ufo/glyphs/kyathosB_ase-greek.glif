@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kyathosBase-greek" format="2">
+  <advance width="1484"/>
+  <unicode hex="10182"/>
+  <anchor x="892" y="1426" name="top"/>
+  <anchor x="654" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="51" y="0" type="line"/>
+      <point x="341" y="0" type="line"/>
+      <point x="401" y="359" type="line"/>
+      <point x="402" y="359" type="line"/>
+      <point x="603" y="576" type="line"/>
+      <point x="865" y="0" type="line"/>
+      <point x="1205" y="0" type="line"/>
+      <point x="832" y="822" type="line"/>
+      <point x="1405" y="1440" type="line"/>
+      <point x="1033" y="1440" type="line"/>
+      <point x="483" y="848" type="line"/>
+      <point x="482" y="848" type="line"/>
+      <point x="581" y="1440" type="line"/>
+      <point x="291" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="592" y="257" type="line"/>
+      <point x="729" y="93" type="line"/>
+      <point x="1364" y="638" type="line"/>
+      <point x="1228" y="802" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

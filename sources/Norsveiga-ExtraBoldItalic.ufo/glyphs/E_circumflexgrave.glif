@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ecircumflexgrave" format="2">
+  <advance width="1157"/>
+  <unicode hex="1EC0"/>
+  <anchor x="540" y="0" name="bottom"/>
+  <anchor x="741" y="0" name="ogonek"/>
+  <anchor x="1223" y="1896" name="top"/>
+  <anchor x="540" y="0" name="cedilla"/>
+  <outline>
+    <component base="E"/>
+    <component base="circumflexcomb.case" xOffset="621" yOffset="-11"/>
+    <component base="gravecomb.case" xOffset="1044" yOffset="214"/>
+  </outline>
+</glyph>

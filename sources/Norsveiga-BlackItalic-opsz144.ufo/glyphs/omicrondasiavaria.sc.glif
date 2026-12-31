@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omicrondasiavaria.sc" format="2">
+  <advance width="1282"/>
+  <anchor x="826" y="1623" name="top"/>
+  <anchor x="555" y="0" name="bottom"/>
+  <anchor x="607" y="0" name="cedilla"/>
+  <anchor x="664" y="518" name="center"/>
+  <anchor x="614" y="0" name="ogonek"/>
+  <anchor x="1045" y="1035" name="topright"/>
+  <outline>
+    <component base="omicron.sc"/>
+    <component base="dasiavariacomb" xOffset="555" yOffset="7"/>
+  </outline>
+</glyph>

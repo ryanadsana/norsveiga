@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tesh" format="2">
+  <advance width="1001"/>
+  <unicode hex="02A7"/>
+  <anchor x="762" y="0" name="bottom"/>
+  <anchor x="495" y="-2" name="cedilla"/>
+  <anchor x="288" y="562" name="center"/>
+  <anchor x="762" y="1041" name="top"/>
+  <anchor x="529" y="1399" name="topright"/>
+  <outline>
+    <component base="t"/>
+    <component base="esh" xOffset="450"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="clicklateral" format="2">
+  <advance width="1093"/>
+  <unicode hex="01C1"/>
+  <anchor x="1017" y="1531" name="top"/>
+  <anchor x="762" y="0" name="bottom"/>
+  <outline>
+    <component base="clickdental"/>
+    <component base="clickdental" xOffset="480"/>
+  </outline>
+</glyph>

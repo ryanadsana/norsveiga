@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bridgeinvertedbelowcomb" format="2">
+  <unicode hex="033A"/>
+  <anchor x="3" y="22" name="_bottom"/>
+  <anchor x="-40" y="-237" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="-288" y="-259" type="line"/>
+      <point x="201" y="-259" type="line"/>
+      <point x="208" y="-216" type="line"/>
+      <point x="-281" y="-216" type="line"/>
+    </contour>
+    <contour>
+      <point x="-288" y="-259" type="line"/>
+      <point x="-244" y="-259" type="line"/>
+      <point x="-214" y="-79" type="line"/>
+      <point x="-258" y="-79" type="line"/>
+    </contour>
+    <contour>
+      <point x="157" y="-259" type="line"/>
+      <point x="201" y="-259" type="line"/>
+      <point x="231" y="-79" type="line"/>
+      <point x="187" y="-79" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

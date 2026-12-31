@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="O" format="2">
+  <advance width="1749"/>
+  <unicode hex="004F"/>
+  <anchor x="876" y="0" name="bottom"/>
+  <anchor x="895" y="0" name="cedilla"/>
+  <anchor x="881" y="720" name="center"/>
+  <anchor x="904" y="0" name="ogonek"/>
+  <anchor x="877" y="1436" name="top"/>
+  <anchor x="1302" y="1440" name="topright"/>
+  <outline>
+    <contour>
+      <point x="875" y="-26" type="qcurve" smooth="yes"/>
+      <point x="1035" y="-26"/>
+      <point x="1292" y="78"/>
+      <point x="1495" y="289"/>
+      <point x="1602" y="566"/>
+      <point x="1602" y="721" type="qcurve" smooth="yes"/>
+      <point x="1602" y="877"/>
+      <point x="1495" y="1153"/>
+      <point x="1293" y="1362"/>
+      <point x="1034" y="1466"/>
+      <point x="875" y="1466" type="qcurve" smooth="yes"/>
+      <point x="716" y="1466"/>
+      <point x="456" y="1361"/>
+      <point x="254" y="1151"/>
+      <point x="148" y="874"/>
+      <point x="148" y="718" type="qcurve" smooth="yes"/>
+      <point x="148" y="563"/>
+      <point x="254" y="287"/>
+      <point x="456" y="79"/>
+      <point x="716" y="-26"/>
+    </contour>
+    <contour>
+      <point x="875" y="182" type="qcurve" smooth="yes"/>
+      <point x="764" y="182"/>
+      <point x="581" y="255"/>
+      <point x="443" y="399"/>
+      <point x="365" y="597"/>
+      <point x="365" y="718" type="qcurve" smooth="yes"/>
+      <point x="365" y="840"/>
+      <point x="443" y="1039"/>
+      <point x="581" y="1183"/>
+      <point x="763" y="1258"/>
+      <point x="875" y="1258" type="qcurve" smooth="yes"/>
+      <point x="987" y="1258"/>
+      <point x="1169" y="1184"/>
+      <point x="1307" y="1040"/>
+      <point x="1384" y="842"/>
+      <point x="1384" y="721" type="qcurve" smooth="yes"/>
+      <point x="1384" y="559"/>
+      <point x="1250" y="314"/>
+      <point x="1025" y="182"/>
+    </contour>
+  </outline>
+</glyph>

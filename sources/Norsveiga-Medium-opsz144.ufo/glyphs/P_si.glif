@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Psi" format="2">
+  <advance width="1212"/>
+  <unicode hex="03A8"/>
+  <anchor x="606" y="1436" name="top"/>
+  <anchor x="606" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="604" y="531" type="qcurve" smooth="yes"/>
+      <point x="764" y="531"/>
+      <point x="1018" y="629"/>
+      <point x="1133" y="785"/>
+      <point x="1133" y="894" type="qcurve" smooth="yes"/>
+      <point x="1133" y="1440" type="line"/>
+      <point x="928" y="1440" type="line"/>
+      <point x="928" y="903" type="line" smooth="yes"/>
+      <point x="928" y="848"/>
+      <point x="858" y="760"/>
+      <point x="718" y="711"/>
+      <point x="604" y="711" type="qcurve" smooth="yes"/>
+      <point x="491" y="711"/>
+      <point x="353" y="761"/>
+      <point x="284" y="849"/>
+      <point x="284" y="906" type="qcurve" smooth="yes"/>
+      <point x="284" y="1440" type="line"/>
+      <point x="79" y="1440" type="line"/>
+      <point x="79" y="888" type="line" smooth="yes"/>
+      <point x="79" y="782"/>
+      <point x="195" y="629"/>
+      <point x="446" y="531"/>
+    </contour>
+    <contour>
+      <point x="501" y="0" type="line"/>
+      <point x="711" y="0" type="line"/>
+      <point x="711" y="1440" type="line"/>
+      <point x="501" y="1440" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

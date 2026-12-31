@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jerusalemCross" format="2">
+  <advance width="1805"/>
+  <unicode hex="2629"/>
+  <anchor x="902" y="1418" name="top"/>
+  <anchor x="902" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="182" y="604" type="line"/>
+      <point x="1622" y="604" type="line"/>
+      <point x="1622" y="836" type="line"/>
+      <point x="182" y="836" type="line"/>
+    </contour>
+    <contour>
+      <point x="787" y="0" type="line"/>
+      <point x="1018" y="0" type="line"/>
+      <point x="1018" y="1440" type="line"/>
+      <point x="787" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="182" y="346" type="line"/>
+      <point x="414" y="346" type="line"/>
+      <point x="414" y="1094" type="line"/>
+      <point x="182" y="1094" type="line"/>
+    </contour>
+    <contour>
+      <point x="1391" y="346" type="line"/>
+      <point x="1622" y="346" type="line"/>
+      <point x="1622" y="1094" type="line"/>
+      <point x="1391" y="1094" type="line"/>
+    </contour>
+    <contour>
+      <point x="528" y="0" type="line"/>
+      <point x="1277" y="0" type="line"/>
+      <point x="1277" y="231" type="line"/>
+      <point x="528" y="231" type="line"/>
+    </contour>
+    <contour>
+      <point x="528" y="1209" type="line"/>
+      <point x="1277" y="1209" type="line"/>
+      <point x="1277" y="1440" type="line"/>
+      <point x="528" y="1440" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

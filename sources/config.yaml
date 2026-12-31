@@ -1,0 +1,95 @@
+sources:
+  - Norsveiga.designspace
+  - Norsveiga-Italic.designspace
+familyName: Norsveiga
+googleFonts: true
+category:
+  - SANS_SERIF
+axisOrder:
+  - opsz
+  - wght
+  - ital
+stat:
+  - name: Optical Size
+    tag: opsz
+    values:
+      - name: 6pt
+        value: 6
+      - name: 7pt
+        value: 7
+      - name: 8pt
+        value: 8
+      - name: 9pt
+        value: 9
+      - name: 10pt
+        value: 10
+      - name: 11pt
+        value: 11
+      - name: 12pt
+        value: 12
+      - name: 14pt
+        value: 14
+      - name: 16pt
+        value: 16
+      - name: 17pt
+        value: 17
+      - name: 18pt
+        value: 18
+      - name: 20pt
+        value: 20
+      - name: 24pt
+        value: 24
+      - name: 28pt
+        value: 28
+      - name: 36pt
+        value: 36
+      - name: 48pt
+        value: 48
+      - name: 60pt
+        value: 60
+      - name: 72pt
+        value: 72
+      - name: 96pt
+        value: 96
+      - name: 120pt
+        value: 120
+      - name: 144pt
+        value: 144
+  - name: Weight
+    tag: wght
+    values:
+      - name: Thin
+        value: 100
+      - name: ExtraLight
+        value: 200
+      - name: Light
+        value: 300
+      - name: Regular
+        value: 400
+        flags: 2
+        linkedValue: 700
+      - name: Medium
+        value: 500
+      - name: SemiBold
+        value: 600
+      - name: Bold
+        value: 700
+      - name: ExtraBold
+        value: 800
+      - name: Black
+        value: 900
+buildVariable: true
+buildStatic: true
+buildTTF: true
+buildOTF: true
+buildWebfont: true
+buildSmallCap: false
+outputDir: ../fonts
+autohintTTF: true
+checkCompatibility: true
+removeOutlineOverlaps: true
+flattenComponents: true
+decomposeTransformedComponents: true
+addGftoolsVersion: false
+extraFontmakeArgs: --overlaps-backend pathops
+cleanUp: true

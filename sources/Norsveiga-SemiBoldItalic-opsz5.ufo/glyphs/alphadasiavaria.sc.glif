@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="alphadasiavaria.sc" format="2">
+  <advance width="1186"/>
+  <anchor x="775" y="1637" name="top"/>
+  <anchor x="501" y="0" name="bottom"/>
+  <anchor x="868" y="0" name="ogonek"/>
+  <outline>
+    <component base="alpha.sc"/>
+    <component base="dasiavariacomb" xOffset="523" yOffset="125"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

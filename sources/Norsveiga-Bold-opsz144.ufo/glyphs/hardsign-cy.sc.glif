@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hardsign-cy.sc" format="2">
+  <advance width="1122"/>
+  <anchor x="564" y="1052" name="top"/>
+  <anchor x="564" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="510" y="1017" type="line"/>
+      <point x="239" y="1017" type="line"/>
+      <point x="239" y="0" type="line"/>
+      <point x="637" y="0" type="line" smooth="yes"/>
+      <point x="760" y="0"/>
+      <point x="955" y="89"/>
+      <point x="1075" y="256"/>
+      <point x="1075" y="358" type="qcurve" smooth="yes"/>
+      <point x="1075" y="459"/>
+      <point x="962" y="628"/>
+      <point x="759" y="724"/>
+      <point x="637" y="724" type="qcurve" smooth="yes"/>
+      <point x="510" y="724" type="line"/>
+    </contour>
+    <contour>
+      <point x="510" y="245" type="line"/>
+      <point x="510" y="475" type="line"/>
+      <point x="626" y="475" type="line" smooth="yes"/>
+      <point x="681" y="475"/>
+      <point x="759" y="448"/>
+      <point x="801" y="396"/>
+      <point x="801" y="361" type="qcurve" smooth="yes"/>
+      <point x="801" y="326"/>
+      <point x="757" y="271"/>
+      <point x="682" y="245"/>
+      <point x="625" y="245" type="qcurve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="52" y="768" type="line"/>
+      <point x="510" y="768" type="line"/>
+      <point x="510" y="1017" type="line"/>
+      <point x="52" y="1017" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

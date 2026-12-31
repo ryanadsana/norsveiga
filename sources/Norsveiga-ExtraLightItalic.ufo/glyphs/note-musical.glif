@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="note-musical" format="2">
+  <advance width="1202"/>
+  <unicode hex="266A"/>
+  <outline>
+    <contour>
+      <point x="389" y="-10" type="qcurve" smooth="yes"/>
+      <point x="458" y="2"/>
+      <point x="573" y="70"/>
+      <point x="624" y="149"/>
+      <point x="600" y="217"/>
+      <point x="511" y="256"/>
+      <point x="380" y="254"/>
+      <point x="251" y="209"/>
+      <point x="164" y="137"/>
+      <point x="148" y="63"/>
+      <point x="207" y="2"/>
+      <point x="320" y="-22"/>
+    </contour>
+    <contour>
+      <point x="547" y="159" type="line"/>
+      <point x="616" y="159" type="line"/>
+      <point x="616" y="1440" type="line"/>
+      <point x="547" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="932" y="367" type="qcurve"/>
+      <point x="946" y="362" type="line"/>
+      <point x="1017" y="482"/>
+      <point x="1083" y="706"/>
+      <point x="1078" y="908"/>
+      <point x="1009" y="1063"/>
+      <point x="896" y="1168"/>
+      <point x="726" y="1238"/>
+      <point x="649" y="1295"/>
+      <point x="609" y="1375"/>
+      <point x="600" y="1434" type="qcurve"/>
+      <point x="604" y="1145" type="line"/>
+      <point x="728" y="1134"/>
+      <point x="893" y="1062"/>
+      <point x="997" y="941"/>
+      <point x="1038" y="767"/>
+      <point x="1000" y="518"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

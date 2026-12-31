@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="epsilondasia.sc" format="2">
+  <advance width="928"/>
+  <anchor x="659" y="1666" name="top"/>
+  <anchor x="379" y="0" name="bottom"/>
+  <anchor x="573" y="0" name="ogonek"/>
+  <anchor x="438" y="6" name="cedilla"/>
+  <outline>
+    <component base="epsilon.sc"/>
+    <component base="commareversedabovecomb" xOffset="391" yOffset="60"/>
+  </outline>
+</glyph>

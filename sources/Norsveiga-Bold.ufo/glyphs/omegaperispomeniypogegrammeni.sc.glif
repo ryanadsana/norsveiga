@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omegaperispomeniypogegrammeni.sc" format="2">
+  <advance width="1356"/>
+  <anchor x="678" y="1568" name="top"/>
+  <anchor x="678" y="-436" name="bottom"/>
+  <outline>
+    <component base="omega.sc"/>
+    <component base="perispomenicomb" xOffset="678" yOffset="55"/>
+    <component base="ypogegrammenicomb" xOffset="678" yOffset="-65"/>
+  </outline>
+</glyph>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="emacronacute.sc" format="2">
+  <advance width="837"/>
+  <anchor x="614" y="1621" name="top"/>
+  <anchor x="342" y="0" name="bottom"/>
+  <anchor x="521" y="0" name="ogonek"/>
+  <anchor x="256" y="0" name="cedilla"/>
+  <outline>
+    <component base="e.sc"/>
+    <component base="macroncomb" xOffset="432" yOffset="-12"/>
+    <component base="acutecomb" xOffset="471" yOffset="288"/>
+  </outline>
+</glyph>

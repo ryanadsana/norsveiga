@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Obreve" format="2">
+  <advance width="1600"/>
+  <unicode hex="014E"/>
+  <anchor x="716" y="0" name="bottom"/>
+  <anchor x="784" y="0" name="cedilla"/>
+  <anchor x="841" y="720" name="center"/>
+  <anchor x="793" y="0" name="ogonek"/>
+  <anchor x="1012" y="1765" name="top"/>
+  <anchor x="1332" y="1438" name="topright"/>
+  <outline>
+    <component base="O"/>
+    <component base="brevecomb.case" xOffset="815" yOffset="-3"/>
+  </outline>
+</glyph>

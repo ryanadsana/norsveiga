@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Adotaccent" format="2">
+  <advance width="1384"/>
+  <unicode hex="0226"/>
+  <anchor x="597" y="0" name="bottom"/>
+  <anchor x="1073" y="0" name="ogonek"/>
+  <anchor x="891" y="1754" name="top"/>
+  <anchor x="645" y="0" name="cedilla"/>
+  <outline>
+    <component base="A"/>
+    <component base="dotaccentcomb.case" xOffset="687" yOffset="4"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

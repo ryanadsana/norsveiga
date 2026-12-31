@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omacrongrave.sc" format="2">
+  <advance width="1171"/>
+  <anchor x="584" y="1606" name="top"/>
+  <anchor x="585" y="0" name="bottom"/>
+  <anchor x="599" y="0" name="cedilla"/>
+  <anchor x="572" y="483" name="center"/>
+  <anchor x="605" y="0" name="ogonek"/>
+  <anchor x="887" y="966" name="topright"/>
+  <outline>
+    <component base="o.sc"/>
+    <component base="macroncomb" xOffset="586" yOffset="-11"/>
+    <component base="gravecomb" xOffset="581" yOffset="266"/>
+  </outline>
+</glyph>

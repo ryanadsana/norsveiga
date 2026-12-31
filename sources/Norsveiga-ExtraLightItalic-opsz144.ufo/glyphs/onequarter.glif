@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="onequarter" format="2">
+  <advance width="1901"/>
+  <unicode hex="00BC"/>
+  <anchor x="365" y="432" name="bottom"/>
+  <outline>
+    <component base="one.numr" xOffset="-10"/>
+    <component base="fraction" xOffset="599"/>
+    <component base="four.dnom" xOffset="1010"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

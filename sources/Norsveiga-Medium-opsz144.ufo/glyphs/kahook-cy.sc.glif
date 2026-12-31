@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kahook-cy.sc" format="2">
+  <advance width="1023"/>
+  <anchor x="524" y="1047" name="top"/>
+  <anchor x="524" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="111" y="0" type="line"/>
+      <point x="307" y="0" type="line"/>
+      <point x="307" y="277" type="line"/>
+      <point x="308" y="277" type="line"/>
+      <point x="937" y="996" type="line"/>
+      <point x="682" y="996" type="line"/>
+      <point x="308" y="568" type="line"/>
+      <point x="307" y="568" type="line"/>
+      <point x="307" y="996" type="line"/>
+      <point x="111" y="996" type="line"/>
+    </contour>
+    <contour>
+      <point x="111" y="193" type="qcurve"/>
+      <point x="307" y="193" type="line"/>
+      <point x="307" y="247"/>
+      <point x="366" y="338"/>
+      <point x="464" y="391"/>
+      <point x="523" y="391" type="qcurve" smooth="yes"/>
+      <point x="583" y="391"/>
+      <point x="684" y="336"/>
+      <point x="741" y="245"/>
+      <point x="741" y="192" type="qcurve" smooth="yes"/>
+      <point x="741" y="-13" type="line"/>
+      <point x="741" y="-34"/>
+      <point x="721" y="-69"/>
+      <point x="685" y="-91"/>
+      <point x="646" y="-92"/>
+      <point x="608" y="-71"/>
+      <point x="596" y="-53" type="qcurve"/>
+      <point x="420" y="-141" type="line"/>
+      <point x="460" y="-205"/>
+      <point x="588" y="-273"/>
+      <point x="738" y="-271"/>
+      <point x="867" y="-203"/>
+      <point x="937" y="-85"/>
+      <point x="937" y="-13" type="qcurve"/>
+      <point x="937" y="195" type="line" smooth="yes"/>
+      <point x="937" y="296"/>
+      <point x="826" y="465"/>
+      <point x="638" y="564"/>
+      <point x="524" y="564" type="qcurve" smooth="yes"/>
+      <point x="410" y="564"/>
+      <point x="219" y="462"/>
+      <point x="111" y="295"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

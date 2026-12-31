@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="chedescender-cy" format="2">
+  <advance width="1223"/>
+  <unicode hex="04B7"/>
+  <anchor x="656" y="1132" name="top"/>
+  <anchor x="656" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="426" y="1097" type="line"/>
+      <point x="145" y="1097" type="line"/>
+      <point x="145" y="739" type="line" smooth="yes"/>
+      <point x="145" y="647"/>
+      <point x="210" y="487"/>
+      <point x="325" y="366"/>
+      <point x="477" y="297"/>
+      <point x="564" y="297" type="qcurve" smooth="yes"/>
+      <point x="735" y="297" type="line"/>
+      <point x="735" y="0" type="line"/>
+      <point x="1014" y="0" type="line"/>
+      <point x="1014" y="1097" type="line"/>
+      <point x="735" y="1097" type="line"/>
+      <point x="735" y="563" type="line"/>
+      <point x="576" y="563" type="line" smooth="yes"/>
+      <point x="545" y="563"/>
+      <point x="491" y="588"/>
+      <point x="449" y="633"/>
+      <point x="426" y="691"/>
+      <point x="426" y="725" type="qcurve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="745" y="10" type="line"/>
+      <point x="1004" y="10" type="line"/>
+      <point x="1004" y="256" type="line"/>
+      <point x="745" y="256" type="line"/>
+    </contour>
+    <contour>
+      <point x="735" y="-233" type="line"/>
+      <point x="1014" y="-233" type="line"/>
+      <point x="1014" y="266" type="line"/>
+      <point x="735" y="266" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

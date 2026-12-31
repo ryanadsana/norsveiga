@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Gdotaccent" format="2">
+  <advance width="1717"/>
+  <unicode hex="0120"/>
+  <anchor x="877" y="0" name="bottom"/>
+  <anchor x="1139" y="18" name="ogonek"/>
+  <anchor x="879" y="1804" name="top"/>
+  <outline>
+    <component base="G"/>
+    <component base="dotaccentcomb.case" xOffset="879" yOffset="68"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

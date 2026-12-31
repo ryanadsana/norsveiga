@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jdotlessstroke" format="2">
+  <advance width="589"/>
+  <unicode hex="025F"/>
+  <anchor x="334" y="1050" name="top"/>
+  <anchor x="159" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="-124" y="-487" type="qcurve" smooth="yes"/>
+      <point x="-26" y="-487"/>
+      <point x="122" y="-423"/>
+      <point x="211" y="-296"/>
+      <point x="226" y="-206" type="qcurve" smooth="yes"/>
+      <point x="426" y="996" type="line"/>
+      <point x="221" y="996" type="line"/>
+      <point x="26" y="-176" type="line" smooth="yes"/>
+      <point x="19" y="-218"/>
+      <point x="-18" y="-274"/>
+      <point x="-80" y="-302"/>
+      <point x="-123" y="-302" type="qcurve" smooth="yes"/>
+      <point x="-145" y="-302"/>
+      <point x="-190" y="-294"/>
+      <point x="-219" y="-285" type="qcurve"/>
+      <point x="-281" y="-467" type="line"/>
+      <point x="-234" y="-478"/>
+      <point x="-162" y="-487"/>
+    </contour>
+    <contour>
+      <point x="-31" y="420" type="line"/>
+      <point x="591" y="420" type="line"/>
+      <point x="617" y="575" type="line"/>
+      <point x="-5" y="575" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

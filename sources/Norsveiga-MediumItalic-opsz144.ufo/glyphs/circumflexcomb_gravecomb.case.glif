@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="circumflexcomb_gravecomb.case" format="2">
+  <anchor x="125" y="1430" name="_top"/>
+  <anchor x="469" y="1887" name="top"/>
+  <outline>
+    <component base="circumflexcomb.case" xOffset="-15"/>
+    <component base="gravecomb.case" xOffset="280" yOffset="199"/>
+  </outline>
+</glyph>

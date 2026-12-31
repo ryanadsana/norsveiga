@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="pluto" format="2">
+  <advance width="1353"/>
+  <unicode hex="2647"/>
+  <anchor x="677" y="1424" name="top"/>
+  <anchor x="677" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="155" y="0" type="line"/>
+      <point x="465" y="0" type="line"/>
+      <point x="465" y="444" type="line"/>
+      <point x="652" y="444" type="line" smooth="yes"/>
+      <point x="805" y="444"/>
+      <point x="1054" y="574"/>
+      <point x="1197" y="799"/>
+      <point x="1197" y="940" type="qcurve" smooth="yes"/>
+      <point x="1197" y="1082"/>
+      <point x="1054" y="1310"/>
+      <point x="805" y="1440"/>
+      <point x="652" y="1440" type="qcurve" smooth="yes"/>
+      <point x="155" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="465" y="744" type="line"/>
+      <point x="465" y="1140" type="line"/>
+      <point x="635" y="1140" type="line" smooth="yes"/>
+      <point x="713" y="1140"/>
+      <point x="827" y="1089"/>
+      <point x="887" y="998"/>
+      <point x="887" y="937" type="qcurve" smooth="yes"/>
+      <point x="887" y="880"/>
+      <point x="827" y="793"/>
+      <point x="713" y="744"/>
+      <point x="635" y="744" type="qcurve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="155" y="0" type="line"/>
+      <point x="1197" y="0" type="line"/>
+      <point x="1197" y="301" type="line"/>
+      <point x="155" y="301" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Gbreve" format="2">
+  <advance width="1623"/>
+  <unicode hex="011E"/>
+  <anchor x="749" y="0" name="bottom"/>
+  <anchor x="1068" y="18" name="ogonek"/>
+  <anchor x="1041" y="1744" name="top"/>
+  <outline>
+    <component base="G"/>
+    <component base="brevecomb.case" xOffset="848" yOffset="4"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Aacute" format="2">
+  <advance width="1269"/>
+  <unicode hex="00C1"/>
+  <anchor x="539" y="0" name="bottom"/>
+  <anchor x="1183" y="12" name="ogonek"/>
+  <anchor x="826" y="1686" name="top"/>
+  <anchor x="645" y="0" name="cedilla"/>
+  <outline>
+    <component base="A"/>
+    <component base="acutecomb.case" xOffset="616" yOffset="5"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="adieresismacron.sc" format="2">
+  <advance width="1208"/>
+  <anchor x="819" y="1883" name="top"/>
+  <anchor x="514" y="0" name="bottom"/>
+  <anchor x="862" y="0" name="ogonek"/>
+  <anchor x="518" y="0" name="cedilla"/>
+  <outline>
+    <component base="a.sc"/>
+    <component base="dieresiscomb" xOffset="627" yOffset="129"/>
+    <component base="macroncomb" xOffset="698" yOffset="539"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

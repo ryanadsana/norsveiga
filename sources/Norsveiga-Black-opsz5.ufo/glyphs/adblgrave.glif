@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="adblgrave" format="2">
+  <advance width="1334"/>
+  <unicode hex="0201"/>
+  <anchor x="645" y="0" name="bottom"/>
+  <anchor x="851" y="0" name="ogonek"/>
+  <anchor x="659" y="1553" name="top"/>
+  <anchor x="623" y="0" name="cedilla"/>
+  <outline>
+    <component base="a"/>
+    <component base="dblgravecomb" xOffset="671" yOffset="152"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

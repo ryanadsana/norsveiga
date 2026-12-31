@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sheqel" format="2">
+  <advance width="1481"/>
+  <unicode hex="20AA"/>
+  <outline>
+    <contour>
+      <point x="394" y="1254" type="line"/>
+      <point x="604" y="1254" type="line" smooth="yes"/>
+      <point x="688" y="1254"/>
+      <point x="827" y="1182"/>
+      <point x="893" y="1057"/>
+      <point x="879" y="973" type="qcurve" smooth="yes"/>
+      <point x="802" y="509" type="line"/>
+      <point x="996" y="509" type="line"/>
+      <point x="1069" y="946" type="line" smooth="yes"/>
+      <point x="1092" y="1084"/>
+      <point x="975" y="1310"/>
+      <point x="744" y="1440"/>
+      <point x="604" y="1440" type="qcurve" smooth="yes"/>
+      <point x="394" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="73" y="0" type="line"/>
+      <point x="264" y="0" type="line"/>
+      <point x="505" y="1440" type="line"/>
+      <point x="314" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="1152" y="186" type="line"/>
+      <point x="942" y="186" type="line" smooth="yes"/>
+      <point x="859" y="186"/>
+      <point x="720" y="258"/>
+      <point x="653" y="384"/>
+      <point x="667" y="468" type="qcurve" smooth="yes"/>
+      <point x="744" y="931" type="line"/>
+      <point x="550" y="931" type="line"/>
+      <point x="477" y="494" type="line" smooth="yes"/>
+      <point x="454" y="356"/>
+      <point x="571" y="130"/>
+      <point x="802" y="0"/>
+      <point x="942" y="0" type="qcurve" smooth="yes"/>
+      <point x="1152" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1041" y="0" type="line"/>
+      <point x="1233" y="0" type="line"/>
+      <point x="1474" y="1440" type="line"/>
+      <point x="1282" y="1440" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

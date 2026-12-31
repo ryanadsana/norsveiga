@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Jcrossedtail" format="2">
+  <advance width="812"/>
+  <unicode hex="A7B2"/>
+  <anchor x="578" y="1452" name="top"/>
+  <anchor x="335" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="631" y="343" type="line"/>
+      <point x="814" y="1440" type="line"/>
+      <point x="719" y="1440" type="line"/>
+      <point x="540" y="345" type="line"/>
+      <point x="439" y="-263" type="line"/>
+      <point x="433" y="-300"/>
+      <point x="379" y="-360"/>
+      <point x="294" y="-397"/>
+      <point x="245" y="-397" type="qcurve" smooth="yes"/>
+      <point x="196" y="-397"/>
+      <point x="119" y="-359"/>
+      <point x="87" y="-303"/>
+      <point x="92" y="-273" type="qcurve" smooth="yes"/>
+      <point x="98" y="-237"/>
+      <point x="151" y="-182"/>
+      <point x="238" y="-146"/>
+      <point x="285" y="-146" type="qcurve" smooth="yes"/>
+      <point x="599" y="-146" type="line"/>
+      <point x="613" y="-58" type="line"/>
+      <point x="296" y="-58" type="line" smooth="yes"/>
+      <point x="225" y="-58"/>
+      <point x="90" y="-121"/>
+      <point x="10" y="-212"/>
+      <point x="0" y="-272" type="qcurve" smooth="yes"/>
+      <point x="-10" y="-332"/>
+      <point x="38" y="-424"/>
+      <point x="151" y="-483"/>
+      <point x="223" y="-483" type="qcurve" smooth="yes"/>
+      <point x="296" y="-483"/>
+      <point x="441" y="-417"/>
+      <point x="520" y="-327"/>
+      <point x="530" y="-267" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

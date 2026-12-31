@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ograve" format="2">
+  <advance width="1749"/>
+  <unicode hex="00D2"/>
+  <anchor x="876" y="0" name="bottom"/>
+  <anchor x="895" y="0" name="cedilla"/>
+  <anchor x="881" y="720" name="center"/>
+  <anchor x="904" y="0" name="ogonek"/>
+  <anchor x="877" y="1676" name="top"/>
+  <anchor x="1302" y="1440" name="topright"/>
+  <outline>
+    <component base="O"/>
+    <component base="gravecomb.case" xOffset="882" yOffset="45"/>
+  </outline>
+</glyph>

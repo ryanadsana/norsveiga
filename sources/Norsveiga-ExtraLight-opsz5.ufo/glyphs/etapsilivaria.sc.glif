@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="etapsilivaria.sc" format="2">
+  <advance width="1225"/>
+  <anchor x="612" y="1610" name="top"/>
+  <anchor x="612" y="0" name="bottom"/>
+  <anchor x="636" y="-11" name="ogonek"/>
+  <outline>
+    <component base="eta.sc"/>
+    <component base="psilivariacomb" xOffset="612" yOffset="116"/>
+  </outline>
+</glyph>

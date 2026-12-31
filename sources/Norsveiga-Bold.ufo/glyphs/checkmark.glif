@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="checkmark" format="2">
+  <advance width="1269"/>
+  <unicode hex="2713"/>
+  <outline>
+    <contour>
+      <point x="498" y="303" type="line"/>
+      <point x="633" y="495" type="line"/>
+      <point x="331" y="817" type="line"/>
+      <point x="166" y="660" type="line"/>
+    </contour>
+    <contour>
+      <point x="502" y="303" type="line"/>
+      <point x="1180" y="1036" type="line"/>
+      <point x="1013" y="1195" type="line"/>
+      <point x="367" y="500" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

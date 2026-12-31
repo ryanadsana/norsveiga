@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Abreve" format="2">
+  <advance width="1376"/>
+  <unicode hex="0102"/>
+  <anchor x="595" y="0" name="bottom"/>
+  <anchor x="1250" y="27" name="ogonek"/>
+  <anchor x="894" y="1762" name="top"/>
+  <anchor x="703" y="0" name="cedilla"/>
+  <outline>
+    <component base="A"/>
+    <component base="brevecomb.case" xOffset="700" yOffset="46"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="adieresis-cy" format="2">
+  <advance width="1061"/>
+  <unicode hex="04D3"/>
+  <anchor x="504" y="0" name="bottom"/>
+  <anchor x="791" y="0" name="ogonek"/>
+  <anchor x="512" y="1595" name="top"/>
+  <anchor x="509" y="0" name="cedilla"/>
+  <outline>
+    <component base="a-cy"/>
+    <component base="dieresiscomb" xOffset="506" yOffset="-12"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

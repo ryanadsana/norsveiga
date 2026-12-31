@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iotadieresis" format="2">
+  <advance width="805"/>
+  <unicode hex="03CA"/>
+  <anchor x="624" y="1617" name="top"/>
+  <anchor x="361" y="0" name="bottom"/>
+  <outline>
+    <component base="iota"/>
+    <component base="dieresiscomb" xOffset="459" yOffset="40"/>
+  </outline>
+</glyph>

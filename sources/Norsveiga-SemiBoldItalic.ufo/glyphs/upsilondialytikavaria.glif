@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upsilondialytikavaria" format="2">
+  <advance width="1337"/>
+  <unicode hex="1FE2"/>
+  <anchor x="875" y="1756" name="top"/>
+  <anchor x="581" y="0" name="bottom"/>
+  <outline>
+    <component base="upsilon"/>
+    <component base="dialytikavariacomb" xOffset="600" yOffset="55"/>
+  </outline>
+</glyph>

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tdieresis" format="2">
+  <advance width="804"/>
+  <unicode hex="1E97"/>
+  <anchor x="504" y="0" name="bottom"/>
+  <anchor x="524" y="1" name="cedilla"/>
+  <anchor x="315" y="585" name="center"/>
+  <anchor x="314" y="1827" name="top"/>
+  <anchor x="588" y="1440" name="topright"/>
+  <outline>
+    <component base="t"/>
+    <component base="dieresiscomb" xOffset="313" yOffset="277"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

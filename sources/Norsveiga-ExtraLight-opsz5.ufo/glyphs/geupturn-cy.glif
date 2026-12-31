@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="geupturn-cy" format="2">
+  <advance width="915"/>
+  <unicode hex="0491"/>
+  <anchor x="519" y="1118" name="top"/>
+  <anchor x="519" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="221" y="0" type="line"/>
+      <point x="328" y="0" type="line"/>
+      <point x="328" y="1047" type="line"/>
+      <point x="221" y="1047" type="line"/>
+    </contour>
+    <contour>
+      <point x="221" y="947" type="line"/>
+      <point x="816" y="947" type="line"/>
+      <point x="816" y="1047" type="line"/>
+      <point x="221" y="1047" type="line"/>
+    </contour>
+    <contour>
+      <point x="709" y="947" type="line"/>
+      <point x="816" y="947" type="line"/>
+      <point x="816" y="1238" type="line"/>
+      <point x="709" y="1238" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

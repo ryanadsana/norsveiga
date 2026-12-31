@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brokenCircleNorthWestArrow" format="2">
+  <advance width="1613"/>
+  <unicode hex="238B"/>
+  <anchor x="806" y="1424" name="top"/>
+  <anchor x="806" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="644" y="1436" type="qcurve"/>
+      <point x="666" y="1224" type="line"/>
+      <point x="853" y="1244"/>
+      <point x="1006" y="1140" type="qcurve"/>
+      <point x="1159" y="1036"/>
+      <point x="1210" y="855" type="qcurve"/>
+      <point x="1260" y="677"/>
+      <point x="1180" y="506" type="qcurve"/>
+      <point x="1102" y="339"/>
+      <point x="933" y="260" type="qcurve"/>
+      <point x="764" y="181"/>
+      <point x="584" y="231" type="qcurve"/>
+      <point x="404" y="281"/>
+      <point x="300" y="435" type="qcurve"/>
+      <point x="196" y="589"/>
+      <point x="216" y="776" type="qcurve"/>
+      <point x="3" y="798" type="line"/>
+      <point x="-25" y="534"/>
+      <point x="124" y="315" type="qcurve"/>
+      <point x="273" y="96"/>
+      <point x="526" y="26" type="qcurve"/>
+      <point x="782" y="-45"/>
+      <point x="1023" y="66" type="qcurve"/>
+      <point x="1262" y="176"/>
+      <point x="1373" y="415" type="qcurve"/>
+      <point x="1485" y="656"/>
+      <point x="1415" y="911" type="qcurve"/>
+      <point x="1345" y="1166"/>
+      <point x="1126" y="1315" type="qcurve"/>
+      <point x="907" y="1464"/>
+    </contour>
+    <contour>
+      <point x="743" y="546" type="line"/>
+      <point x="894" y="697" type="line"/>
+      <point x="492" y="1100" type="line"/>
+      <point x="340" y="948" type="line"/>
+    </contour>
+    <contour>
+      <point x="310" y="741" type="line"/>
+      <point x="521" y="741" type="line"/>
+      <point x="521" y="919" type="line"/>
+      <point x="699" y="919" type="line"/>
+      <point x="699" y="1130" type="line"/>
+      <point x="310" y="1130" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

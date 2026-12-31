@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Usmall" format="2">
+  <advance width="1261"/>
+  <unicode hex="1D1C"/>
+  <anchor x="743" y="1126" name="top"/>
+  <anchor x="554" y="0" name="bottom"/>
+  <anchor x="595" y="2" name="ogonek"/>
+  <anchor x="1165" y="1068" name="topright"/>
+  <outline>
+    <contour>
+      <point x="594" y="-19" type="qcurve" smooth="yes"/>
+      <point x="718" y="-19"/>
+      <point x="893" y="63"/>
+      <point x="1018" y="225"/>
+      <point x="1035" y="327" type="qcurve"/>
+      <point x="1159" y="1068" type="line"/>
+      <point x="986" y="1068" type="line"/>
+      <point x="869" y="373" type="line" smooth="yes"/>
+      <point x="856" y="296"/>
+      <point x="787" y="196"/>
+      <point x="676" y="143"/>
+      <point x="598" y="143" type="qcurve" smooth="yes"/>
+      <point x="506" y="143"/>
+      <point x="385" y="214"/>
+      <point x="341" y="352"/>
+      <point x="357" y="448" type="qcurve"/>
+      <point x="460" y="1068" type="line"/>
+      <point x="287" y="1068" type="line"/>
+      <point x="183" y="443" type="line" smooth="yes"/>
+      <point x="160" y="305"/>
+      <point x="251" y="92"/>
+      <point x="445" y="-19"/>
+    </contour>
+  </outline>
+</glyph>

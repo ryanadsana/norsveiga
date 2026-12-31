@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iotadasiaoxia.sc" format="2">
+  <advance width="385"/>
+  <anchor x="371" y="1573" name="top"/>
+  <anchor x="108" y="0" name="bottom"/>
+  <anchor x="57" y="0" name="ogonek"/>
+  <outline>
+    <component base="iota.sc"/>
+    <component base="dasiaoxiacomb" xOffset="115" yOffset="55"/>
+  </outline>
+</glyph>

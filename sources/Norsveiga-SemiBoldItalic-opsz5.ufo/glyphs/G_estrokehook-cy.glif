@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Gestrokehook-cy" format="2">
+  <advance width="1556"/>
+  <unicode hex="04FA"/>
+  <anchor x="904" y="1430" name="top"/>
+  <anchor x="666" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="456" y="0" type="line"/>
+      <point x="716" y="0" type="line"/>
+      <point x="956" y="1440" type="line"/>
+      <point x="696" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="655" y="1193" type="line"/>
+      <point x="1495" y="1193" type="line"/>
+      <point x="1535" y="1440" type="line"/>
+      <point x="696" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="385" y="624" type="line"/>
+      <point x="995" y="624" type="line"/>
+      <point x="1027" y="816" type="line"/>
+      <point x="417" y="816" type="line"/>
+    </contour>
+    <contour>
+      <point x="745" y="173" type="line"/>
+      <point x="485" y="173" type="line"/>
+      <point x="453" y="-18" type="line"/>
+      <point x="448" y="-48"/>
+      <point x="410" y="-101"/>
+      <point x="356" y="-130"/>
+      <point x="303" y="-129"/>
+      <point x="261" y="-101"/>
+      <point x="251" y="-77" type="qcurve"/>
+      <point x="4" y="-196" type="line"/>
+      <point x="37" y="-277"/>
+      <point x="184" y="-374"/>
+      <point x="373" y="-380"/>
+      <point x="565" y="-287"/>
+      <point x="697" y="-118"/>
+      <point x="714" y="-15" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

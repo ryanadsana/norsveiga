@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Rcaron" format="2">
+  <advance width="1362"/>
+  <unicode hex="0158"/>
+  <anchor x="671" y="0" name="bottom"/>
+  <anchor x="1077" y="0" name="ogonek"/>
+  <anchor x="709" y="1711" name="top"/>
+  <outline>
+    <component base="R"/>
+    <component base="caroncomb.case" xOffset="703" yOffset="40"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

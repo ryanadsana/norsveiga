@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gedescender-cy" format="2">
+  <advance width="794"/>
+  <unicode hex="04F7"/>
+  <anchor x="459" y="1080" name="top"/>
+  <anchor x="459" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="164" y="0" type="line"/>
+      <point x="257" y="0" type="line"/>
+      <point x="257" y="1006" type="line"/>
+      <point x="164" y="1006" type="line"/>
+    </contour>
+    <contour>
+      <point x="164" y="919" type="line"/>
+      <point x="753" y="919" type="line"/>
+      <point x="753" y="1006" type="line"/>
+      <point x="164" y="1006" type="line"/>
+    </contour>
+    <contour>
+      <point x="164" y="-221" type="line"/>
+      <point x="257" y="-221" type="line"/>
+      <point x="257" y="81" type="line"/>
+      <point x="164" y="81" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

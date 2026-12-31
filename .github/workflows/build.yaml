@@ -1,0 +1,42 @@
+name: Build and test
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  build:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Set up Fontspector
+        uses: fonttools/setup-fontspector@d53404291dc78a5a41cf76ea48e1d13a731fb812
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Install cargo binstall
+        uses: cargo-bins/cargo-binstall@90e4ee1101c5c9818ad29c4904d3cec4122bac0e
+      - name: Install diffenator3
+        run: cargo binstall --no-confirm diffenator3
+      - name: Build the fonts
+        run: make build
+      - name: Check the fonts with Fontspector
+        run: make test
+      - name: Write proofs
+        run: make proof
+      - uses: actions/upload-artifact@v7
+        with:
+          name: norsveiga
+          path: |
+            fonts
+            out

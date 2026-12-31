@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tmacronbelow" format="2">
+  <advance width="1127"/>
+  <unicode hex="1E6E"/>
+  <anchor x="453" y="-116" name="bottom"/>
+  <anchor x="456" y="-5" name="cedilla"/>
+  <anchor x="590" y="666" name="center"/>
+  <anchor x="550" y="0" name="ogonek"/>
+  <anchor x="722" y="1456" name="top"/>
+  <outline>
+    <component base="T"/>
+    <component base="macronbelowcomb" xOffset="552" yOffset="-12"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

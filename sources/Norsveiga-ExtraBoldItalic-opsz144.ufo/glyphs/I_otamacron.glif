@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Iotamacron" format="2">
+  <advance width="612"/>
+  <unicode hex="1FD9"/>
+  <anchor x="217" y="0" name="bottom"/>
+  <anchor x="81" y="0" name="ogonek"/>
+  <anchor x="499" y="1688" name="top"/>
+  <anchor x="208" y="0" name="cedilla"/>
+  <outline>
+    <component base="Iota"/>
+    <component base="macroncomb.case" xOffset="315" yOffset="-8"/>
+  </outline>
+</glyph>

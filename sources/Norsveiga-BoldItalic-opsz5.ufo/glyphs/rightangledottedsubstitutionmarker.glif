@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rightangledottedsubstitutionmarker" format="2">
+  <advance width="973"/>
+  <unicode hex="2E01"/>
+  <anchor x="636" y="1426" name="top"/>
+  <anchor x="399" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="224" y="835" type="line"/>
+      <point x="496" y="835" type="line"/>
+      <point x="551" y="1169" type="line"/>
+      <point x="876" y="1169" type="line"/>
+      <point x="922" y="1440" type="line"/>
+      <point x="325" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="874" y="938" type="qcurve" smooth="yes"/>
+      <point x="874" y="963"/>
+      <point x="855" y="1009"/>
+      <point x="820" y="1044"/>
+      <point x="774" y="1063"/>
+      <point x="749" y="1063" type="qcurve" smooth="yes"/>
+      <point x="724" y="1063"/>
+      <point x="678" y="1044"/>
+      <point x="643" y="1009"/>
+      <point x="624" y="963"/>
+      <point x="624" y="938" type="qcurve" smooth="yes"/>
+      <point x="624" y="914"/>
+      <point x="643" y="868"/>
+      <point x="678" y="833"/>
+      <point x="724" y="814"/>
+      <point x="749" y="814" type="qcurve" smooth="yes"/>
+      <point x="774" y="814"/>
+      <point x="820" y="833"/>
+      <point x="855" y="868"/>
+      <point x="874" y="914"/>
+    </contour>
+  </outline>
+</glyph>

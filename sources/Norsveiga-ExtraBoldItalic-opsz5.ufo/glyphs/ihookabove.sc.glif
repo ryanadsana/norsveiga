@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ihookabove.sc" format="2">
+  <advance width="655"/>
+  <anchor x="522" y="1607" name="top"/>
+  <anchor x="237" y="0" name="bottom"/>
+  <anchor x="116" y="0" name="ogonek"/>
+  <anchor x="149" y="0" name="cedilla"/>
+  <outline>
+    <component base="i.sc"/>
+    <component base="hookabovecomb" xOffset="359" yOffset="137"/>
+  </outline>
+</glyph>

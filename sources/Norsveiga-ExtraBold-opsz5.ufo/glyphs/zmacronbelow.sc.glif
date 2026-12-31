@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zmacronbelow.sc" format="2">
+  <advance width="1160"/>
+  <anchor x="585" y="1134" name="top"/>
+  <anchor x="592" y="-353" name="bottom"/>
+  <anchor x="590" y="554" name="center"/>
+  <outline>
+    <component base="z.sc"/>
+    <component base="macronbelowcomb" xOffset="578" yOffset="-60"/>
+  </outline>
+</glyph>

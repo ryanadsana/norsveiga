@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ohorngrave" format="2">
+  <advance width="1638"/>
+  <unicode hex="1EDC"/>
+  <anchor x="733" y="0" name="bottom"/>
+  <anchor x="802" y="0" name="cedilla"/>
+  <anchor x="868" y="720" name="center"/>
+  <anchor x="811" y="0" name="ogonek"/>
+  <anchor x="1014" y="1683" name="top"/>
+  <anchor x="1359" y="1438" name="topright"/>
+  <outline>
+    <component base="O"/>
+    <component base="horncomb.case" xOffset="846" yOffset="-29"/>
+    <component base="gravecomb.case" xOffset="831" yOffset="5"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

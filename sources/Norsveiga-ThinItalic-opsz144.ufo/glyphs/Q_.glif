@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Q" format="2">
+  <advance width="1587"/>
+  <unicode hex="0051"/>
+  <anchor x="707" y="0" name="bottom"/>
+  <anchor x="725" y="0" name="cedilla"/>
+  <anchor x="829" y="720" name="center"/>
+  <anchor x="780" y="0" name="ogonek"/>
+  <anchor x="951" y="1456" name="top"/>
+  <anchor x="1322" y="1440" name="topright"/>
+  <outline>
+    <contour>
+      <point x="1193" y="-108" type="line"/>
+      <point x="1261" y="-108" type="line"/>
+      <point x="1169" y="68" type="line"/>
+      <point x="1159" y="86" type="line"/>
+      <point x="928" y="527" type="line"/>
+      <point x="857" y="527" type="line"/>
+      <point x="1092" y="83" type="line"/>
+      <point x="1108" y="52" type="line"/>
+    </contour>
+    <contour>
+      <point x="773" y="-26" type="qcurve" smooth="yes"/>
+      <point x="929" y="-26"/>
+      <point x="1173" y="56"/>
+      <point x="1389" y="264"/>
+      <point x="1508" y="510"/>
+      <point x="1531" y="648" type="qcurve" smooth="yes"/>
+      <point x="1559" y="816"/>
+      <point x="1500" y="1122"/>
+      <point x="1312" y="1357"/>
+      <point x="1061" y="1466"/>
+      <point x="885" y="1466" type="qcurve" smooth="yes"/>
+      <point x="736" y="1466"/>
+      <point x="519" y="1396"/>
+      <point x="306" y="1224"/>
+      <point x="152" y="954"/>
+      <point x="126" y="798" type="qcurve" smooth="yes"/>
+      <point x="96" y="618"/>
+      <point x="172" y="297"/>
+      <point x="359" y="78"/>
+      <point x="601" y="-26"/>
+    </contour>
+    <contour>
+      <point x="775" y="42" type="qcurve" smooth="yes"/>
+      <point x="619" y="42"/>
+      <point x="395" y="141"/>
+      <point x="233" y="343"/>
+      <point x="170" y="623"/>
+      <point x="198" y="791" type="qcurve" smooth="yes"/>
+      <point x="221" y="929"/>
+      <point x="344" y="1157"/>
+      <point x="525" y="1321"/>
+      <point x="743" y="1399"/>
+      <point x="883" y="1399" type="qcurve" smooth="yes"/>
+      <point x="1041" y="1399"/>
+      <point x="1270" y="1297"/>
+      <point x="1433" y="1089"/>
+      <point x="1486" y="808"/>
+      <point x="1460" y="652" type="qcurve" smooth="yes"/>
+      <point x="1429" y="466"/>
+      <point x="1237" y="184"/>
+      <point x="959" y="42"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="raiseddottedinterpolationmarker" format="2">
+  <advance width="1020"/>
+  <unicode hex="2E07"/>
+  <anchor x="668" y="1448" name="top"/>
+  <anchor x="427" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="287" y="1324" type="line"/>
+      <point x="1007" y="1324" type="line"/>
+      <point x="1026" y="1440" type="line"/>
+      <point x="306" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="511" y="864" type="line"/>
+      <point x="630" y="864" type="line"/>
+      <point x="716" y="1382" type="line"/>
+      <point x="597" y="1382" type="line"/>
+    </contour>
+    <contour>
+      <point x="941" y="1149" type="qcurve" smooth="yes"/>
+      <point x="941" y="1165"/>
+      <point x="928" y="1195"/>
+      <point x="906" y="1217"/>
+      <point x="876" y="1230"/>
+      <point x="860" y="1230" type="qcurve" smooth="yes"/>
+      <point x="844" y="1230"/>
+      <point x="814" y="1217"/>
+      <point x="792" y="1195"/>
+      <point x="779" y="1165"/>
+      <point x="779" y="1149" type="qcurve" smooth="yes"/>
+      <point x="779" y="1133"/>
+      <point x="792" y="1103"/>
+      <point x="814" y="1081"/>
+      <point x="844" y="1068"/>
+      <point x="860" y="1068" type="qcurve" smooth="yes"/>
+      <point x="876" y="1068"/>
+      <point x="906" y="1081"/>
+      <point x="928" y="1103"/>
+      <point x="941" y="1133"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

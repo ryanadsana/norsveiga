@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="alphavaria.sc" format="2">
+  <advance width="998"/>
+  <anchor x="498" y="1328" name="top"/>
+  <anchor x="499" y="0" name="bottom"/>
+  <anchor x="869" y="0" name="ogonek"/>
+  <outline>
+    <component base="alpha.sc"/>
+    <component base="gravecomb" xOffset="502" yOffset="-9"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

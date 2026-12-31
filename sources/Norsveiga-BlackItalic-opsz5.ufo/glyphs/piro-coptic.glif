@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="piro-coptic" format="2">
+  <advance width="1411"/>
+  <unicode hex="2CE6"/>
+  <anchor x="847" y="1386" name="top"/>
+  <anchor x="622" y="36" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="642" y="694" type="line"/>
+      <point x="911" y="694" type="line"/>
+      <point x="1015" y="694"/>
+      <point x="1204" y="795"/>
+      <point x="1332" y="967"/>
+      <point x="1349" y="1069" type="qcurve"/>
+      <point x="1366" y="1171"/>
+      <point x="1293" y="1341"/>
+      <point x="1139" y="1440"/>
+      <point x="1037" y="1440" type="qcurve"/>
+      <point x="767" y="1440" type="line"/>
+      <point x="726" y="1197" type="line"/>
+      <point x="995" y="1197" type="line"/>
+      <point x="1015" y="1197"/>
+      <point x="1044" y="1166"/>
+      <point x="1054" y="1103"/>
+      <point x="1048" y="1067" type="qcurve"/>
+      <point x="1041" y="1025"/>
+      <point x="1010" y="966"/>
+      <point x="972" y="937"/>
+      <point x="949" y="937" type="qcurve"/>
+      <point x="683" y="937" type="line"/>
+    </contour>
+    <contour>
+      <point x="328" y="-288" type="line"/>
+      <point x="630" y="-288" type="line"/>
+      <point x="918" y="1440" type="line"/>
+      <point x="616" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="61" y="0" type="line"/>
+      <point x="304" y="0" type="line"/>
+      <point x="397" y="560" type="line"/>
+      <point x="154" y="560" type="line"/>
+    </contour>
+    <contour>
+      <point x="750" y="0" type="line"/>
+      <point x="993" y="0" type="line"/>
+      <point x="1087" y="560" type="line"/>
+      <point x="843" y="560" type="line"/>
+    </contour>
+    <contour>
+      <point x="115" y="324" type="line"/>
+      <point x="1047" y="324" type="line"/>
+      <point x="1087" y="560" type="line"/>
+      <point x="154" y="560" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

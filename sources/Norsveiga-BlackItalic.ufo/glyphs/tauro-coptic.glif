@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tauro-coptic" format="2">
+  <advance width="1328"/>
+  <unicode hex="2CE8"/>
+  <anchor x="804" y="1381" name="top"/>
+  <anchor x="581" y="40" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="614" y="688" type="line"/>
+      <point x="887" y="688" type="line"/>
+      <point x="991" y="688"/>
+      <point x="1180" y="790"/>
+      <point x="1309" y="964"/>
+      <point x="1326" y="1066" type="qcurve"/>
+      <point x="1343" y="1168"/>
+      <point x="1269" y="1341"/>
+      <point x="1114" y="1440"/>
+      <point x="1012" y="1440" type="qcurve"/>
+      <point x="739" y="1440" type="line"/>
+      <point x="697" y="1190" type="line"/>
+      <point x="969" y="1190" type="line"/>
+      <point x="988" y="1190"/>
+      <point x="1012" y="1160"/>
+      <point x="1020" y="1099"/>
+      <point x="1014" y="1063" type="qcurve"/>
+      <point x="1008" y="1027"/>
+      <point x="979" y="965"/>
+      <point x="945" y="938"/>
+      <point x="923" y="938" type="qcurve"/>
+      <point x="655" y="938" type="line"/>
+    </contour>
+    <contour>
+      <point x="295" y="-288" type="line"/>
+      <point x="607" y="-288" type="line"/>
+      <point x="895" y="1440" type="line"/>
+      <point x="583" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="57" y="346" type="line"/>
+      <point x="1057" y="346" type="line"/>
+      <point x="1101" y="614" type="line"/>
+      <point x="101" y="614" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

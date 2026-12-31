@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="metricaltetraseme" format="2">
+  <advance width="1329"/>
+  <unicode hex="23D8"/>
+  <anchor x="665" y="1098" name="top"/>
+  <anchor x="665" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="307" y="268" type="line"/>
+      <point x="1022" y="268" type="line"/>
+      <point x="1022" y="522" type="line"/>
+      <point x="307" y="522" type="line"/>
+    </contour>
+    <contour>
+      <point x="181" y="268" type="line"/>
+      <point x="433" y="268" type="line"/>
+      <point x="433" y="805" type="line"/>
+      <point x="181" y="805" type="line"/>
+    </contour>
+    <contour>
+      <point x="895" y="268" type="line"/>
+      <point x="1149" y="268" type="line"/>
+      <point x="1149" y="805" type="line"/>
+      <point x="895" y="805" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

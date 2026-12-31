@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ebreve" format="2">
+  <advance width="1259"/>
+  <unicode hex="0114"/>
+  <anchor x="596" y="0" name="bottom"/>
+  <anchor x="794" y="0" name="ogonek"/>
+  <anchor x="869" y="1748" name="top"/>
+  <anchor x="592" y="0" name="cedilla"/>
+  <outline>
+    <component base="E"/>
+    <component base="brevecomb.case" xOffset="684" yOffset="46"/>
+  </outline>
+</glyph>

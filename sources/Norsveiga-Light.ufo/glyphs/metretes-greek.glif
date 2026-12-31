@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="metretes-greek" format="2">
+  <advance width="963"/>
+  <unicode hex="10181"/>
+  <anchor x="482" y="1499" name="top"/>
+  <anchor x="482" y="413" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="147" y="0" type="line"/>
+      <point x="277" y="0" type="line"/>
+      <point x="277" y="1354" type="line"/>
+      <point x="147" y="1354" type="line"/>
+    </contour>
+    <contour>
+      <point x="147" y="454" type="line"/>
+      <point x="540" y="454" type="line"/>
+      <point x="540" y="574" type="line"/>
+      <point x="147" y="574" type="line"/>
+    </contour>
+    <contour>
+      <point x="147" y="0" type="line"/>
+      <point x="816" y="0" type="line"/>
+      <point x="816" y="119" type="line"/>
+      <point x="147" y="119" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

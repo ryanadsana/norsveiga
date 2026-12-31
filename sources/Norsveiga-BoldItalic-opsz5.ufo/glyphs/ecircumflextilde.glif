@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ecircumflextilde" format="2">
+  <advance width="1349"/>
+  <unicode hex="1EC5"/>
+  <anchor x="608" y="0" name="bottom"/>
+  <anchor x="709" y="12" name="ogonek"/>
+  <anchor x="940" y="1992" name="top"/>
+  <anchor x="585" y="0" name="cedilla"/>
+  <outline>
+    <component base="e"/>
+    <component base="circumflexcomb" xOffset="711" yOffset="127"/>
+    <component base="tildecomb" xOffset="782" yOffset="543"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

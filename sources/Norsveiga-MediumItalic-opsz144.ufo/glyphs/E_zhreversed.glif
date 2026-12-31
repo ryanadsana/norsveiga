@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ezhreversed" format="2">
+  <advance width="1274"/>
+  <unicode hex="01B8"/>
+  <anchor x="864" y="1437" name="top"/>
+  <anchor x="624" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="805" y="-26"/>
+      <point x="1051" y="56"/>
+      <point x="1177" y="137" type="qcurve"/>
+      <point x="999" y="239" type="line"/>
+      <point x="950" y="199"/>
+      <point x="799" y="157"/>
+      <point x="700" y="157" type="qcurve" smooth="yes"/>
+      <point x="599" y="157"/>
+      <point x="432" y="202"/>
+      <point x="312" y="285"/>
+      <point x="259" y="392"/>
+      <point x="269" y="452" type="qcurve" smooth="yes"/>
+      <point x="278" y="506"/>
+      <point x="351" y="596"/>
+      <point x="477" y="667"/>
+      <point x="632" y="705"/>
+      <point x="719" y="705" type="qcurve" smooth="yes"/>
+      <point x="808" y="705"/>
+      <point x="957" y="669"/>
+      <point x="1016" y="632" type="qcurve"/>
+      <point x="1187" y="722" type="line"/>
+      <point x="1091" y="799"/>
+      <point x="856" y="877"/>
+      <point x="719" y="877" type="qcurve" smooth="yes"/>
+      <point x="597" y="877"/>
+      <point x="377" y="816"/>
+      <point x="196" y="704"/>
+      <point x="83" y="555"/>
+      <point x="69" y="471" type="qcurve" smooth="yes"/>
+      <point x="52" y="369"/>
+      <point x="127" y="187"/>
+      <point x="299" y="50"/>
+      <point x="542" y="-26"/>
+      <point x="680" y="-26" type="qcurve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="1122" y="1245" type="line"/>
+      <point x="1154" y="1440" type="line"/>
+      <point x="399" y="1440" type="line"/>
+      <point x="367" y="1245" type="line"/>
+    </contour>
+    <contour>
+      <point x="228" y="1440" type="line"/>
+      <point x="692" y="780" type="line"/>
+      <point x="942" y="780" type="line"/>
+      <point x="477" y="1440" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="oslashacute.sc" format="2">
+  <advance width="1217"/>
+  <anchor x="753" y="1362" name="top"/>
+  <anchor x="524" y="0" name="bottom"/>
+  <anchor x="575" y="0" name="cedilla"/>
+  <anchor x="603" y="508" name="center"/>
+  <anchor x="582" y="0" name="ogonek"/>
+  <anchor x="965" y="1015" name="topright"/>
+  <outline>
+    <component base="oslash.sc"/>
+    <component base="acutecomb" xOffset="611" yOffset="55"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

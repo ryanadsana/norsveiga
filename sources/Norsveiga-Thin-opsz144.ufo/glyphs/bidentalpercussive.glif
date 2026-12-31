@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bidentalpercussive" format="2">
+  <advance width="978"/>
+  <unicode hex="02AD"/>
+  <anchor x="489" y="1038" name="top"/>
+  <anchor x="489" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="114" y="908" type="line"/>
+      <point x="864" y="908" type="line"/>
+      <point x="864" y="959" type="line"/>
+      <point x="114" y="959" type="line"/>
+    </contour>
+    <contour>
+      <point x="114" y="556" type="line"/>
+      <point x="171" y="556" type="line"/>
+      <point x="171" y="959" type="line"/>
+      <point x="114" y="959" type="line"/>
+    </contour>
+    <contour>
+      <point x="807" y="556" type="line"/>
+      <point x="864" y="556" type="line"/>
+      <point x="864" y="959" type="line"/>
+      <point x="807" y="959" type="line"/>
+    </contour>
+    <contour>
+      <point x="114" y="0" type="line"/>
+      <point x="864" y="0" type="line"/>
+      <point x="864" y="51" type="line"/>
+      <point x="114" y="51" type="line"/>
+    </contour>
+    <contour>
+      <point x="114" y="0" type="line"/>
+      <point x="171" y="0" type="line"/>
+      <point x="171" y="403" type="line"/>
+      <point x="114" y="403" type="line"/>
+    </contour>
+    <contour>
+      <point x="807" y="0" type="line"/>
+      <point x="864" y="0" type="line"/>
+      <point x="864" y="403" type="line"/>
+      <point x="807" y="403" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

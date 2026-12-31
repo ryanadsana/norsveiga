@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ocircumflextilde" format="2">
+  <advance width="1336"/>
+  <unicode hex="1ED7"/>
+  <anchor x="666" y="0" name="bottom"/>
+  <anchor x="687" y="0" name="cedilla"/>
+  <anchor x="665" y="533" name="center"/>
+  <anchor x="688" y="0" name="ogonek"/>
+  <anchor x="663" y="1904" name="top"/>
+  <anchor x="1019" y="1069" name="topright"/>
+  <outline>
+    <component base="o"/>
+    <component base="circumflexcomb" xOffset="662" yOffset="119"/>
+    <component base="tildecomb" xOffset="662" yOffset="492"/>
+  </outline>
+</glyph>

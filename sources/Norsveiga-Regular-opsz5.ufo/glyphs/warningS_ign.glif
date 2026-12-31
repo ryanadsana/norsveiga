@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="warningSign" format="2">
+  <advance width="1939"/>
+  <unicode hex="26A0"/>
+  <anchor x="970" y="1376" name="top"/>
+  <anchor x="970" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="1834" y="0" type="line"/>
+      <point x="972" y="1501" type="line"/>
+      <point x="105" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="386" y="164" type="line"/>
+      <point x="972" y="1177" type="line"/>
+      <point x="1557" y="164" type="line"/>
+    </contour>
+    <contour>
+      <point x="922" y="538" type="line"/>
+      <point x="1022" y="538" type="line"/>
+      <point x="1070" y="863" type="line"/>
+      <point x="874" y="863" type="line"/>
+    </contour>
+    <contour>
+      <point x="1066" y="360" type="qcurve"/>
+      <point x="1066" y="399"/>
+      <point x="1011" y="454"/>
+      <point x="933" y="454"/>
+      <point x="878" y="399"/>
+      <point x="878" y="321"/>
+      <point x="933" y="266"/>
+      <point x="1011" y="266"/>
+      <point x="1066" y="321"/>
+    </contour>
+  </outline>
+</glyph>

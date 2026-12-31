@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ismallstroke" format="2">
+  <advance width="592"/>
+  <unicode hex="1D7B"/>
+  <anchor x="393" y="1080" name="top"/>
+  <anchor x="213" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="167" y="0" type="line"/>
+      <point x="257" y="0" type="line"/>
+      <point x="426" y="1006" type="line"/>
+      <point x="335" y="1006" type="line"/>
+      <point x="250" y="499" type="line"/>
+    </contour>
+    <contour>
+      <point x="33" y="0" type="line"/>
+      <point x="391" y="0" type="line"/>
+      <point x="404" y="78" type="line"/>
+      <point x="46" y="78" type="line"/>
+    </contour>
+    <contour>
+      <point x="187" y="924" type="line"/>
+      <point x="546" y="924" type="line"/>
+      <point x="560" y="1006" type="line"/>
+      <point x="201" y="1006" type="line"/>
+    </contour>
+    <contour>
+      <point x="28" y="465" type="line"/>
+      <point x="552" y="465" type="line"/>
+      <point x="565" y="541" type="line"/>
+      <point x="41" y="541" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

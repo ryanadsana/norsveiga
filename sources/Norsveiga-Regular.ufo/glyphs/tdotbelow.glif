@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tdotbelow" format="2">
+  <advance width="793"/>
+  <unicode hex="1E6D"/>
+  <anchor x="503" y="-303" name="bottom"/>
+  <anchor x="519" y="0" name="cedilla"/>
+  <anchor x="311" y="585" name="center"/>
+  <anchor x="310" y="1305" name="top"/>
+  <anchor x="572" y="1440" name="topright"/>
+  <outline>
+    <component base="t"/>
+    <component base="dotbelowcomb" xOffset="503" yOffset="-22"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

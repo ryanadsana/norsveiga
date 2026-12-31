@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="abrevedotbelow.sc" format="2">
+  <advance width="1046"/>
+  <anchor x="671" y="1386" name="top"/>
+  <anchor x="397" y="-205" name="bottom"/>
+  <anchor x="917" y="32" name="ogonek"/>
+  <anchor x="440" y="0" name="cedilla"/>
+  <outline>
+    <component base="a.sc"/>
+    <component base="dotbelowcomb" xOffset="513" yOffset="-60"/>
+    <component base="brevecomb" xOffset="544" yOffset="115"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="alphatonos.sc" format="2">
+  <advance width="974"/>
+  <anchor x="619" y="1321" name="top"/>
+  <anchor x="398" y="0" name="bottom"/>
+  <anchor x="818" y="0" name="ogonek"/>
+  <outline>
+    <component base="alpha.sc"/>
+    <component base="acutecomb" xOffset="476" yOffset="-12"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

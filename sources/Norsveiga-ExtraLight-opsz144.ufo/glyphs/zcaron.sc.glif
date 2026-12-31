@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zcaron.sc" format="2">
+  <advance width="940"/>
+  <anchor x="466" y="1401" name="top"/>
+  <anchor x="474" y="0" name="bottom"/>
+  <anchor x="479" y="484" name="center"/>
+  <outline>
+    <component base="z.sc"/>
+    <component base="caroncomb" xOffset="471" yOffset="-11"/>
+  </outline>
+</glyph>

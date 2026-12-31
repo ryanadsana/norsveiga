@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="otildeacute.sc" format="2">
+  <advance width="1387"/>
+  <anchor x="690" y="1835" name="top"/>
+  <anchor x="694" y="0" name="bottom"/>
+  <anchor x="707" y="0" name="cedilla"/>
+  <anchor x="704" y="545" name="center"/>
+  <anchor x="714" y="0" name="ogonek"/>
+  <anchor x="1027" y="1089" name="topright"/>
+  <outline>
+    <component base="o.sc"/>
+    <component base="tildecomb" xOffset="688" yOffset="126"/>
+    <component base="acutecomb" xOffset="687" yOffset="559"/>
+  </outline>
+</glyph>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="naira" format="2">
+  <advance width="1591"/>
+  <unicode hex="20A6"/>
+  <anchor x="796" y="0" name="bottom"/>
+  <anchor x="1356" y="64" name="ogonek"/>
+  <anchor x="796" y="1444" name="top"/>
+  <outline>
+    <contour>
+      <point x="95" y="549" type="line"/>
+      <point x="1496" y="549" type="line"/>
+      <point x="1496" y="662" type="line"/>
+      <point x="95" y="662" type="line"/>
+    </contour>
+    <contour>
+      <point x="95" y="778" type="line"/>
+      <point x="1496" y="778" type="line"/>
+      <point x="1496" y="891" type="line"/>
+      <point x="95" y="891" type="line"/>
+    </contour>
+    <component base="N" xOffset="-41"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

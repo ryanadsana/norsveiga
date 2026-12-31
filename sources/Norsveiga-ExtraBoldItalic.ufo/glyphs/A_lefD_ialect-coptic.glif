@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="AlefDialect-coptic" format="2">
+  <advance width="1194"/>
+  <unicode hex="2CB2"/>
+  <anchor x="697" y="1132" name="top"/>
+  <anchor x="515" y="44" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="97" y="475" type="line"/>
+      <point x="1077" y="475" type="line"/>
+      <point x="1121" y="735" type="line"/>
+      <point x="141" y="735" type="line"/>
+    </contour>
+    <contour>
+      <point x="431" y="475" type="line"/>
+      <point x="744" y="475" type="line"/>
+      <point x="905" y="1440" type="line"/>
+      <point x="592" y="1440" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

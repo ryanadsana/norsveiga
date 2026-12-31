@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Imacron" format="2">
+  <advance width="669"/>
+  <unicode hex="012A"/>
+  <anchor x="336" y="0" name="bottom"/>
+  <anchor x="260" y="0" name="ogonek"/>
+  <anchor x="336" y="1630" name="top"/>
+  <anchor x="336" y="0" name="cedilla"/>
+  <outline>
+    <component base="I"/>
+    <component base="macroncomb.case" xOffset="342" yOffset="46"/>
+  </outline>
+</glyph>

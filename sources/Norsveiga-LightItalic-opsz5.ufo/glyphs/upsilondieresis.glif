@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upsilondieresis" format="2">
+  <advance width="1388"/>
+  <unicode hex="03CB"/>
+  <anchor x="891" y="1679" name="top"/>
+  <anchor x="609" y="0" name="bottom"/>
+  <outline>
+    <component base="upsilon"/>
+    <component base="dieresiscomb" xOffset="709" yOffset="117"/>
+  </outline>
+</glyph>

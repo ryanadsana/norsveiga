@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acircumflextilde.sc" format="2">
+  <advance width="936"/>
+  <anchor x="659" y="1702" name="top"/>
+  <anchor x="380" y="0" name="bottom"/>
+  <anchor x="831" y="0" name="ogonek"/>
+  <anchor x="383" y="0" name="cedilla"/>
+  <outline>
+    <component base="a.sc"/>
+    <component base="circumflexcomb_tildecomb" xOffset="474" yOffset="-9"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

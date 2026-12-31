@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="idblgrave.sc" format="2">
+  <advance width="462"/>
+  <anchor x="385" y="1448" name="top"/>
+  <anchor x="141" y="0" name="bottom"/>
+  <anchor x="41" y="0" name="ogonek"/>
+  <anchor x="54" y="0" name="cedilla"/>
+  <outline>
+    <component base="i.sc"/>
+    <component base="dblgravecomb" xOffset="277" yOffset="3"/>
+  </outline>
+</glyph>

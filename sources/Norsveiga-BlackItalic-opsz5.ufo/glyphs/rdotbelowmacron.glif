@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rdotbelowmacron" format="2">
+  <advance width="1030"/>
+  <unicode hex="1E5D"/>
+  <anchor x="205" y="-474" name="bottom"/>
+  <anchor x="347" y="0" name="ogonek"/>
+  <anchor x="737" y="1497" name="top"/>
+  <outline>
+    <component base="r"/>
+    <component base="dotbelowcomb" xOffset="355" yOffset="-60"/>
+    <component base="macroncomb" xOffset="619" yOffset="138"/>
+  </outline>
+</glyph>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="epsilonpsilivaria" format="2">
+  <advance width="986"/>
+  <unicode hex="1F12"/>
+  <anchor x="480" y="1611" name="top"/>
+  <anchor x="480" y="0" name="bottom"/>
+  <anchor x="657" y="0" name="ogonek"/>
+  <anchor x="553" y="-1" name="cedilla"/>
+  <outline>
+    <component base="epsilon"/>
+    <component base="psilivariacomb" xOffset="481" yOffset="117"/>
+  </outline>
+</glyph>

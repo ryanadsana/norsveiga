@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iotaperispomeni.sc" format="2">
+  <advance width="458"/>
+  <anchor x="396" y="1492" name="top"/>
+  <anchor x="146" y="0" name="bottom"/>
+  <anchor x="115" y="0" name="ogonek"/>
+  <outline>
+    <component base="iota.sc"/>
+    <component base="perispomenicomb" xOffset="168" yOffset="115"/>
+  </outline>
+</glyph>

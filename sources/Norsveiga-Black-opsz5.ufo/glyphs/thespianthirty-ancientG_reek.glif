@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="thespianthirty-ancientGreek" format="2">
+  <advance width="1886"/>
+  <unicode hex="10165"/>
+  <anchor x="943" y="1427" name="top"/>
+  <anchor x="943" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="568" y="0" type="line"/>
+      <point x="852" y="0" type="line"/>
+      <point x="852" y="1440" type="line"/>
+      <point x="568" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="1347" y="720" type="qcurve"/>
+      <point x="1347" y="870"/>
+      <point x="1260" y="1134"/>
+      <point x="1099" y="1338"/>
+      <point x="904" y="1440"/>
+      <point x="793" y="1440" type="qcurve"/>
+      <point x="710" y="1440" type="line"/>
+      <point x="710" y="1163" type="line"/>
+      <point x="793" y="1163" type="line"/>
+      <point x="846" y="1163"/>
+      <point x="935" y="1105"/>
+      <point x="1014" y="982"/>
+      <point x="1058" y="816"/>
+      <point x="1058" y="720" type="qcurve"/>
+      <point x="1058" y="625"/>
+      <point x="1014" y="458"/>
+      <point x="936" y="335"/>
+      <point x="844" y="277"/>
+      <point x="791" y="277" type="qcurve"/>
+      <point x="710" y="277" type="line"/>
+      <point x="710" y="0" type="line"/>
+      <point x="794" y="0" type="line"/>
+      <point x="904" y="0"/>
+      <point x="1099" y="103"/>
+      <point x="1260" y="306"/>
+      <point x="1347" y="570"/>
+    </contour>
+    <contour>
+      <point x="568" y="581" type="line"/>
+      <point x="1690" y="581" type="line"/>
+      <point x="1690" y="859" type="line"/>
+      <point x="568" y="859" type="line"/>
+    </contour>
+    <contour>
+      <point x="197" y="1162" type="line"/>
+      <point x="853" y="1162" type="line"/>
+      <point x="853" y="1440" type="line"/>
+      <point x="197" y="1440" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="KapaDialect-coptic" format="2">
+  <advance width="1884"/>
+  <unicode hex="2CB8"/>
+  <anchor x="1095" y="1418" name="top"/>
+  <anchor x="859" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="1063" y="1440" type="line"/>
+      <point x="468" y="1440" type="line"/>
+      <point x="1251" y="811" type="line"/>
+      <point x="3" y="0" type="line"/>
+      <point x="1213" y="0" type="line"/>
+      <point x="1268" y="333" type="line"/>
+      <point x="1108" y="333" type="line"/>
+      <point x="1846" y="825" type="line"/>
+    </contour>
+    <contour>
+      <point x="1004" y="-202" type="line"/>
+      <point x="1355" y="-202" type="line"/>
+      <point x="1444" y="333" type="line"/>
+      <point x="1093" y="333" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

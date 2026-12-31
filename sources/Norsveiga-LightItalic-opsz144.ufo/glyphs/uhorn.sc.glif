@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uhorn.sc" format="2">
+  <advance width="1046"/>
+  <anchor x="624" y="1043" name="top"/>
+  <anchor x="449" y="0" name="bottom"/>
+  <anchor x="488" y="2" name="ogonek"/>
+  <anchor x="1032" y="975" name="topright"/>
+  <anchor x="449" y="0" name="cedilla"/>
+  <outline>
+    <contour>
+      <point x="485" y="-18" type="qcurve" smooth="yes"/>
+      <point x="577" y="-18"/>
+      <point x="717" y="26"/>
+      <point x="834" y="120"/>
+      <point x="906" y="242"/>
+      <point x="918" y="315" type="qcurve"/>
+      <point x="1026" y="975" type="line"/>
+      <point x="900" y="975" type="line"/>
+      <point x="794" y="331" type="line" smooth="yes"/>
+      <point x="781" y="252"/>
+      <point x="704" y="148"/>
+      <point x="574" y="90"/>
+      <point x="486" y="90" type="qcurve" smooth="yes"/>
+      <point x="380" y="90"/>
+      <point x="242" y="166"/>
+      <point x="191" y="308"/>
+      <point x="209" y="413" type="qcurve"/>
+      <point x="303" y="975" type="line"/>
+      <point x="176" y="975" type="line"/>
+      <point x="82" y="409" type="line" smooth="yes"/>
+      <point x="67" y="318"/>
+      <point x="109" y="153"/>
+      <point x="214" y="40"/>
+      <point x="378" y="-18"/>
+    </contour>
+    <contour>
+      <point x="903" y="896" type="line"/>
+      <point x="985" y="894"/>
+      <point x="1108" y="917"/>
+      <point x="1184" y="961"/>
+      <point x="1224" y="1027"/>
+      <point x="1232" y="1075" type="qcurve" smooth="yes"/>
+      <point x="1238" y="1111"/>
+      <point x="1234" y="1167"/>
+      <point x="1224" y="1197" type="qcurve"/>
+      <point x="1118" y="1197" type="line"/>
+      <point x="1125" y="1154"/>
+      <point x="1129" y="1108"/>
+      <point x="1126" y="1090" type="qcurve" smooth="yes"/>
+      <point x="1122" y="1066"/>
+      <point x="1092" y="1022"/>
+      <point x="1042" y="991"/>
+      <point x="966" y="975"/>
+      <point x="903" y="975" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

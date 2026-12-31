@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Phi" format="2">
+  <advance width="1564"/>
+  <unicode hex="03A6"/>
+  <anchor x="932" y="1423" name="top"/>
+  <anchor x="694" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="1211" y="372" type="qcurve" smooth="yes"/>
+      <point x="1425" y="528"/>
+      <point x="1462" y="749" type="qcurve" smooth="yes"/>
+      <point x="1499" y="969"/>
+      <point x="1336" y="1126" type="qcurve" smooth="yes"/>
+      <point x="1174" y="1283"/>
+      <point x="908" y="1283" type="qcurve" smooth="yes"/>
+      <point x="642" y="1283"/>
+      <point x="427" y="1126" type="qcurve" smooth="yes"/>
+      <point x="212" y="969"/>
+      <point x="175" y="749" type="qcurve" smooth="yes"/>
+      <point x="138" y="528"/>
+      <point x="301" y="372" type="qcurve" smooth="yes"/>
+      <point x="463" y="216"/>
+      <point x="729" y="216" type="qcurve" smooth="yes"/>
+      <point x="996" y="216"/>
+    </contour>
+    <contour>
+      <point x="1155" y="750" type="qcurve" smooth="yes"/>
+      <point x="1139" y="654"/>
+      <point x="1027" y="581" type="qcurve" smooth="yes"/>
+      <point x="915" y="508"/>
+      <point x="778" y="508" type="qcurve" smooth="yes"/>
+      <point x="640" y="508"/>
+      <point x="553" y="582" type="qcurve" smooth="yes"/>
+      <point x="467" y="655"/>
+      <point x="483" y="751" type="qcurve" smooth="yes"/>
+      <point x="499" y="847"/>
+      <point x="608" y="919" type="qcurve" smooth="yes"/>
+      <point x="719" y="992"/>
+      <point x="857" y="992" type="qcurve" smooth="yes"/>
+      <point x="996" y="992"/>
+      <point x="1085" y="921" type="qcurve" smooth="yes"/>
+      <point x="1172" y="852"/>
+    </contour>
+    <contour>
+      <point x="539" y="0" type="line"/>
+      <point x="849" y="0" type="line"/>
+      <point x="1089" y="1440" type="line"/>
+      <point x="779" y="1440" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

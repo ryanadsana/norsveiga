@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="khiro-coptic" format="2">
+  <advance width="1284"/>
+  <unicode hex="2CE9"/>
+  <anchor x="642" y="1429" name="top"/>
+  <anchor x="642" y="0" name="bottom"/>
+  <outline>
+    <component base="constantineCross"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Rdotbelow" format="2">
+  <advance width="1299"/>
+  <unicode hex="1E5A"/>
+  <anchor x="648" y="-232" name="bottom"/>
+  <anchor x="978" y="0" name="ogonek"/>
+  <anchor x="566" y="1448" name="top"/>
+  <outline>
+    <component base="R"/>
+    <component base="dotbelowcomb" xOffset="652" yOffset="-60"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

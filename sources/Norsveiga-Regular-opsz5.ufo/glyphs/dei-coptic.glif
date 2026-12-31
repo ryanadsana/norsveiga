@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dei-coptic" format="2">
+  <advance width="1134"/>
+  <unicode hex="03EF"/>
+  <anchor x="567" y="1124" name="top"/>
+  <anchor x="567" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="129" y="832" type="line"/>
+      <point x="1006" y="832" type="line"/>
+      <point x="1006" y="1005" type="line"/>
+      <point x="129" y="1005" type="line"/>
+    </contour>
+    <contour>
+      <point x="129" y="665" type="line"/>
+      <point x="308" y="665" type="line"/>
+      <point x="308" y="1005" type="line"/>
+      <point x="129" y="1005" type="line"/>
+    </contour>
+    <contour>
+      <point x="826" y="665" type="line"/>
+      <point x="1006" y="665" type="line"/>
+      <point x="1006" y="1005" type="line"/>
+      <point x="826" y="1005" type="line"/>
+    </contour>
+    <contour>
+      <point x="657" y="1191" type="line"/>
+      <point x="477" y="1191" type="line"/>
+      <point x="477" y="-246" type="line" smooth="yes"/>
+      <point x="477" y="-262"/>
+      <point x="462" y="-291"/>
+      <point x="436" y="-308"/>
+      <point x="421" y="-308" type="qcurve"/>
+      <point x="364" y="-308" type="line"/>
+      <point x="364" y="-465" type="line"/>
+      <point x="420" y="-465" type="line"/>
+      <point x="486" y="-465"/>
+      <point x="594" y="-408"/>
+      <point x="657" y="-305"/>
+      <point x="657" y="-245" type="qcurve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

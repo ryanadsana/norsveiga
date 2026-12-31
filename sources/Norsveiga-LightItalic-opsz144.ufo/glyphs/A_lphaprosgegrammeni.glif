@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Alphaprosgegrammeni" format="2">
+  <advance width="1968"/>
+  <unicode hex="1FBC"/>
+  <anchor x="1077" y="1448" name="top"/>
+  <anchor x="835" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="-123" y="0" type="line"/>
+      <point x="32" y="0" type="line"/>
+      <point x="343" y="514" type="line"/>
+      <point x="346" y="518" type="line"/>
+      <point x="765" y="1217" type="line"/>
+      <point x="947" y="518" type="line"/>
+      <point x="951" y="517" type="line"/>
+      <point x="1093" y="0" type="line"/>
+      <point x="1235" y="0" type="line"/>
+      <point x="805" y="1492" type="line"/>
+    </contour>
+    <contour>
+      <point x="230" y="465" type="line"/>
+      <point x="1034" y="465" type="line"/>
+      <point x="1054" y="585" type="line"/>
+      <point x="250" y="585" type="line"/>
+    </contour>
+    <contour>
+      <point x="1669" y="-20" type="qcurve" smooth="yes"/>
+      <point x="1713" y="-20"/>
+      <point x="1764" y="-14"/>
+      <point x="1809" y="-9" type="qcurve"/>
+      <point x="1830" y="102" type="line"/>
+      <point x="1811" y="99"/>
+      <point x="1738" y="94"/>
+      <point x="1708" y="94" type="qcurve" smooth="yes"/>
+      <point x="1614" y="94"/>
+      <point x="1507" y="146"/>
+      <point x="1467" y="234"/>
+      <point x="1478" y="300" type="qcurve"/>
+      <point x="1590" y="975" type="line"/>
+      <point x="1462" y="975" type="line"/>
+      <point x="1349" y="312" type="line" smooth="yes"/>
+      <point x="1336" y="236"/>
+      <point x="1367" y="118"/>
+      <point x="1454" y="27"/>
+      <point x="1590" y="-20"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="istrokemod" format="2">
+  <advance width="292"/>
+  <unicode hex="1DA4"/>
+  <outline>
+    <contour>
+      <point x="115" y="552" type="line"/>
+      <point x="178" y="552" type="line"/>
+      <point x="178" y="1257" type="line"/>
+      <point x="115" y="1257" type="line"/>
+    </contour>
+    <contour>
+      <point x="-11" y="881" type="line"/>
+      <point x="304" y="881" type="line"/>
+      <point x="304" y="928" type="line"/>
+      <point x="-11" y="928" type="line"/>
+    </contour>
+    <contour>
+      <point x="186" y="1576" type="qcurve" smooth="yes"/>
+      <point x="186" y="1584"/>
+      <point x="180" y="1598"/>
+      <point x="169" y="1609"/>
+      <point x="155" y="1615"/>
+      <point x="147" y="1615" type="qcurve" smooth="yes"/>
+      <point x="139" y="1615"/>
+      <point x="125" y="1609"/>
+      <point x="114" y="1598"/>
+      <point x="108" y="1584"/>
+      <point x="108" y="1576" type="qcurve" smooth="yes"/>
+      <point x="108" y="1568"/>
+      <point x="114" y="1554"/>
+      <point x="125" y="1543"/>
+      <point x="139" y="1537"/>
+      <point x="147" y="1537" type="qcurve" smooth="yes"/>
+      <point x="155" y="1537"/>
+      <point x="169" y="1543"/>
+      <point x="180" y="1554"/>
+      <point x="186" y="1568"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

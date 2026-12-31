@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ecircumflexhookabove" format="2">
+  <advance width="1187"/>
+  <unicode hex="1EC3"/>
+  <anchor x="615" y="0" name="bottom"/>
+  <anchor x="671" y="12" name="ogonek"/>
+  <anchor x="840" y="1626" name="top"/>
+  <anchor x="600" y="0" name="cedilla"/>
+  <outline>
+    <component base="e"/>
+    <component base="circumflexcomb_hookabovecomb" xOffset="623" yOffset="11"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

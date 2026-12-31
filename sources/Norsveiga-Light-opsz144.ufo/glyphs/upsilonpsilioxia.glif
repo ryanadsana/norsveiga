@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upsilonpsilioxia" format="2">
+  <advance width="1228"/>
+  <unicode hex="1F54"/>
+  <anchor x="614" y="1533" name="top"/>
+  <anchor x="614" y="0" name="bottom"/>
+  <outline>
+    <component base="upsilon"/>
+    <component base="psilioxiacomb" xOffset="614" yOffset="-12"/>
+  </outline>
+</glyph>

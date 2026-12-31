@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="messenianten-ancientGreek" format="2">
+  <advance width="1885"/>
+  <unicode hex="10163"/>
+  <anchor x="943" y="1453" name="top"/>
+  <anchor x="943" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="518" y="851" type="line"/>
+      <point x="122" y="1247" type="line"/>
+      <point x="78" y="1202" type="line"/>
+      <point x="518" y="762" type="line"/>
+      <point x="1152" y="1385" type="line"/>
+      <point x="1763" y="784" type="line"/>
+      <point x="1807" y="829" type="line"/>
+      <point x="1152" y="1492" type="line"/>
+      <point x="1152" y="1492" type="line"/>
+    </contour>
+    <contour>
+      <point x="1118" y="0" type="line"/>
+      <point x="1185" y="0" type="line"/>
+      <point x="1185" y="1440" type="line"/>
+      <point x="1118" y="1440" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

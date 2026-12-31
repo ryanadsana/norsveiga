@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="epsilonvaria.sc" format="2">
+  <advance width="837"/>
+  <anchor x="564" y="1328" name="top"/>
+  <anchor x="342" y="0" name="bottom"/>
+  <anchor x="521" y="0" name="ogonek"/>
+  <anchor x="385" y="0" name="cedilla"/>
+  <outline>
+    <component base="epsilon.sc"/>
+    <component base="gravecomb" xOffset="431" yOffset="-12"/>
+  </outline>
+</glyph>

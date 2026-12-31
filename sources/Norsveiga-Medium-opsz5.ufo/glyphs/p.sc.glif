@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="p.sc" format="2">
+  <advance width="1074"/>
+  <anchor x="568" y="1126" name="top"/>
+  <anchor x="568" y="0" name="bottom"/>
+  <anchor x="327" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="185" y="0" type="line"/>
+      <point x="385" y="0" type="line"/>
+      <point x="385" y="355" type="line"/>
+      <point x="549" y="355" type="line" smooth="yes"/>
+      <point x="667" y="355"/>
+      <point x="851" y="448"/>
+      <point x="951" y="611"/>
+      <point x="951" y="711" type="qcurve" smooth="yes"/>
+      <point x="951" y="813"/>
+      <point x="849" y="981"/>
+      <point x="667" y="1076"/>
+      <point x="549" y="1076" type="qcurve" smooth="yes"/>
+      <point x="185" y="1076" type="line"/>
+    </contour>
+    <contour>
+      <point x="385" y="549" type="line"/>
+      <point x="385" y="882" type="line"/>
+      <point x="538" y="882" type="line" smooth="yes"/>
+      <point x="601" y="882"/>
+      <point x="697" y="840"/>
+      <point x="748" y="762"/>
+      <point x="748" y="711" type="qcurve" smooth="yes"/>
+      <point x="748" y="661"/>
+      <point x="697" y="588"/>
+      <point x="602" y="549"/>
+      <point x="538" y="549" type="qcurve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

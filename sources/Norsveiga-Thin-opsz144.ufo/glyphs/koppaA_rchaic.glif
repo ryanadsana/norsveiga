@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="koppaArchaic" format="2">
+  <advance width="968"/>
+  <unicode hex="03D9"/>
+  <anchor x="484" y="1038" name="top"/>
+  <anchor x="484" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="784" y="102" type="qcurve" smooth="yes"/>
+      <point x="908" y="230"/>
+      <point x="908" y="409" type="qcurve" smooth="yes"/>
+      <point x="908" y="588"/>
+      <point x="784" y="715" type="qcurve" smooth="yes"/>
+      <point x="660" y="843"/>
+      <point x="484" y="843" type="qcurve" smooth="yes"/>
+      <point x="308" y="843"/>
+      <point x="184" y="715" type="qcurve" smooth="yes"/>
+      <point x="60" y="588"/>
+      <point x="60" y="409" type="qcurve" smooth="yes"/>
+      <point x="60" y="230"/>
+      <point x="184" y="102" type="qcurve" smooth="yes"/>
+      <point x="309" y="-26"/>
+      <point x="484" y="-26" type="qcurve" smooth="yes"/>
+      <point x="659" y="-26"/>
+    </contour>
+    <contour>
+      <point x="841" y="409" type="qcurve" smooth="yes"/>
+      <point x="841" y="254"/>
+      <point x="736" y="145" type="qcurve" smooth="yes"/>
+      <point x="632" y="36"/>
+      <point x="484" y="36" type="qcurve" smooth="yes"/>
+      <point x="336" y="36"/>
+      <point x="232" y="145" type="qcurve" smooth="yes"/>
+      <point x="127" y="254"/>
+      <point x="127" y="409" type="qcurve" smooth="yes"/>
+      <point x="128" y="564"/>
+      <point x="232" y="673" type="qcurve" smooth="yes"/>
+      <point x="336" y="782"/>
+      <point x="484" y="782" type="qcurve" smooth="yes"/>
+      <point x="632" y="782"/>
+      <point x="736" y="673" type="qcurve" smooth="yes"/>
+      <point x="841" y="564"/>
+    </contour>
+    <contour>
+      <point x="450" y="-460" type="line"/>
+      <point x="518" y="-460" type="line"/>
+      <point x="518" y="6" type="line"/>
+      <point x="450" y="6" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

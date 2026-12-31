@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ocircumflexhookabove" format="2">
+  <advance width="1407"/>
+  <unicode hex="1ED5"/>
+  <anchor x="702" y="0" name="bottom"/>
+  <anchor x="724" y="0" name="cedilla"/>
+  <anchor x="688" y="528" name="center"/>
+  <anchor x="725" y="0" name="ogonek"/>
+  <anchor x="941" y="1722" name="top"/>
+  <anchor x="1090" y="1069" name="topright"/>
+  <outline>
+    <component base="o"/>
+    <component base="circumflexcomb_hookabovecomb" xOffset="718" yOffset="145"/>
+  </outline>
+</glyph>

@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lbar.sc" format="2">
+  <advance width="984"/>
+  <anchor x="550" y="1133" name="top"/>
+  <anchor x="360" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="105" y="0" type="line"/>
+      <point x="751" y="0" type="line"/>
+      <point x="789" y="233" type="line"/>
+      <point x="386" y="233" type="line"/>
+      <point x="529" y="1089" type="line"/>
+      <point x="286" y="1089" type="line"/>
+    </contour>
+    <contour>
+      <point x="45" y="455" type="line"/>
+      <point x="653" y="455" type="line"/>
+      <point x="684" y="640" type="line"/>
+      <point x="76" y="640" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

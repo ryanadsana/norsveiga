@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ldoublebar.sc" format="2">
+  <advance width="762"/>
+  <anchor x="335" y="1040" name="top"/>
+  <anchor x="335" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="120" y="0" type="line"/>
+      <point x="687" y="0" type="line"/>
+      <point x="687" y="76" type="line"/>
+      <point x="209" y="76" type="line"/>
+      <point x="209" y="966" type="line"/>
+      <point x="120" y="966" type="line"/>
+    </contour>
+    <contour>
+      <point x="-16" y="395" type="line"/>
+      <point x="345" y="395" type="line"/>
+      <point x="345" y="460" type="line"/>
+      <point x="-16" y="460" type="line"/>
+    </contour>
+    <contour>
+      <point x="-16" y="526" type="line"/>
+      <point x="345" y="526" type="line"/>
+      <point x="345" y="591" type="line"/>
+      <point x="-16" y="591" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

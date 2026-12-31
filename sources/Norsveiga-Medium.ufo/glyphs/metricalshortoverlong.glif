@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="metricalshortoverlong" format="2">
+  <advance width="900"/>
+  <unicode hex="23D3"/>
+  <anchor x="450" y="1088" name="top"/>
+  <anchor x="450" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="127" y="144" type="line"/>
+      <point x="773" y="144" type="line"/>
+      <point x="773" y="328" type="line"/>
+      <point x="127" y="328" type="line"/>
+    </contour>
+    <contour>
+      <point x="127" y="893" type="line"/>
+      <point x="127" y="869" type="line"/>
+      <point x="127" y="735"/>
+      <point x="316" y="546"/>
+      <point x="584" y="546"/>
+      <point x="773" y="735"/>
+      <point x="773" y="869" type="qcurve"/>
+      <point x="773" y="893" type="line"/>
+      <point x="605" y="893" type="line"/>
+      <point x="605" y="869" type="line"/>
+      <point x="605" y="805"/>
+      <point x="514" y="714"/>
+      <point x="386" y="714"/>
+      <point x="295" y="805"/>
+      <point x="295" y="869" type="qcurve"/>
+      <point x="295" y="893" type="line"/>
+    </contour>
+  </outline>
+</glyph>

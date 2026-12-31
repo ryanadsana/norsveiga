@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Iotavrachy" format="2">
+  <advance width="451"/>
+  <unicode hex="1FD8"/>
+  <anchor x="226" y="0" name="bottom"/>
+  <anchor x="171" y="0" name="ogonek"/>
+  <anchor x="225" y="1643" name="top"/>
+  <anchor x="229" y="0" name="cedilla"/>
+  <outline>
+    <component base="Iota"/>
+    <component base="brevecomb.case" xOffset="227" yOffset="-12"/>
+  </outline>
+</glyph>

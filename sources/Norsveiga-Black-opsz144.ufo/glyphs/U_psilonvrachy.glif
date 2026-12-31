@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Upsilonvrachy" format="2">
+  <advance width="1317"/>
+  <unicode hex="1FE8"/>
+  <anchor x="656" y="0" name="bottom"/>
+  <anchor x="658" y="1861" name="top"/>
+  <anchor x="503" y="0" name="ogonek"/>
+  <outline>
+    <component base="Upsilon"/>
+    <component base="brevecomb.case" xOffset="672" yOffset="37"/>
+  </outline>
+</glyph>

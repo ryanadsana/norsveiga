@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lsmall" format="2">
+  <advance width="1001"/>
+  <unicode hex="029F"/>
+  <anchor x="533" y="1130" name="top"/>
+  <anchor x="533" y="0" name="bottom"/>
+  <anchor x="554" y="3" name="cedilla"/>
+  <anchor x="574" y="576" name="center"/>
+  <anchor x="843" y="0" name="ogonek"/>
+  <anchor x="589" y="1089" name="topright"/>
+  <outline>
+    <contour>
+      <point x="210" y="0" type="line"/>
+      <point x="856" y="0" type="line"/>
+      <point x="856" y="234" type="line"/>
+      <point x="454" y="234" type="line"/>
+      <point x="454" y="1089" type="line"/>
+      <point x="210" y="1089" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tau" format="2">
+  <advance width="791"/>
+  <unicode hex="03C4"/>
+  <anchor x="495" y="1078" name="top"/>
+  <anchor x="313" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="530" y="-22" type="qcurve" smooth="yes"/>
+      <point x="572" y="-22"/>
+      <point x="620" y="-12"/>
+      <point x="664" y="-7" type="qcurve"/>
+      <point x="677" y="54" type="line"/>
+      <point x="631" y="47"/>
+      <point x="573" y="41"/>
+      <point x="548" y="41" type="qcurve" smooth="yes"/>
+      <point x="425" y="41"/>
+      <point x="282" y="158"/>
+      <point x="299" y="259" type="qcurve"/>
+      <point x="424" y="999" type="line"/>
+      <point x="356" y="999" type="line"/>
+      <point x="233" y="271" type="line" smooth="yes"/>
+      <point x="215" y="165"/>
+      <point x="297" y="36"/>
+      <point x="451" y="-22"/>
+    </contour>
+    <contour>
+      <point x="114" y="936" type="line"/>
+      <point x="824" y="936" type="line"/>
+      <point x="834" y="999" type="line"/>
+      <point x="124" y="999" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

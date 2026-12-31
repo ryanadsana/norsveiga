@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rdotbelow" format="2">
+  <advance width="851"/>
+  <unicode hex="1E5B"/>
+  <anchor x="124" y="-445" name="bottom"/>
+  <anchor x="266" y="0" name="ogonek"/>
+  <anchor x="580" y="1058" name="top"/>
+  <outline>
+    <component base="r"/>
+    <component base="dotbelowcomb" xOffset="278" yOffset="-12"/>
+  </outline>
+</glyph>

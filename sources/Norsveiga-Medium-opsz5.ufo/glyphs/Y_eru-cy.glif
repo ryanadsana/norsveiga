@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Yeru-cy" format="2">
+  <advance width="1820"/>
+  <unicode hex="042B"/>
+  <anchor x="909" y="1436" name="top"/>
+  <anchor x="909" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="441" y="1440" type="line"/>
+      <point x="228" y="1440" type="line"/>
+      <point x="228" y="0" type="line"/>
+      <point x="686" y="0" type="line" smooth="yes"/>
+      <point x="836" y="0"/>
+      <point x="1065" y="117"/>
+      <point x="1192" y="323"/>
+      <point x="1192" y="453" type="qcurve" smooth="yes"/>
+      <point x="1192" y="584"/>
+      <point x="1065" y="790"/>
+      <point x="836" y="908"/>
+      <point x="686" y="908" type="qcurve" smooth="yes"/>
+      <point x="441" y="908" type="line"/>
+    </contour>
+    <contour>
+      <point x="441" y="200" type="line"/>
+      <point x="441" y="709" type="line"/>
+      <point x="669" y="709" type="line" smooth="yes"/>
+      <point x="763" y="709"/>
+      <point x="902" y="647"/>
+      <point x="976" y="533"/>
+      <point x="976" y="454" type="qcurve" smooth="yes"/>
+      <point x="976" y="375"/>
+      <point x="902" y="261"/>
+      <point x="763" y="200"/>
+      <point x="669" y="200" type="qcurve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="1379" y="0" type="line"/>
+      <point x="1592" y="0" type="line"/>
+      <point x="1592" y="1440" type="line"/>
+      <point x="1379" y="1440" type="line"/>
+    </contour>
+  </outline>
+</glyph>

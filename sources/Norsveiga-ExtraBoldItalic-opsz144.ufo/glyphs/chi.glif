@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="chi" format="2">
+  <advance width="1137"/>
+  <unicode hex="03C7"/>
+  <anchor x="668" y="1058" name="top"/>
+  <anchor x="491" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="1229" y="1024" type="line"/>
+      <point x="845" y="1024" type="line"/>
+      <point x="-174" y="-460" type="line"/>
+      <point x="225" y="-460" type="line"/>
+    </contour>
+    <contour>
+      <point x="467" y="1024" type="line"/>
+      <point x="118" y="1024" type="line"/>
+      <point x="627" y="-460" type="line"/>
+      <point x="981" y="-460" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

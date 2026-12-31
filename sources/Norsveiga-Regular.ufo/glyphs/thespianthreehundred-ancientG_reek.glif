@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="thespianthreehundred-ancientGreek" format="2">
+  <advance width="2070"/>
+  <unicode hex="1016B"/>
+  <anchor x="1035" y="1440" name="top"/>
+  <anchor x="1035" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="521" y="0" type="line"/>
+      <point x="699" y="0" type="line"/>
+      <point x="699" y="1440" type="line"/>
+      <point x="521" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="610" y="652" type="line"/>
+      <point x="1192" y="652" type="line"/>
+      <point x="1192" y="816" type="line"/>
+      <point x="610" y="816" type="line"/>
+    </contour>
+    <contour>
+      <point x="1103" y="0" type="line"/>
+      <point x="1923" y="0" type="line"/>
+      <point x="1923" y="164" type="line"/>
+      <point x="1281" y="164" type="line"/>
+      <point x="1281" y="652" type="line"/>
+      <point x="1909" y="652" type="line"/>
+      <point x="1909" y="816" type="line"/>
+      <point x="1281" y="816" type="line"/>
+      <point x="1281" y="1276" type="line"/>
+      <point x="1919" y="1276" type="line"/>
+      <point x="1919" y="1440" type="line"/>
+      <point x="1103" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="147" y="1276" type="line"/>
+      <point x="1192" y="1276" type="line"/>
+      <point x="1192" y="1440" type="line"/>
+      <point x="147" y="1440" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

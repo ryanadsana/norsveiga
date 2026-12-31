@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="idotbelow.dotless" format="2">
+  <advance width="721"/>
+  <anchor x="204" y="-438" name="bottom"/>
+  <anchor x="138" y="0" name="ogonek"/>
+  <anchor x="462" y="1139" name="top"/>
+  <anchor x="266" y="0" name="cedilla"/>
+  <outline>
+    <component base="idotless"/>
+    <component base="dotbelowcomb" xOffset="349" yOffset="-60"/>
+  </outline>
+</glyph>

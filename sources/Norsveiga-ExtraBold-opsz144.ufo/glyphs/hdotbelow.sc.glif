@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hdotbelow.sc" format="2">
+  <advance width="1151"/>
+  <anchor x="575" y="1053" name="top"/>
+  <anchor x="583" y="-445" name="bottom"/>
+  <anchor x="601" y="-12" name="ogonek"/>
+  <outline>
+    <component base="h.sc"/>
+    <component base="dotbelowcomb" xOffset="575" yOffset="-12"/>
+  </outline>
+</glyph>

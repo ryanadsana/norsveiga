@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tetse-cy" format="2">
+  <advance width="1479"/>
+  <unicode hex="04B5"/>
+  <anchor x="718" y="1120" name="top"/>
+  <anchor x="718" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="411" y="0" type="line"/>
+      <point x="552" y="0" type="line"/>
+      <point x="552" y="1057" type="line"/>
+      <point x="411" y="1057" type="line"/>
+    </contour>
+    <contour>
+      <point x="1118" y="0" type="line"/>
+      <point x="1259" y="0" type="line"/>
+      <point x="1259" y="1057" type="line"/>
+      <point x="1118" y="1057" type="line"/>
+    </contour>
+    <contour>
+      <point x="411" y="0" type="line"/>
+      <point x="1259" y="0" type="line"/>
+      <point x="1259" y="130" type="line"/>
+      <point x="411" y="130" type="line"/>
+    </contour>
+    <contour>
+      <point x="1118" y="0" type="line"/>
+      <point x="1336" y="0" type="line"/>
+      <point x="1336" y="130" type="line"/>
+      <point x="1118" y="130" type="line"/>
+    </contour>
+    <contour>
+      <point x="1209" y="-225" type="line"/>
+      <point x="1336" y="-225" type="line"/>
+      <point x="1336" y="130" type="line"/>
+      <point x="1209" y="130" type="line"/>
+    </contour>
+    <contour>
+      <point x="100" y="919" type="line"/>
+      <point x="552" y="919" type="line"/>
+      <point x="552" y="1057" type="line"/>
+      <point x="100" y="1057" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

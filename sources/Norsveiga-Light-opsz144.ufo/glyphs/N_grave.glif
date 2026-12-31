@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ngrave" format="2">
+  <advance width="1522"/>
+  <unicode hex="01F8"/>
+  <anchor x="760" y="0" name="bottom"/>
+  <anchor x="1347" y="0" name="ogonek"/>
+  <anchor x="759" y="1670" name="top"/>
+  <outline>
+    <component base="N"/>
+    <component base="gravecomb.case" xOffset="759" yOffset="-9"/>
+  </outline>
+</glyph>

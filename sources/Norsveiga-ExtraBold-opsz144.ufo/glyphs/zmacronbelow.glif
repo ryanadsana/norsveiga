@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zmacronbelow" format="2">
+  <advance width="1069"/>
+  <unicode hex="1E95"/>
+  <anchor x="558" y="-223" name="bottom"/>
+  <anchor x="1041" y="0" name="ogonek"/>
+  <anchor x="558" y="1053" name="top"/>
+  <outline>
+    <contour>
+      <point x="63" y="0" type="line"/>
+      <point x="1046" y="0" type="line"/>
+      <point x="1046" y="262" type="line"/>
+      <point x="592" y="262" type="line"/>
+      <point x="1070" y="1024" type="line"/>
+      <point x="105" y="1024" type="line"/>
+      <point x="105" y="764" type="line"/>
+      <point x="549" y="764" type="line"/>
+    </contour>
+    <contour>
+      <point x="264" y="-360" type="line"/>
+      <point x="917" y="-360" type="line"/>
+      <point x="917" y="-154" type="line"/>
+      <point x="264" y="-154" type="line"/>
+    </contour>
+  </outline>
+</glyph>

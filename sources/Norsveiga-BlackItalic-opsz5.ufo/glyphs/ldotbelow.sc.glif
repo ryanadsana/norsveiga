@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ldotbelow.sc" format="2">
+  <advance width="1008"/>
+  <anchor x="626" y="1148" name="top"/>
+  <anchor x="362" y="-474" name="bottom"/>
+  <anchor x="476" y="6" name="cedilla"/>
+  <anchor x="576" y="590" name="center"/>
+  <anchor x="764" y="0" name="ogonek"/>
+  <anchor x="710" y="1114" name="topright"/>
+  <outline>
+    <component base="l.sc"/>
+    <component base="dotbelowcomb" xOffset="512" yOffset="-60"/>
+  </outline>
+</glyph>

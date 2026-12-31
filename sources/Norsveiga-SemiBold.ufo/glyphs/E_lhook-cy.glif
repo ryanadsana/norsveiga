@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Elhook-cy" format="2">
+  <advance width="1460"/>
+  <unicode hex="0512"/>
+  <anchor x="710" y="1430" name="top"/>
+  <anchor x="710" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="126" y="0" type="line"/>
+      <point x="388" y="0" type="line"/>
+      <point x="582" y="1440" type="line"/>
+      <point x="321" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="321" y="1192" type="line"/>
+      <point x="1294" y="1192" type="line"/>
+      <point x="1294" y="1440" type="line"/>
+      <point x="321" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="1294" y="-149" type="qcurve"/>
+      <point x="1294" y="1440" type="line"/>
+      <point x="1034" y="1440" type="line"/>
+      <point x="1034" y="-140" type="line" smooth="yes"/>
+      <point x="1034" y="-178"/>
+      <point x="1010" y="-231"/>
+      <point x="962" y="-256"/>
+      <point x="925" y="-256" type="qcurve" smooth="yes"/>
+      <point x="887" y="-256"/>
+      <point x="843" y="-242" type="qcurve"/>
+      <point x="806" y="-467" type="line"/>
+      <point x="894" y="-489"/>
+      <point x="968" y="-489" type="qcurve" smooth="yes"/>
+      <point x="1069" y="-489"/>
+      <point x="1217" y="-410"/>
+      <point x="1294" y="-258"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

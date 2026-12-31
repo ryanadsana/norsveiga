@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uhorntilde" format="2">
+  <advance width="1286"/>
+  <unicode hex="1EEF"/>
+  <anchor x="557" y="0" name="bottom"/>
+  <anchor x="887" y="0" name="ogonek"/>
+  <anchor x="788" y="1487" name="top"/>
+  <anchor x="1229" y="990" name="topright"/>
+  <anchor x="537" y="0" name="cedilla"/>
+  <outline>
+    <component base="uhorn"/>
+    <component base="tildecomb" xOffset="618" yOffset="3"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

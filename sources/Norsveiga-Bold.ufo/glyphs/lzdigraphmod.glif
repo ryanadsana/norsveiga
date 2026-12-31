@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lzdigraphmod" format="2">
+  <advance width="903"/>
+  <unicode hex="1079A"/>
+  <outline>
+    <contour>
+      <point x="105" y="644" type="qcurve" smooth="yes"/>
+      <point x="105" y="619"/>
+      <point x="105" y="576"/>
+      <point x="105" y="552" type="qcurve"/>
+      <point x="325" y="552" type="line"/>
+      <point x="325" y="1642" type="line"/>
+      <point x="105" y="1642" type="line"/>
+      <point x="105" y="853" type="line" smooth="yes"/>
+      <point x="105" y="812"/>
+      <point x="105" y="751"/>
+      <point x="105" y="688"/>
+    </contour>
+    <contour>
+      <point x="185" y="552" type="line"/>
+      <point x="875" y="552" type="line"/>
+      <point x="875" y="742" type="line"/>
+      <point x="557" y="742" type="line"/>
+      <point x="893" y="1296" type="line"/>
+      <point x="215" y="1296" type="line"/>
+      <point x="215" y="1107" type="line"/>
+      <point x="525" y="1107" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

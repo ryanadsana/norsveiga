@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="backOfEnvelope" format="2">
+  <advance width="2465"/>
+  <unicode hex="1F582"/>
+  <anchor x="1232" y="1446" name="top"/>
+  <anchor x="1232" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="210" y="0" type="line"/>
+      <point x="2255" y="0" type="line"/>
+      <point x="2255" y="1440" type="line"/>
+      <point x="210" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="2139" y="114" type="line"/>
+      <point x="326" y="114" type="line"/>
+      <point x="326" y="1326" type="line"/>
+      <point x="2139" y="1326" type="line"/>
+    </contour>
+    <contour>
+      <point x="299" y="1422" type="line"/>
+      <point x="237" y="1345" type="line"/>
+      <point x="1206" y="558" type="line"/>
+      <point x="2173" y="14" type="line"/>
+      <point x="2221" y="99" type="line"/>
+      <point x="1259" y="640" type="line"/>
+    </contour>
+    <contour>
+      <point x="2228" y="1345" type="line"/>
+      <point x="2166" y="1422" type="line"/>
+      <point x="1206" y="640" type="line"/>
+      <point x="244" y="99" type="line"/>
+      <point x="292" y="14" type="line"/>
+      <point x="1259" y="558" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

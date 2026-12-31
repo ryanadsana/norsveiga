@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Schwa-cy" format="2">
+  <advance width="1565"/>
+  <unicode hex="04D8"/>
+  <anchor x="927" y="1416" name="top"/>
+  <anchor x="690" y="0" name="bottom"/>
+  <anchor x="765" y="0" name="ogonek"/>
+  <anchor x="708" y="0" name="cedilla"/>
+  <outline>
+    <component base="Schwa"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

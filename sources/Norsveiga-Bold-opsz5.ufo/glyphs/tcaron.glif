@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tcaron" format="2">
+  <advance width="1044"/>
+  <unicode hex="0165"/>
+  <anchor x="565" y="0" name="bottom"/>
+  <anchor x="594" y="5" name="cedilla"/>
+  <anchor x="385" y="606" name="center"/>
+  <anchor x="384" y="1351" name="top"/>
+  <anchor x="689" y="1479" name="topright"/>
+  <outline>
+    <component base="t"/>
+    <component base="caroncomb.alt" xOffset="666" yOffset="79"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fitalic-math.sups" format="2">
+  <advance width="576"/>
+  <outline>
+    <contour>
+      <point x="60" y="1135" type="line"/>
+      <point x="588" y="1135" type="line"/>
+      <point x="613" y="1282" type="line"/>
+      <point x="85" y="1282" type="line"/>
+    </contour>
+    <contour>
+      <point x="96" y="552" type="line"/>
+      <point x="275" y="552" type="line"/>
+      <point x="411" y="1360" type="line" smooth="yes"/>
+      <point x="419" y="1408"/>
+      <point x="459" y="1469"/>
+      <point x="525" y="1501"/>
+      <point x="570" y="1501" type="qcurve" smooth="yes"/>
+      <point x="592" y="1501"/>
+      <point x="635" y="1494"/>
+      <point x="648" y="1488" type="qcurve"/>
+      <point x="674" y="1644" type="line"/>
+      <point x="643" y="1651"/>
+      <point x="590" y="1657"/>
+      <point x="563" y="1657" type="qcurve" smooth="yes"/>
+      <point x="496" y="1657"/>
+      <point x="386" y="1620"/>
+      <point x="300" y="1545"/>
+      <point x="243" y="1436"/>
+      <point x="232" y="1370" type="qcurve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

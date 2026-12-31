@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="clickdental" format="2">
+  <advance width="614"/>
+  <unicode hex="01C0"/>
+  <anchor x="305" y="1550" name="top"/>
+  <anchor x="306" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="129" y="-295" type="qcurve" smooth="yes"/>
+      <point x="129" y="-339"/>
+      <point x="129" y="-419"/>
+      <point x="129" y="-460" type="qcurve"/>
+      <point x="484" y="-460" type="line"/>
+      <point x="484" y="-419"/>
+      <point x="484" y="-338"/>
+      <point x="484" y="-295" type="qcurve" smooth="yes"/>
+      <point x="484" y="-271"/>
+      <point x="484" y="-118"/>
+      <point x="484" y="55"/>
+      <point x="484" y="108" type="qcurve" smooth="yes"/>
+      <point x="484" y="1550" type="line"/>
+      <point x="129" y="1550" type="line"/>
+      <point x="129" y="108" type="line" smooth="yes"/>
+      <point x="129" y="39"/>
+      <point x="129" y="-79"/>
+      <point x="129" y="-208"/>
+    </contour>
+  </outline>
+</glyph>

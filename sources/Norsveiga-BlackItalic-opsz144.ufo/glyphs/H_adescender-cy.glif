@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Hadescender-cy" format="2">
+  <advance width="1364"/>
+  <unicode hex="04B2"/>
+  <anchor x="831" y="1416" name="top"/>
+  <anchor x="594" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="845" y="0" type="line"/>
+      <point x="1246" y="0" type="line"/>
+      <point x="604" y="1440" type="line"/>
+      <point x="204" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="-82" y="0" type="line"/>
+      <point x="362" y="0" type="line"/>
+      <point x="1491" y="1440" type="line"/>
+      <point x="1052" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="1192" y="-317" type="line"/>
+      <point x="1245" y="0" type="line"/>
+      <point x="1236" y="20" type="line"/>
+      <point x="908" y="20" type="line"/>
+      <point x="905" y="0" type="line"/>
+      <point x="852" y="-317" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

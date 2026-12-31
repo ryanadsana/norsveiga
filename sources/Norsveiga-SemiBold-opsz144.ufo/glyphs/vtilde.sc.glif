@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="vtilde.sc" format="2">
+  <advance width="1043"/>
+  <anchor x="518" y="1445" name="top"/>
+  <anchor x="521" y="0" name="bottom"/>
+  <anchor x="582" y="0" name="ogonek"/>
+  <outline>
+    <component base="v.sc"/>
+    <component base="tildecomb" xOffset="515" yOffset="-4"/>
+  </outline>
+</glyph>

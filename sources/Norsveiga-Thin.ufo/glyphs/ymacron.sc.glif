@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ymacron.sc" format="2">
+  <advance width="787"/>
+  <anchor x="397" y="1360" name="top"/>
+  <anchor x="393" y="0" name="bottom"/>
+  <anchor x="370" y="0" name="ogonek"/>
+  <outline>
+    <component base="y.sc"/>
+    <component base="macroncomb" xOffset="393" yOffset="55"/>
+  </outline>
+</glyph>

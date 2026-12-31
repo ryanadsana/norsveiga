@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="inverseBullet" format="2">
+  <advance width="1867"/>
+  <unicode hex="25D8"/>
+  <anchor x="934" y="1450" name="top"/>
+  <anchor x="934" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="190" y="0" type="line"/>
+      <point x="1678" y="0" type="line"/>
+      <point x="1678" y="1468" type="line"/>
+      <point x="190" y="1468" type="line"/>
+    </contour>
+    <contour>
+      <point x="1286" y="588"/>
+      <point x="1183" y="485" type="qcurve" smooth="yes"/>
+      <point x="1080" y="382"/>
+      <point x="934" y="382" type="qcurve" smooth="yes"/>
+      <point x="788" y="382"/>
+      <point x="685" y="485" type="qcurve" smooth="yes"/>
+      <point x="582" y="588"/>
+      <point x="582" y="734" type="qcurve" smooth="yes"/>
+      <point x="582" y="880"/>
+      <point x="685" y="983" type="qcurve" smooth="yes"/>
+      <point x="788" y="1086"/>
+      <point x="934" y="1086" type="qcurve" smooth="yes"/>
+      <point x="1080" y="1086"/>
+      <point x="1183" y="983" type="qcurve" smooth="yes"/>
+      <point x="1286" y="880"/>
+      <point x="1286" y="734" type="qcurve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

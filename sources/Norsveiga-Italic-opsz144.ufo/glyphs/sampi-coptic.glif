@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sampi-coptic" format="2">
+  <advance width="1317"/>
+  <unicode hex="2CC1"/>
+  <anchor x="714" y="1047" name="top"/>
+  <anchor x="540" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="28" y="-460" type="line"/>
+      <point x="204" y="-460" type="line"/>
+      <point x="316" y="222" type="line"/>
+      <point x="320" y="246" type="line"/>
+      <point x="347" y="155"/>
+      <point x="450" y="36"/>
+      <point x="606" y="-26"/>
+      <point x="705" y="-26" type="qcurve"/>
+      <point x="838" y="-26"/>
+      <point x="1065" y="95"/>
+      <point x="1213" y="294"/>
+      <point x="1237" y="438" type="qcurve"/>
+      <point x="1264" y="600"/>
+      <point x="1163" y="857"/>
+      <point x="936" y="1012"/>
+      <point x="784" y="1012" type="qcurve"/>
+      <point x="662" y="1012"/>
+      <point x="481" y="913"/>
+      <point x="406" y="815" type="qcurve"/>
+      <point x="406" y="815" type="line"/>
+      <point x="436" y="988" type="line"/>
+      <point x="268" y="988" type="line"/>
+    </contour>
+    <contour>
+      <point x="691" y="132" type="qcurve"/>
+      <point x="575" y="132"/>
+      <point x="414" y="238"/>
+      <point x="346" y="424"/>
+      <point x="364" y="532" type="qcurve"/>
+      <point x="380" y="628"/>
+      <point x="485" y="776"/>
+      <point x="645" y="853"/>
+      <point x="749" y="853" type="qcurve"/>
+      <point x="866" y="853"/>
+      <point x="1022" y="752"/>
+      <point x="1085" y="578"/>
+      <point x="1067" y="470" type="qcurve"/>
+      <point x="1050" y="368"/>
+      <point x="951" y="214"/>
+      <point x="793" y="132"/>
+    </contour>
+    <contour>
+      <point x="-130" y="-278" type="line"/>
+      <point x="422" y="-278" type="line"/>
+      <point x="449" y="-118" type="line"/>
+      <point x="-103" y="-118" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

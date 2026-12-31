@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="umacron" format="2">
+  <advance width="1279"/>
+  <unicode hex="016B"/>
+  <anchor x="611" y="0" name="bottom"/>
+  <anchor x="952" y="0" name="ogonek"/>
+  <anchor x="633" y="1447" name="top"/>
+  <anchor x="1131" y="1031" name="topright"/>
+  <anchor x="635" y="0" name="cedilla"/>
+  <outline>
+    <component base="u"/>
+    <component base="macroncomb" xOffset="652" yOffset="55"/>
+  </outline>
+</glyph>

@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Theta" format="2">
+  <advance width="1606"/>
+  <unicode hex="0398"/>
+  <anchor x="954" y="1430" name="top"/>
+  <anchor x="715" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="780" y="-26" type="qcurve" smooth="yes"/>
+      <point x="927" y="-26"/>
+      <point x="1183" y="69"/>
+      <point x="1393" y="252"/>
+      <point x="1530" y="500"/>
+      <point x="1555" y="650" type="qcurve" smooth="yes"/>
+      <point x="1583" y="818"/>
+      <point x="1510" y="1112"/>
+      <point x="1325" y="1343"/>
+      <point x="1058" y="1466"/>
+      <point x="890" y="1466" type="qcurve" smooth="yes"/>
+      <point x="745" y="1466"/>
+      <point x="491" y="1373"/>
+      <point x="281" y="1190"/>
+      <point x="141" y="941"/>
+      <point x="116" y="791" type="qcurve" smooth="yes"/>
+      <point x="88" y="623"/>
+      <point x="163" y="320"/>
+      <point x="349" y="94"/>
+      <point x="616" y="-26"/>
+    </contour>
+    <contour>
+      <point x="798" y="229" type="qcurve" smooth="yes"/>
+      <point x="691" y="229"/>
+      <point x="519" y="306"/>
+      <point x="402" y="453"/>
+      <point x="358" y="649"/>
+      <point x="377" y="763" type="qcurve" smooth="yes"/>
+      <point x="394" y="865"/>
+      <point x="484" y="1032"/>
+      <point x="617" y="1151"/>
+      <point x="781" y="1211"/>
+      <point x="875" y="1211" type="qcurve" smooth="yes"/>
+      <point x="981" y="1211"/>
+      <point x="1152" y="1133"/>
+      <point x="1268" y="984"/>
+      <point x="1311" y="789"/>
+      <point x="1292" y="675" type="qcurve" smooth="yes"/>
+      <point x="1269" y="537"/>
+      <point x="1130" y="337"/>
+      <point x="923" y="229"/>
+    </contour>
+    <contour>
+      <point x="340" y="596" type="line"/>
+      <point x="1287" y="596" type="line"/>
+      <point x="1329" y="844" type="line"/>
+      <point x="382" y="844" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

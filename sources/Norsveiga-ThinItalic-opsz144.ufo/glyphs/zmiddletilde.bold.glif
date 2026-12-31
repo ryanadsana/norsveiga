@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zmiddletilde.bold" format="2">
+  <advance width="1015"/>
+  <anchor x="611" y="1038" name="top"/>
+  <anchor x="437" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="262" y="410" type="line"/>
+      <point x="267" y="440"/>
+      <point x="302" y="506"/>
+      <point x="357" y="551"/>
+      <point x="391" y="552" type="qcurve" smooth="yes"/>
+      <point x="436" y="551"/>
+      <point x="489" y="508"/>
+      <point x="516" y="480" type="qcurve" smooth="yes"/>
+      <point x="549" y="445"/>
+      <point x="614" y="396"/>
+      <point x="671" y="396" type="qcurve" smooth="yes"/>
+      <point x="721" y="396"/>
+      <point x="796" y="454"/>
+      <point x="844" y="542"/>
+      <point x="851" y="586" type="qcurve"/>
+      <point x="808" y="586" type="line"/>
+      <point x="803" y="556"/>
+      <point x="768" y="490"/>
+      <point x="713" y="445"/>
+      <point x="679" y="444" type="qcurve" smooth="yes"/>
+      <point x="634" y="445"/>
+      <point x="581" y="488"/>
+      <point x="554" y="516" type="qcurve" smooth="yes"/>
+      <point x="521" y="551"/>
+      <point x="456" y="600"/>
+      <point x="399" y="600" type="qcurve" smooth="yes"/>
+      <point x="349" y="600"/>
+      <point x="274" y="542"/>
+      <point x="227" y="454"/>
+      <point x="219" y="410" type="qcurve"/>
+    </contour>
+    <component base="z"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

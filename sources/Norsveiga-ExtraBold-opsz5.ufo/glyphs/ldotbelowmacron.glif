@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ldotbelowmacron" format="2">
+  <advance width="720"/>
+  <unicode hex="1E39"/>
+  <anchor x="366" y="-438" name="bottom"/>
+  <anchor x="347" y="6" name="cedilla"/>
+  <anchor x="357" y="881" name="center"/>
+  <anchor x="511" y="0" name="ogonek"/>
+  <anchor x="358" y="1810" name="top"/>
+  <anchor x="661" y="1550" name="topright"/>
+  <outline>
+    <component base="l"/>
+    <component base="dotbelowcomb" xOffset="358" yOffset="-60"/>
+    <component base="macroncomb.case" xOffset="368" yOffset="171"/>
+  </outline>
+</glyph>

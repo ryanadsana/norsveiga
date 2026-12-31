@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="adotbelow" format="2">
+  <advance width="1107"/>
+  <unicode hex="1EA1"/>
+  <anchor x="376" y="-333" name="bottom"/>
+  <anchor x="694" y="0" name="ogonek"/>
+  <anchor x="616" y="1050" name="top"/>
+  <anchor x="433" y="0" name="cedilla"/>
+  <outline>
+    <component base="a"/>
+    <component base="dotbelowcomb" xOffset="517" yOffset="-12"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

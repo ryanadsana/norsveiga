@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hturned.sc" format="2">
+  <advance width="897"/>
+  <anchor x="536" y="1047" name="top"/>
+  <anchor x="360" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="875" y="988" type="line"/>
+      <point x="707" y="988" type="line"/>
+      <point x="636" y="566" type="line"/>
+      <point x="626" y="507"/>
+      <point x="524" y="441"/>
+      <point x="442" y="441" type="qcurve" smooth="yes"/>
+      <point x="348" y="441"/>
+      <point x="261" y="531"/>
+      <point x="274" y="610" type="qcurve" smooth="yes"/>
+      <point x="336" y="988" type="line"/>
+      <point x="170" y="988" type="line"/>
+      <point x="103" y="588" type="line"/>
+      <point x="88" y="499"/>
+      <point x="149" y="369"/>
+      <point x="287" y="295"/>
+      <point x="375" y="295" type="qcurve" smooth="yes"/>
+      <point x="430" y="295"/>
+      <point x="526" y="324"/>
+      <point x="597" y="375"/>
+      <point x="633" y="420" type="qcurve"/>
+      <point x="612" y="420" type="line"/>
+      <point x="541" y="0" type="line"/>
+      <point x="708" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

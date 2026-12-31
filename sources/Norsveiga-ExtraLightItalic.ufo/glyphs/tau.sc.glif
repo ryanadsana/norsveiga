@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tau.sc" format="2">
+  <advance width="883"/>
+  <anchor x="539" y="1080" name="top"/>
+  <anchor x="358" y="0" name="bottom"/>
+  <anchor x="354" y="-3" name="cedilla"/>
+  <anchor x="428" y="465" name="center"/>
+  <anchor x="405" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="312" y="0" type="line"/>
+      <point x="402" y="0" type="line"/>
+      <point x="563" y="965" type="line"/>
+      <point x="473" y="965" type="line"/>
+    </contour>
+    <contour>
+      <point x="149" y="925" type="line"/>
+      <point x="877" y="925" type="line"/>
+      <point x="890" y="1006" type="line"/>
+      <point x="162" y="1006" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

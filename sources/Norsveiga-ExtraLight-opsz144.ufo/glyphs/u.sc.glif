@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="u.sc" format="2">
+  <advance width="1033"/>
+  <anchor x="517" y="1040" name="top"/>
+  <anchor x="517" y="0" name="bottom"/>
+  <anchor x="539" y="2" name="ogonek"/>
+  <anchor x="950" y="966" name="topright"/>
+  <anchor x="517" y="0" name="cedilla"/>
+  <outline>
+    <contour>
+      <point x="514" y="-18" type="qcurve" smooth="yes"/>
+      <point x="643" y="-18"/>
+      <point x="833" y="76"/>
+      <point x="935" y="251"/>
+      <point x="935" y="369" type="qcurve" smooth="yes"/>
+      <point x="935" y="966" type="line"/>
+      <point x="845" y="966" type="line"/>
+      <point x="845" y="367" type="line" smooth="yes"/>
+      <point x="845" y="223"/>
+      <point x="667" y="60"/>
+      <point x="513" y="60" type="qcurve" smooth="yes"/>
+      <point x="362" y="60"/>
+      <point x="189" y="225"/>
+      <point x="189" y="372" type="qcurve" smooth="yes"/>
+      <point x="189" y="966" type="line"/>
+      <point x="100" y="966" type="line"/>
+      <point x="100" y="355" type="line" smooth="yes"/>
+      <point x="100" y="245"/>
+      <point x="205" y="68"/>
+      <point x="386" y="-18"/>
+    </contour>
+  </outline>
+</glyph>

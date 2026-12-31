@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tau" format="2">
+  <advance width="1363"/>
+  <unicode hex="03A4"/>
+  <anchor x="679" y="0" name="bottom"/>
+  <anchor x="690" y="1" name="cedilla"/>
+  <anchor x="680" y="666" name="center"/>
+  <anchor x="759" y="0" name="ogonek"/>
+  <anchor x="681" y="1436" name="top"/>
+  <outline>
+    <component base="T"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

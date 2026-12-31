@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="udieresis" format="2">
+  <advance width="1417"/>
+  <unicode hex="00FC"/>
+  <anchor x="679" y="0" name="bottom"/>
+  <anchor x="1030" y="0" name="ogonek"/>
+  <anchor x="700" y="1683" name="top"/>
+  <anchor x="1212" y="1069" name="topright"/>
+  <anchor x="708" y="0" name="cedilla"/>
+  <outline>
+    <component base="u"/>
+    <component base="dieresiscomb" xOffset="708" yOffset="162"/>
+  </outline>
+</glyph>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zcircumflex" format="2">
+  <advance width="1204"/>
+  <unicode hex="1E91"/>
+  <anchor x="631" y="0" name="bottom"/>
+  <anchor x="1091" y="0" name="ogonek"/>
+  <anchor x="641" y="1497" name="top"/>
+  <outline>
+    <component base="z"/>
+    <component base="circumflexcomb" xOffset="630" yOffset="125"/>
+  </outline>
+</glyph>

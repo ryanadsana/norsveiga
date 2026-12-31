@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tcommaaccent" format="2">
+  <advance width="834"/>
+  <unicode hex="021B"/>
+  <anchor x="505" y="-572" name="bottom"/>
+  <anchor x="537" y="5" name="cedilla"/>
+  <anchor x="327" y="585" name="center"/>
+  <anchor x="326" y="1348" name="top"/>
+  <anchor x="633" y="1440" name="topright"/>
+  <outline>
+    <component base="t"/>
+    <component base="commaaccentcomb" xOffset="513" yOffset="-22"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="horiOld-coptic" format="2">
+  <advance width="1071"/>
+  <unicode hex="2CCD"/>
+  <anchor x="611" y="1088" name="top"/>
+  <anchor x="429" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="411" y="-19" type="qcurve" smooth="yes"/>
+      <point x="495" y="-19"/>
+      <point x="648" y="16"/>
+      <point x="791" y="81"/>
+      <point x="879" y="154"/>
+      <point x="928" y="235"/>
+      <point x="937" y="289" type="qcurve" smooth="yes"/>
+      <point x="946" y="343"/>
+      <point x="921" y="439"/>
+      <point x="844" y="528"/>
+      <point x="709" y="601"/>
+      <point x="525" y="641"/>
+      <point x="418" y="641" type="qcurve" smooth="yes"/>
+      <point x="348" y="641"/>
+      <point x="233" y="624"/>
+      <point x="124" y="587"/>
+      <point x="45" y="549" type="qcurve"/>
+      <point x="193" y="468" type="line"/>
+      <point x="223" y="480"/>
+      <point x="286" y="494"/>
+      <point x="363" y="501"/>
+      <point x="414" y="501" type="qcurve" smooth="yes"/>
+      <point x="505" y="501"/>
+      <point x="629" y="478"/>
+      <point x="716" y="435"/>
+      <point x="769" y="377"/>
+      <point x="789" y="325"/>
+      <point x="785" y="301" type="qcurve" smooth="yes"/>
+      <point x="781" y="277"/>
+      <point x="746" y="228"/>
+      <point x="686" y="183"/>
+      <point x="594" y="145"/>
+      <point x="487" y="128"/>
+      <point x="414" y="128" type="qcurve" smooth="yes"/>
+      <point x="349" y="128"/>
+      <point x="255" y="141"/>
+      <point x="177" y="169"/>
+      <point x="146" y="191" type="qcurve"/>
+      <point x="-14" y="117" type="line"/>
+      <point x="73" y="62"/>
+      <point x="200" y="6"/>
+      <point x="335" y="-19"/>
+    </contour>
+    <contour>
+      <point x="256" y="880" type="line"/>
+      <point x="906" y="880" type="line"/>
+      <point x="942" y="1029" type="line"/>
+      <point x="281" y="1029" type="line"/>
+    </contour>
+    <contour>
+      <point x="1088" y="1029" type="line"/>
+      <point x="869" y="1029" type="line"/>
+      <point x="277" y="548" type="line"/>
+      <point x="496" y="548" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

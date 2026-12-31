@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="raiseduparrowmod" format="2">
+  <advance width="649"/>
+  <unicode hex="A71B"/>
+  <outline>
+    <contour>
+      <point x="282" y="606" type="line"/>
+      <point x="367" y="606" type="line"/>
+      <point x="367" y="1374" type="line"/>
+      <point x="282" y="1374" type="line"/>
+    </contour>
+    <contour>
+      <point x="324" y="1440" type="line"/>
+      <point x="114" y="1229" type="line"/>
+      <point x="169" y="1175" type="line"/>
+      <point x="324" y="1330" type="line"/>
+      <point x="480" y="1175" type="line"/>
+      <point x="535" y="1229" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

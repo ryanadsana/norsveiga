@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sagittarius" format="2">
+  <advance width="1708"/>
+  <unicode hex="2650"/>
+  <anchor x="854" y="1437" name="top"/>
+  <anchor x="854" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="217" y="-54" type="line"/>
+      <point x="1582" y="1310" type="line"/>
+      <point x="1473" y="1419" type="line"/>
+      <point x="109" y="54" type="line"/>
+    </contour>
+    <contour>
+      <point x="1108" y="1289" type="line"/>
+      <point x="1603" y="1289" type="line"/>
+      <point x="1603" y="1440" type="line"/>
+      <point x="1108" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="1452" y="945" type="line"/>
+      <point x="1603" y="945" type="line"/>
+      <point x="1603" y="1440" type="line"/>
+      <point x="1452" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="339" y="752" type="line"/>
+      <point x="915" y="176" type="line"/>
+      <point x="1024" y="285" type="line"/>
+      <point x="448" y="861" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

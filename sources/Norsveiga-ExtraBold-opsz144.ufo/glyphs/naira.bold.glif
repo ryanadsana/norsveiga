@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="naira.bold" format="2">
+  <advance width="1512"/>
+  <anchor x="756" y="0" name="bottom"/>
+  <anchor x="1329" y="64" name="ogonek"/>
+  <anchor x="756" y="1423" name="top"/>
+  <outline>
+    <contour>
+      <point x="15" y="522" type="line"/>
+      <point x="1497" y="522" type="line"/>
+      <point x="1497" y="667" type="line"/>
+      <point x="15" y="667" type="line"/>
+    </contour>
+    <contour>
+      <point x="15" y="773" type="line"/>
+      <point x="1497" y="773" type="line"/>
+      <point x="1497" y="918" type="line"/>
+      <point x="15" y="918" type="line"/>
+    </contour>
+    <contour>
+      <point x="115" y="0" type="line"/>
+      <point x="412" y="0" type="line"/>
+      <point x="412" y="835" type="line"/>
+      <point x="413" y="834" type="line"/>
+      <point x="1397" y="-52" type="line"/>
+      <point x="1397" y="1440" type="line"/>
+      <point x="1101" y="1440" type="line"/>
+      <point x="1101" y="602" type="line"/>
+      <point x="1096" y="602" type="line"/>
+      <point x="115" y="1492" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

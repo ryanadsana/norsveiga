@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ndotbelow" format="2">
+  <advance width="1080"/>
+  <unicode hex="1E47"/>
+  <anchor x="440" y="-192" name="bottom"/>
+  <anchor x="733" y="0" name="ogonek"/>
+  <anchor x="672" y="1038" name="top"/>
+  <outline>
+    <component base="n"/>
+    <component base="dotbelowcomb" xOffset="562" yOffset="-12"/>
+  </outline>
+</glyph>

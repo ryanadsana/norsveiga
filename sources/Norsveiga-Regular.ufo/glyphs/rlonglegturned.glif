@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rlonglegturned" format="2">
+  <advance width="736"/>
+  <unicode hex="027A"/>
+  <anchor x="302" y="1086" name="top"/>
+  <anchor x="302" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="577" y="1550" type="line"/>
+      <point x="402" y="1550" type="line"/>
+      <point x="402" y="436" type="line" smooth="yes"/>
+      <point x="402" y="348"/>
+      <point x="334" y="229"/>
+      <point x="188" y="160"/>
+      <point x="81" y="160" type="qcurve" smooth="yes"/>
+      <point x="27" y="160" type="line"/>
+      <point x="27" y="-11" type="line"/>
+      <point x="122" y="-20"/>
+      <point x="283" y="22"/>
+      <point x="378" y="109"/>
+      <point x="412" y="192" type="qcurve"/>
+      <point x="412" y="160" type="line"/>
+      <point x="412" y="0" type="line"/>
+      <point x="577" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

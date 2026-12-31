@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Gestroke-cy" format="2">
+  <advance width="1140"/>
+  <unicode hex="0492"/>
+  <anchor x="664" y="1416" name="top"/>
+  <anchor x="427" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="96" y="0" type="line"/>
+      <point x="462" y="0" type="line"/>
+      <point x="702" y="1440" type="line"/>
+      <point x="336" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="276" y="1081" type="line"/>
+      <point x="1138" y="1081" type="line"/>
+      <point x="1198" y="1440" type="line"/>
+      <point x="336" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="-8" y="590" type="line"/>
+      <point x="763" y="590" type="line"/>
+      <point x="805" y="846" type="line"/>
+      <point x="35" y="846" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

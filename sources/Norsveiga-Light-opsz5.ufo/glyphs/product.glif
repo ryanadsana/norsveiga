@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="product" format="2">
+  <advance width="1539"/>
+  <unicode hex="220F"/>
+  <outline>
+    <contour>
+      <point x="1030" y="-453" type="line"/>
+      <point x="1138" y="-453" type="line"/>
+      <point x="1138" y="1469" type="line"/>
+      <point x="1030" y="1469" type="line"/>
+    </contour>
+    <contour>
+      <point x="402" y="-453" type="line"/>
+      <point x="511" y="-453" type="line"/>
+      <point x="511" y="1469" type="line"/>
+      <point x="402" y="1469" type="line"/>
+    </contour>
+    <contour>
+      <point x="165" y="1365" type="line"/>
+      <point x="1375" y="1365" type="line"/>
+      <point x="1375" y="1469" type="line"/>
+      <point x="165" y="1469" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lmacronbelow" format="2">
+  <advance width="750"/>
+  <unicode hex="1E3B"/>
+  <anchor x="382" y="-388" name="bottom"/>
+  <anchor x="358" y="8" name="cedilla"/>
+  <anchor x="372" y="881" name="center"/>
+  <anchor x="543" y="0" name="ogonek"/>
+  <anchor x="373" y="1550" name="top"/>
+  <anchor x="705" y="1550" name="topright"/>
+  <outline>
+    <component base="l"/>
+    <component base="macronbelowcomb" xOffset="366" yOffset="-60"/>
+  </outline>
+</glyph>

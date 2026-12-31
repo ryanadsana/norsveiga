@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Rdotbelowmacron" format="2">
+  <advance width="1278"/>
+  <unicode hex="1E5C"/>
+  <anchor x="516" y="-205" name="bottom"/>
+  <anchor x="884" y="0" name="ogonek"/>
+  <anchor x="723" y="1582" name="top"/>
+  <outline>
+    <component base="R"/>
+    <component base="dotbelowcomb" xOffset="633" yOffset="-60"/>
+    <component base="macroncomb.case" xOffset="552" yOffset="46"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

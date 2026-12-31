@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dmacronbelow.sc" format="2">
+  <advance width="1066"/>
+  <anchor x="565" y="1078" name="top"/>
+  <anchor x="559" y="-116" name="bottom"/>
+  <anchor x="488" y="498" name="center"/>
+  <outline>
+    <component base="d.sc"/>
+    <component base="macronbelowcomb" xOffset="558" yOffset="-22"/>
+  </outline>
+</glyph>

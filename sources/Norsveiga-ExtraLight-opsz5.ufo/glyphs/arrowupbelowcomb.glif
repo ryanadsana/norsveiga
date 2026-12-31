@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="arrowupbelowcomb" format="2">
+  <unicode hex="034E"/>
+  <anchor x="0" y="60" name="_bottom"/>
+  <anchor x="0" y="-316" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="-34" y="-376" type="line"/>
+      <point x="34" y="-376" type="line"/>
+      <point x="34" y="-147" type="line"/>
+      <point x="-34" y="-147" type="line"/>
+    </contour>
+    <contour>
+      <point x="0" y="-79" type="line"/>
+      <point x="-111" y="-179" type="line"/>
+      <point x="-66" y="-229" type="line"/>
+      <point x="0" y="-170" type="line"/>
+      <point x="66" y="-229" type="line"/>
+      <point x="111" y="-179" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

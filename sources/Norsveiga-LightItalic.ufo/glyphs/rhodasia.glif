@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rhodasia" format="2">
+  <advance width="1248"/>
+  <unicode hex="1FE5"/>
+  <anchor x="823" y="1525" name="top"/>
+  <anchor x="568" y="0" name="bottom"/>
+  <outline>
+    <component base="rho"/>
+    <component base="commareversedabovecomb" xOffset="578" yOffset="55"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

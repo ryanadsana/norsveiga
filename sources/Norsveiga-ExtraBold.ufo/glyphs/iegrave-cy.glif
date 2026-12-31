@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iegrave-cy" format="2">
+  <advance width="1246"/>
+  <unicode hex="0450"/>
+  <anchor x="646" y="0" name="bottom"/>
+  <anchor x="702" y="12" name="ogonek"/>
+  <anchor x="633" y="1369" name="top"/>
+  <anchor x="618" y="0" name="cedilla"/>
+  <outline>
+    <component base="ie-cy"/>
+    <component base="gravecomb" xOffset="643" yOffset="55"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

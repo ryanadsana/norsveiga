@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="drachma-greek" format="2">
+  <advance width="1371"/>
+  <unicode hex="1017B"/>
+  <anchor x="686" y="1376" name="top"/>
+  <anchor x="686" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="1190" y="1224" type="line"/>
+      <point x="939" y="1224" type="line"/>
+      <point x="138" y="720" type="line"/>
+      <point x="939" y="216" type="line"/>
+      <point x="1190" y="216" type="line"/>
+      <point x="389" y="720" type="line"/>
+    </contour>
+    <contour>
+      <point x="921" y="720" type="qcurve" smooth="yes"/>
+      <point x="921" y="742"/>
+      <point x="904" y="782"/>
+      <point x="874" y="812"/>
+      <point x="834" y="829"/>
+      <point x="812" y="829" type="qcurve" smooth="yes"/>
+      <point x="790" y="829"/>
+      <point x="750" y="812"/>
+      <point x="720" y="782"/>
+      <point x="703" y="742"/>
+      <point x="703" y="720" type="qcurve" smooth="yes"/>
+      <point x="703" y="698"/>
+      <point x="720" y="658"/>
+      <point x="750" y="628"/>
+      <point x="790" y="611"/>
+      <point x="812" y="611" type="qcurve" smooth="yes"/>
+      <point x="834" y="611"/>
+      <point x="874" y="628"/>
+      <point x="904" y="658"/>
+      <point x="921" y="698"/>
+    </contour>
+  </outline>
+</glyph>

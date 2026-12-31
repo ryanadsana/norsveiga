@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="odieresis" format="2">
+  <advance width="1237"/>
+  <unicode hex="00F6"/>
+  <anchor x="615" y="0" name="bottom"/>
+  <anchor x="638" y="0" name="cedilla"/>
+  <anchor x="613" y="513" name="center"/>
+  <anchor x="639" y="0" name="ogonek"/>
+  <anchor x="618" y="1605" name="top"/>
+  <anchor x="978" y="1031" name="topright"/>
+  <outline>
+    <component base="o"/>
+    <component base="dieresiscomb" xOffset="617" yOffset="55"/>
+  </outline>
+</glyph>

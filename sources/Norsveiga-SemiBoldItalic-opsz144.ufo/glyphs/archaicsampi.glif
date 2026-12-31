@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="archaicsampi" format="2">
+  <advance width="1002"/>
+  <unicode hex="0373"/>
+  <anchor x="609" y="1053" name="top"/>
+  <anchor x="433" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="290" y="0" type="line"/>
+      <point x="540" y="0" type="line"/>
+      <point x="690" y="902" type="line"/>
+      <point x="440" y="902" type="line"/>
+    </contour>
+    <contour>
+      <point x="95" y="796" type="line"/>
+      <point x="996" y="796" type="line"/>
+      <point x="1032" y="1009" type="line"/>
+      <point x="130" y="1009" type="line"/>
+    </contour>
+    <contour>
+      <point x="71" y="652" type="line"/>
+      <point x="296" y="652" type="line"/>
+      <point x="355" y="1009" type="line"/>
+      <point x="130" y="1009" type="line"/>
+    </contour>
+    <contour>
+      <point x="747" y="652" type="line"/>
+      <point x="972" y="652" type="line"/>
+      <point x="1032" y="1009" type="line"/>
+      <point x="807" y="1009" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

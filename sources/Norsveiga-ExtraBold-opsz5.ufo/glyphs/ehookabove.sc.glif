@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ehookabove.sc" format="2">
+  <advance width="1029"/>
+  <anchor x="538" y="1605" name="top"/>
+  <anchor x="521" y="0" name="bottom"/>
+  <anchor x="713" y="0" name="ogonek"/>
+  <anchor x="521" y="0" name="cedilla"/>
+  <outline>
+    <component base="e.sc"/>
+    <component base="hookabovecomb" xOffset="524" yOffset="135"/>
+  </outline>
+</glyph>

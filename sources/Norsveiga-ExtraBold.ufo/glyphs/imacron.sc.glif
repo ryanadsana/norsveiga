@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="imacron.sc" format="2">
+  <advance width="544"/>
+  <anchor x="266" y="1447" name="top"/>
+  <anchor x="271" y="0" name="bottom"/>
+  <anchor x="146" y="0" name="ogonek"/>
+  <anchor x="271" y="0" name="cedilla"/>
+  <outline>
+    <component base="i.sc"/>
+    <component base="macroncomb" xOffset="285" yOffset="55"/>
+  </outline>
+</glyph>

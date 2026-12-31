@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ucaron" format="2">
+  <advance width="1219"/>
+  <unicode hex="01D4"/>
+  <anchor x="507" y="0" name="bottom"/>
+  <anchor x="730" y="0" name="ogonek"/>
+  <anchor x="762" y="1477" name="top"/>
+  <anchor x="1087" y="1068" name="topright"/>
+  <anchor x="519" y="0" name="cedilla"/>
+  <outline>
+    <component base="u"/>
+    <component base="caroncomb" xOffset="620" yOffset="115"/>
+  </outline>
+</glyph>

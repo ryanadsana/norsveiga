@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="AE" format="2">
+  <advance width="2027"/>
+  <unicode hex="00C6"/>
+  <anchor x="1146" y="0" name="bottom"/>
+  <anchor x="1773" y="0" name="ogonek"/>
+  <anchor x="1162" y="1436" name="top"/>
+  <outline>
+    <contour>
+      <point x="-21" y="0" type="line"/>
+      <point x="240" y="0" type="line"/>
+      <point x="552" y="425" type="line"/>
+      <point x="596" y="505" type="line"/>
+      <point x="1056" y="1147" type="line"/>
+      <point x="1099" y="1245" type="line"/>
+      <point x="1098" y="1343" type="line"/>
+      <point x="1053" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="390" y="377" type="line"/>
+      <point x="1180" y="377" type="line"/>
+      <point x="1180" y="572" type="line"/>
+      <point x="508" y="572" type="line"/>
+    </contour>
+    <contour>
+      <point x="1053" y="0" type="line"/>
+      <point x="1881" y="0" type="line"/>
+      <point x="1881" y="195" type="line"/>
+      <point x="1262" y="195" type="line"/>
+      <point x="1262" y="636" type="line"/>
+      <point x="1867" y="636" type="line"/>
+      <point x="1867" y="831" type="line"/>
+      <point x="1262" y="831" type="line"/>
+      <point x="1262" y="1245" type="line"/>
+      <point x="1877" y="1245" type="line"/>
+      <point x="1877" y="1440" type="line"/>
+      <point x="1053" y="1440" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

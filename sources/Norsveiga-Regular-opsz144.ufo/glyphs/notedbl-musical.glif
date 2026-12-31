@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="notedbl-musical" format="2">
+  <advance width="1587"/>
+  <unicode hex="266B"/>
+  <outline>
+    <contour>
+      <point x="503" y="1168" type="line"/>
+      <point x="1415" y="1302" type="line"/>
+      <point x="1415" y="1466" type="line"/>
+      <point x="503" y="1332" type="line"/>
+    </contour>
+    <contour>
+      <point x="373" y="-118" type="qcurve" smooth="yes"/>
+      <point x="438" y="-108"/>
+      <point x="548" y="-48"/>
+      <point x="613" y="36"/>
+      <point x="613" y="79" type="qcurve" smooth="yes"/>
+      <point x="613" y="142"/>
+      <point x="472" y="211"/>
+      <point x="373" y="196" type="qcurve" smooth="yes"/>
+      <point x="307" y="186"/>
+      <point x="196" y="128"/>
+      <point x="131" y="44"/>
+      <point x="131" y="2" type="qcurve" smooth="yes"/>
+      <point x="131" y="-62"/>
+      <point x="275" y="-133"/>
+    </contour>
+    <contour>
+      <point x="503" y="78" type="line"/>
+      <point x="613" y="78" type="line"/>
+      <point x="613" y="1252" type="line"/>
+      <point x="503" y="1252" type="line"/>
+    </contour>
+    <contour>
+      <point x="1175" y="-22" type="qcurve" smooth="yes"/>
+      <point x="1240" y="-12"/>
+      <point x="1350" y="48"/>
+      <point x="1415" y="132"/>
+      <point x="1415" y="175" type="qcurve" smooth="yes"/>
+      <point x="1415" y="238"/>
+      <point x="1274" y="307"/>
+      <point x="1175" y="292" type="qcurve" smooth="yes"/>
+      <point x="1109" y="282"/>
+      <point x="998" y="224"/>
+      <point x="933" y="140"/>
+      <point x="933" y="98" type="qcurve" smooth="yes"/>
+      <point x="933" y="34"/>
+      <point x="1077" y="-37"/>
+    </contour>
+    <contour>
+      <point x="1305" y="174" type="line"/>
+      <point x="1415" y="174" type="line"/>
+      <point x="1415" y="1372" type="line"/>
+      <point x="1305" y="1372" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

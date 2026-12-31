@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="thespianonethousand-ancientGreek" format="2">
+  <advance width="1812"/>
+  <unicode hex="10171"/>
+  <anchor x="1057" y="1430" name="top"/>
+  <anchor x="819" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="688" y="0" type="line"/>
+      <point x="949" y="0" type="line"/>
+      <point x="1189" y="1440" type="line"/>
+      <point x="928" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="570" y="1440" type="line"/>
+      <point x="223" y="1440" type="line"/>
+      <point x="920" y="604" type="line"/>
+      <point x="1894" y="1440" type="line"/>
+      <point x="1548" y="1440" type="line"/>
+      <point x="977" y="951" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

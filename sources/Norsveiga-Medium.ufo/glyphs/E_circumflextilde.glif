@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ecircumflextilde" format="2">
+  <advance width="1145"/>
+  <unicode hex="1EC4"/>
+  <anchor x="625" y="0" name="bottom"/>
+  <anchor x="829" y="0" name="ogonek"/>
+  <anchor x="604" y="2063" name="top"/>
+  <anchor x="625" y="0" name="cedilla"/>
+  <outline>
+    <component base="E"/>
+    <component base="circumflexcomb.case" xOffset="607" yOffset="21"/>
+    <component base="tildecomb.case" xOffset="614" yOffset="354"/>
+  </outline>
+</glyph>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upsilonmacron" format="2">
+  <advance width="1391"/>
+  <unicode hex="1FE1"/>
+  <anchor x="843" y="1463" name="top"/>
+  <anchor x="605" y="0" name="bottom"/>
+  <outline>
+    <component base="upsilon"/>
+    <component base="macroncomb" xOffset="719" yOffset="55"/>
+  </outline>
+</glyph>

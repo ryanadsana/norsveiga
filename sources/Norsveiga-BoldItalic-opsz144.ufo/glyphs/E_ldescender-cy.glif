@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eldescender-cy" format="2">
+  <advance width="1434"/>
+  <unicode hex="052E"/>
+  <anchor x="848" y="1426" name="top"/>
+  <anchor x="609" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="22" y="0" type="line"/>
+      <point x="315" y="0" type="line"/>
+      <point x="733" y="1440" type="line"/>
+      <point x="441" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="395" y="1162" type="line"/>
+      <point x="1391" y="1162" type="line"/>
+      <point x="1437" y="1440" type="line"/>
+      <point x="442" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="909" y="0" type="line"/>
+      <point x="1197" y="0" type="line"/>
+      <point x="1437" y="1440" type="line"/>
+      <point x="1149" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="856" y="-317" type="line"/>
+      <point x="1144" y="-317" type="line"/>
+      <point x="1226" y="173" type="line"/>
+      <point x="938" y="173" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

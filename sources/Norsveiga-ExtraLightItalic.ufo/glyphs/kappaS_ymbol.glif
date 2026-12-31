@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kappaSymbol" format="2">
+  <advance width="1161"/>
+  <unicode hex="03F0"/>
+  <anchor x="677" y="1080" name="top"/>
+  <anchor x="497" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="132" y="1017" type="line"/>
+      <point x="113" y="908" type="line"/>
+      <point x="205" y="908" type="line"/>
+      <point x="226" y="908"/>
+      <point x="243" y="900" type="qcurve" smooth="yes"/>
+      <point x="262" y="891"/>
+      <point x="274" y="875" type="qcurve" smooth="yes"/>
+      <point x="725" y="284" type="line"/>
+      <point x="751" y="251"/>
+      <point x="790" y="233" type="qcurve" smooth="yes"/>
+      <point x="829" y="215"/>
+      <point x="875" y="215" type="qcurve" smooth="yes"/>
+      <point x="951" y="215" type="line"/>
+      <point x="969" y="324" type="line"/>
+      <point x="894" y="324" type="line" smooth="yes"/>
+      <point x="873" y="324"/>
+      <point x="855" y="332" type="qcurve" smooth="yes"/>
+      <point x="837" y="340"/>
+      <point x="826" y="357" type="qcurve"/>
+      <point x="372" y="948" type="line" smooth="yes"/>
+      <point x="347" y="980"/>
+      <point x="307" y="999" type="qcurve" smooth="yes"/>
+      <point x="269" y="1017"/>
+      <point x="223" y="1017" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="1197" y="982" type="line"/>
+      <point x="1116" y="1020" type="line"/>
+      <point x="84" y="24" type="line"/>
+      <point x="165" y="-14" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="oogonekmacron.sc" format="2">
+  <advance width="1283"/>
+  <anchor x="638" y="1436" name="top"/>
+  <anchor x="642" y="0" name="bottom"/>
+  <anchor x="656" y="0" name="cedilla"/>
+  <anchor x="656" y="530" name="center"/>
+  <anchor x="663" y="0" name="ogonek"/>
+  <anchor x="981" y="1059" name="topright"/>
+  <outline>
+    <component base="o.sc"/>
+    <component base="ogonekcomb" xOffset="641" yOffset="32"/>
+    <component base="macroncomb" xOffset="654" yOffset="55"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

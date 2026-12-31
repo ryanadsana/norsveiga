@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Te-cy" format="2">
+  <advance width="1175"/>
+  <unicode hex="0422"/>
+  <anchor x="587" y="0" name="bottom"/>
+  <anchor x="595" y="-4" name="cedilla"/>
+  <anchor x="587" y="666" name="center"/>
+  <anchor x="659" y="0" name="ogonek"/>
+  <anchor x="585" y="1450" name="top"/>
+  <outline>
+    <component base="T"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

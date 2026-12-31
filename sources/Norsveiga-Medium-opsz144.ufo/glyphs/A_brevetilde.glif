@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Abrevetilde" format="2">
+  <advance width="1317"/>
+  <unicode hex="1EB4"/>
+  <anchor x="658" y="0" name="bottom"/>
+  <anchor x="1143" y="0" name="ogonek"/>
+  <anchor x="655" y="2013" name="top"/>
+  <anchor x="667" y="0" name="cedilla"/>
+  <outline>
+    <component base="A"/>
+    <component base="brevecomb.case" xOffset="664" yOffset="-3"/>
+    <component base="tildecomb.case" xOffset="665" yOffset="302"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

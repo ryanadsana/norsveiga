@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="alphapsili.sc" format="2">
+  <advance width="1046"/>
+  <anchor x="523" y="1531" name="top"/>
+  <anchor x="523" y="0" name="bottom"/>
+  <anchor x="925" y="0" name="ogonek"/>
+  <outline>
+    <component base="alpha.sc"/>
+    <component base="commaabovecomb" xOffset="523" yOffset="115"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

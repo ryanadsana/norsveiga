@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="pisces" format="2">
+  <advance width="1966"/>
+  <unicode hex="2653"/>
+  <anchor x="983" y="1424" name="top"/>
+  <anchor x="983" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="215" y="181" type="qcurve"/>
+      <point x="371" y="34" type="line"/>
+      <point x="548" y="222"/>
+      <point x="612" y="471" type="qcurve"/>
+      <point x="676" y="720"/>
+      <point x="612" y="969" type="qcurve"/>
+      <point x="548" y="1218"/>
+      <point x="371" y="1406" type="qcurve"/>
+      <point x="215" y="1259" type="line"/>
+      <point x="355" y="1111"/>
+      <point x="405" y="916" type="qcurve"/>
+      <point x="455" y="720"/>
+      <point x="405" y="524" type="qcurve"/>
+      <point x="355" y="329"/>
+    </contour>
+    <contour>
+      <point x="1595" y="34" type="qcurve"/>
+      <point x="1751" y="181" type="line"/>
+      <point x="1613" y="328"/>
+      <point x="1562" y="524" type="qcurve"/>
+      <point x="1511" y="720"/>
+      <point x="1562" y="916" type="qcurve"/>
+      <point x="1613" y="1112"/>
+      <point x="1751" y="1259" type="qcurve"/>
+      <point x="1595" y="1406" type="line"/>
+      <point x="1418" y="1218"/>
+      <point x="1354" y="969" type="qcurve"/>
+      <point x="1290" y="720"/>
+      <point x="1354" y="471" type="qcurve"/>
+      <point x="1418" y="222"/>
+    </contour>
+    <contour>
+      <point x="321" y="612" type="line"/>
+      <point x="1645" y="612" type="line"/>
+      <point x="1645" y="828" type="line"/>
+      <point x="321" y="828" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

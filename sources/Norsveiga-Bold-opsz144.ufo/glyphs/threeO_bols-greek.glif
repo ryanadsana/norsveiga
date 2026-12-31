@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="threeObols-greek" format="2">
+  <advance width="1162"/>
+  <unicode hex="1017E"/>
+  <anchor x="581" y="1427" name="top"/>
+  <anchor x="581" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="123" y="0" type="line"/>
+      <point x="413" y="0" type="line"/>
+      <point x="413" y="955" type="line" smooth="yes"/>
+      <point x="413" y="1027"/>
+      <point x="455" y="1082" type="qcurve" smooth="yes"/>
+      <point x="497" y="1137"/>
+      <point x="563" y="1155" type="qcurve" smooth="yes"/>
+      <point x="629" y="1173"/>
+      <point x="687" y="1148" type="qcurve" smooth="yes"/>
+      <point x="752" y="1120"/>
+      <point x="786" y="1061" type="qcurve"/>
+      <point x="1039" y="1196" type="line"/>
+      <point x="958" y="1339"/>
+      <point x="803" y="1403" type="qcurve" smooth="yes"/>
+      <point x="648" y="1467"/>
+      <point x="485" y="1423" type="qcurve" smooth="yes"/>
+      <point x="322" y="1379"/>
+      <point x="222" y="1248" type="qcurve" smooth="yes"/>
+      <point x="123" y="1118"/>
+      <point x="123" y="954" type="qcurve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

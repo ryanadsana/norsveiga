@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="saturn" format="2">
+  <advance width="1396"/>
+  <unicode hex="2644"/>
+  <anchor x="698" y="1431" name="top"/>
+  <anchor x="698" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="445" y="-86" type="line"/>
+      <point x="634" y="-86" type="line"/>
+      <point x="634" y="1440" type="line"/>
+      <point x="445" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="185" y="1123" type="line"/>
+      <point x="761" y="1123" type="line"/>
+      <point x="761" y="1313" type="line"/>
+      <point x="185" y="1313" type="line"/>
+    </contour>
+    <contour>
+      <point x="457" y="623" type="qcurve"/>
+      <point x="621" y="529" type="line"/>
+      <point x="667" y="606"/>
+      <point x="755" y="622" type="qcurve"/>
+      <point x="843" y="638"/>
+      <point x="911" y="581" type="qcurve"/>
+      <point x="982" y="522"/>
+      <point x="982" y="432" type="qcurve"/>
+      <point x="982" y="260" type="line"/>
+      <point x="982" y="176"/>
+      <point x="1025" y="105" type="qcurve"/>
+      <point x="1068" y="33"/>
+      <point x="1142" y="-6" type="qcurve"/>
+      <point x="1230" y="161" type="line"/>
+      <point x="1203" y="175"/>
+      <point x="1187" y="202" type="qcurve"/>
+      <point x="1171" y="228"/>
+      <point x="1171" y="260" type="qcurve"/>
+      <point x="1171" y="431" type="line"/>
+      <point x="1171" y="610"/>
+      <point x="1035" y="725" type="qcurve"/>
+      <point x="899" y="840"/>
+      <point x="723" y="809" type="qcurve"/>
+      <point x="547" y="778"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

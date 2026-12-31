@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="troezenianfiftyalternateform-ancientGreek" format="2">
+  <advance width="1655"/>
+  <unicode hex="10167"/>
+  <anchor x="828" y="1420" name="top"/>
+  <anchor x="828" y="20" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="131" y="0" type="line"/>
+      <point x="452" y="0" type="line"/>
+      <point x="452" y="1440" type="line"/>
+      <point x="131" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="131" y="1130" type="line"/>
+      <point x="1524" y="1130" type="line"/>
+      <point x="1524" y="1440" type="line"/>
+      <point x="131" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="1203" y="835" type="line"/>
+      <point x="1524" y="835" type="line"/>
+      <point x="1524" y="1440" type="line"/>
+      <point x="1203" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="623" y="1043" type="line"/>
+      <point x="623" y="919" type="line"/>
+      <point x="734" y="919" type="line"/>
+      <point x="628" y="814" type="line"/>
+      <point x="734" y="708" type="line"/>
+      <point x="623" y="708" type="line"/>
+      <point x="623" y="584" type="line"/>
+      <point x="1033" y="584" type="line"/>
+      <point x="803" y="814" type="line"/>
+      <point x="1033" y="1043" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

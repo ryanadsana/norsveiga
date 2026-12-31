@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ohorndotbelow" format="2">
+  <advance width="1612"/>
+  <unicode hex="1EE2"/>
+  <anchor x="816" y="-445" name="bottom"/>
+  <anchor x="827" y="0" name="cedilla"/>
+  <anchor x="833" y="720" name="center"/>
+  <anchor x="836" y="0" name="ogonek"/>
+  <anchor x="808" y="1423" name="top"/>
+  <anchor x="1249" y="1440" name="topright"/>
+  <outline>
+    <component base="O"/>
+    <component base="horncomb.case" xOffset="842" yOffset="-27"/>
+    <component base="dotbelowcomb" xOffset="808" yOffset="-12"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uhungarumlaut-cy" format="2">
+  <advance width="1059"/>
+  <unicode hex="04F3"/>
+  <anchor x="728" y="0" name="bottom"/>
+  <anchor x="681" y="1489" name="top"/>
+  <anchor x="367" y="0" name="ogonek"/>
+  <outline>
+    <component base="u-cy"/>
+    <component base="hungarumlautcomb" xOffset="530" yOffset="115"/>
+  </outline>
+</glyph>

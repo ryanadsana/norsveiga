@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lambdastroke-latin" format="2">
+  <advance width="1378"/>
+  <unicode hex="A7DC"/>
+  <anchor x="688" y="1423" name="top"/>
+  <anchor x="688" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="-23" y="0" type="line"/>
+      <point x="292" y="0" type="line"/>
+      <point x="690" y="915" type="line"/>
+      <point x="1087" y="0" type="line"/>
+      <point x="1399" y="0" type="line"/>
+      <point x="688" y="1492" type="line"/>
+    </contour>
+    <contour>
+      <point x="120" y="342" type="line"/>
+      <point x="716" y="669" type="line"/>
+      <point x="656" y="778" type="line"/>
+      <point x="60" y="451" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

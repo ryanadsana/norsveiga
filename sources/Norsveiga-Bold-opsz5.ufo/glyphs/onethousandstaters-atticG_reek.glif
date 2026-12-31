@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="onethousandstaters-atticGreek" format="2">
+  <advance width="1524"/>
+  <unicode hex="10154"/>
+  <anchor x="762" y="1427" name="top"/>
+  <anchor x="762" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="1065" y="0" type="line"/>
+      <point x="1409" y="0" type="line"/>
+      <point x="475" y="1440" type="line"/>
+      <point x="135" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="113" y="0" type="line"/>
+      <point x="451" y="0" type="line"/>
+      <point x="1385" y="1440" type="line"/>
+      <point x="1055" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="631" y="-58" type="line"/>
+      <point x="778" y="-245" type="line"/>
+      <point x="631" y="-432" type="line"/>
+      <point x="893" y="-432" type="line"/>
+      <point x="893" y="-331" type="line"/>
+      <point x="839" y="-331" type="line"/>
+      <point x="906" y="-245" type="line"/>
+      <point x="839" y="-159" type="line"/>
+      <point x="893" y="-159" type="line"/>
+      <point x="893" y="-58" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Hdotaccent" format="2">
+  <advance width="1608"/>
+  <unicode hex="1E22"/>
+  <anchor x="805" y="0" name="bottom"/>
+  <anchor x="837" y="-16" name="ogonek"/>
+  <anchor x="803" y="1661" name="top"/>
+  <outline>
+    <component base="H"/>
+    <component base="dotaccentcomb.case" xOffset="803" yOffset="71"/>
+  </outline>
+</glyph>

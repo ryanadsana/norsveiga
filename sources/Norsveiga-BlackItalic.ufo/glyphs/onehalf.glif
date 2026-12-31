@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="onehalf" format="2">
+  <advance width="2119"/>
+  <unicode hex="00BD"/>
+  <anchor x="386" y="432" name="bottom"/>
+  <outline>
+    <component base="one.numr"/>
+    <component base="fraction" xOffset="584"/>
+    <component base="two.dnom" xOffset="1172"/>
+  </outline>
+</glyph>

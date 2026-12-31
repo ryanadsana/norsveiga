@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ballotBoxWithX" format="2">
+  <advance width="1832"/>
+  <unicode hex="2612"/>
+  <anchor x="910" y="720" name="center"/>
+  <outline>
+    <contour>
+      <point x="1287" y="290" type="line"/>
+      <point x="1340" y="346" type="line"/>
+      <point x="539" y="1149" type="line"/>
+      <point x="485" y="1095" type="line"/>
+    </contour>
+    <contour>
+      <point x="539" y="291" type="line"/>
+      <point x="1339" y="1094" type="line"/>
+      <point x="1286" y="1150" type="line"/>
+      <point x="485" y="345" type="line"/>
+    </contour>
+    <component base="whiteSquare" xOffset="15"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="etavariaypogegrammeni.sc" format="2">
+  <advance width="1288"/>
+  <anchor x="640" y="1407" name="top"/>
+  <anchor x="643" y="-435" name="bottom"/>
+  <anchor x="668" y="-12" name="ogonek"/>
+  <outline>
+    <component base="eta.sc"/>
+    <component base="gravecomb" xOffset="648" yOffset="129"/>
+    <component base="ypogegrammenicomb" xOffset="643" yOffset="-103"/>
+  </outline>
+</glyph>

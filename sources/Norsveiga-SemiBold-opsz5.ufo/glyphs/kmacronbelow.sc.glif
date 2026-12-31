@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kmacronbelow.sc" format="2">
+  <advance width="1157"/>
+  <anchor x="637" y="1130" name="top"/>
+  <anchor x="641" y="-300" name="bottom"/>
+  <anchor x="881" y="0" name="ogonek"/>
+  <outline>
+    <component base="k.sc"/>
+    <component base="macronbelowcomb" xOffset="630" yOffset="-60"/>
+  </outline>
+</glyph>

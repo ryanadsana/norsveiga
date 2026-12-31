@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="pdotaccent.sc" format="2">
+  <advance width="827"/>
+  <anchor x="594" y="1396" name="top"/>
+  <anchor x="361" y="0" name="bottom"/>
+  <anchor x="184" y="0" name="ogonek"/>
+  <outline>
+    <component base="p.sc"/>
+    <component base="dotaccentcomb" xOffset="444" yOffset="-12"/>
+  </outline>
+</glyph>

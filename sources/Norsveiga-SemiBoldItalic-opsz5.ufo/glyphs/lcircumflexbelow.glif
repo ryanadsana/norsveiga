@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lcircumflexbelow" format="2">
+  <advance width="677"/>
+  <unicode hex="1E3D"/>
+  <anchor x="162" y="-499" name="bottom"/>
+  <anchor x="247" y="4" name="cedilla"/>
+  <anchor x="394" y="881" name="center"/>
+  <anchor x="372" y="0" name="ogonek"/>
+  <anchor x="508" y="1550" name="top"/>
+  <anchor x="761" y="1550" name="topright"/>
+  <outline>
+    <component base="l"/>
+    <component base="circumflexbelowcomb" xOffset="292" yOffset="-60"/>
+  </outline>
+</glyph>

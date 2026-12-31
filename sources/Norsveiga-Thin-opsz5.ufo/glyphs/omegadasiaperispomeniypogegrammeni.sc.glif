@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omegadasiaperispomeniypogegrammeni.sc" format="2">
+  <advance width="1349"/>
+  <anchor x="674" y="1803" name="top"/>
+  <anchor x="674" y="-400" name="bottom"/>
+  <outline>
+    <component base="omega.sc"/>
+    <component base="dasiaperispomenicomb" xOffset="674" yOffset="115"/>
+    <component base="ypogegrammenicomb" xOffset="674" yOffset="-103"/>
+  </outline>
+</glyph>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="etadasiaperispomeniypogegrammeni.sc" format="2">
+  <advance width="1163"/>
+  <anchor x="581" y="1979" name="top"/>
+  <anchor x="581" y="-424" name="bottom"/>
+  <anchor x="606" y="-12" name="ogonek"/>
+  <outline>
+    <component base="eta.sc"/>
+    <component base="dasiaperispomenicomb" xOffset="581" yOffset="55"/>
+    <component base="ypogegrammenicomb" xOffset="581" yOffset="-65"/>
+  </outline>
+</glyph>

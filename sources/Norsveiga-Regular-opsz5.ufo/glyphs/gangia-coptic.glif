@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gangia-coptic" format="2">
+  <advance width="1290"/>
+  <unicode hex="03EB"/>
+  <anchor x="646" y="1124" name="top"/>
+  <anchor x="646" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="945" y="0" type="line"/>
+      <point x="1134" y="0" type="line"/>
+      <point x="370" y="1068" type="line"/>
+      <point x="181" y="1068" type="line"/>
+    </contour>
+    <contour>
+      <point x="153" y="0" type="line"/>
+      <point x="343" y="0" type="line"/>
+      <point x="1114" y="1068" type="line"/>
+      <point x="923" y="1068" type="line"/>
+    </contour>
+    <contour>
+      <point x="106" y="0" type="line"/>
+      <point x="1185" y="0" type="line"/>
+      <point x="1185" y="159" type="line"/>
+      <point x="106" y="159" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

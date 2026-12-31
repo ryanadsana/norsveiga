@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Dcaron" format="2">
+  <advance width="1522"/>
+  <unicode hex="010E"/>
+  <anchor x="631" y="0" name="bottom"/>
+  <anchor x="714" y="718" name="center"/>
+  <anchor x="968" y="1724" name="top"/>
+  <outline>
+    <component base="D"/>
+    <component base="caroncomb.case" xOffset="777" yOffset="44"/>
+  </outline>
+</glyph>

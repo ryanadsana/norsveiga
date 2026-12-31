@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="stigma" format="2">
+  <advance width="1078"/>
+  <unicode hex="03DB"/>
+  <anchor x="554" y="1092" name="top"/>
+  <anchor x="554" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="647" y="846" type="qcurve"/>
+      <point x="636" y="1077" type="line"/>
+      <point x="517" y="1077"/>
+      <point x="320" y="1000"/>
+      <point x="167" y="847"/>
+      <point x="85" y="645"/>
+      <point x="85" y="530" type="qcurve" smooth="yes"/>
+      <point x="85" y="438"/>
+      <point x="137" y="269"/>
+      <point x="236" y="129"/>
+      <point x="374" y="28"/>
+      <point x="534" y="-26"/>
+      <point x="619" y="-26" type="qcurve" smooth="yes"/>
+      <point x="672" y="-26"/>
+      <point x="713" y="-42"/>
+      <point x="745" y="-96"/>
+      <point x="745" y="-127" type="qcurve"/>
+      <point x="745" y="-218" type="line"/>
+      <point x="1010" y="-261" type="line"/>
+      <point x="1010" y="-153" type="line" smooth="yes"/>
+      <point x="1010" y="-34"/>
+      <point x="929" y="129"/>
+      <point x="771" y="208"/>
+      <point x="654" y="208" type="qcurve" smooth="yes"/>
+      <point x="581" y="208"/>
+      <point x="471" y="252"/>
+      <point x="383" y="343"/>
+      <point x="339" y="459"/>
+      <point x="339" y="529" type="qcurve" smooth="yes"/>
+      <point x="339" y="598"/>
+      <point x="382" y="713"/>
+      <point x="467" y="801"/>
+      <point x="579" y="846"/>
+    </contour>
+    <contour>
+      <point x="634" y="1077" type="line"/>
+      <point x="572" y="846" type="line"/>
+      <point x="740" y="846" type="line"/>
+      <point x="819" y="846"/>
+      <point x="958" y="917"/>
+      <point x="1002" y="981" type="qcurve" smooth="yes"/>
+      <point x="1024" y="1013" type="line"/>
+      <point x="809" y="1137" type="line"/>
+      <point x="787" y="1105" type="line" smooth="yes"/>
+      <point x="776" y="1089"/>
+      <point x="754" y="1077"/>
+      <point x="740" y="1077" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

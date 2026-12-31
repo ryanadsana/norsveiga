@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="baht" format="2">
+  <advance width="1299"/>
+  <unicode hex="0E3F"/>
+  <anchor x="650" y="0" name="bottom"/>
+  <anchor x="650" y="1436" name="top"/>
+  <outline>
+    <contour>
+      <point x="170" y="0" type="line"/>
+      <point x="709" y="0" type="line" smooth="yes"/>
+      <point x="857" y="0"/>
+      <point x="1074" y="90"/>
+      <point x="1200" y="271"/>
+      <point x="1200" y="393" type="qcurve" smooth="yes"/>
+      <point x="1200" y="491"/>
+      <point x="1120" y="638"/>
+      <point x="973" y="736"/>
+      <point x="850" y="758" type="qcurve"/>
+      <point x="850" y="758" type="line"/>
+      <point x="997" y="794"/>
+      <point x="1123" y="944"/>
+      <point x="1123" y="1065" type="qcurve" smooth="yes"/>
+      <point x="1123" y="1242"/>
+      <point x="885" y="1440"/>
+      <point x="662" y="1440" type="qcurve" smooth="yes"/>
+      <point x="170" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="379" y="825" type="line"/>
+      <point x="379" y="1244" type="line"/>
+      <point x="641" y="1244" type="line" smooth="yes"/>
+      <point x="770" y="1244"/>
+      <point x="912" y="1137"/>
+      <point x="912" y="1032" type="qcurve" smooth="yes"/>
+      <point x="912" y="926"/>
+      <point x="779" y="825"/>
+      <point x="644" y="825" type="qcurve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="379" y="197" type="line"/>
+      <point x="379" y="635" type="line"/>
+      <point x="693" y="635" type="line" smooth="yes"/>
+      <point x="834" y="635"/>
+      <point x="989" y="521"/>
+      <point x="989" y="418" type="qcurve" smooth="yes"/>
+      <point x="989" y="317"/>
+      <point x="829" y="197"/>
+      <point x="691" y="197" type="qcurve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="563" y="-144" type="line"/>
+      <point x="704" y="-144" type="line"/>
+      <point x="704" y="1626" type="line"/>
+      <point x="563" y="1626" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

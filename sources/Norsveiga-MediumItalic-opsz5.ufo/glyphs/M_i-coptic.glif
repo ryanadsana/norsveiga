@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Mi-coptic" format="2">
+  <advance width="2039"/>
+  <unicode hex="2C98"/>
+  <anchor x="1173" y="1436" name="top"/>
+  <anchor x="934" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="141" y="0" type="line"/>
+      <point x="354" y="0" type="line"/>
+      <point x="594" y="1440" type="line"/>
+      <point x="381" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="1512" y="0" type="line"/>
+      <point x="1725" y="0" type="line"/>
+      <point x="1965" y="1440" type="line"/>
+      <point x="1752" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="665" y="1440" type="line"/>
+      <point x="417" y="1440" type="line"/>
+      <point x="1000" y="407" type="line"/>
+      <point x="1929" y="1440" type="line"/>
+      <point x="1680" y="1440" type="line"/>
+      <point x="1057" y="746" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

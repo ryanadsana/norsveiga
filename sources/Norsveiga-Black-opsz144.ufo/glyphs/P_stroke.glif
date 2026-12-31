@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Pstroke" format="2">
+  <advance width="1353"/>
+  <unicode hex="2C63"/>
+  <anchor x="636" y="1418" name="top"/>
+  <anchor x="636" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="203" y="0" type="line"/>
+      <point x="568" y="0" type="line"/>
+      <point x="568" y="394" type="line"/>
+      <point x="722" y="394" type="line" smooth="yes"/>
+      <point x="876" y="394"/>
+      <point x="1137" y="531"/>
+      <point x="1289" y="768"/>
+      <point x="1289" y="914" type="qcurve" smooth="yes"/>
+      <point x="1289" y="1063"/>
+      <point x="1137" y="1303"/>
+      <point x="877" y="1440"/>
+      <point x="721" y="1440" type="qcurve" smooth="yes"/>
+      <point x="203" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="568" y="751" type="line"/>
+      <point x="568" y="1084" type="line"/>
+      <point x="705" y="1084" type="line" smooth="yes"/>
+      <point x="775" y="1084"/>
+      <point x="874" y="1039"/>
+      <point x="927" y="961"/>
+      <point x="927" y="910" type="qcurve" smooth="yes"/>
+      <point x="927" y="865"/>
+      <point x="874" y="793"/>
+      <point x="775" y="751"/>
+      <point x="705" y="751" type="qcurve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="-16" y="835" type="line"/>
+      <point x="1108" y="835" type="line"/>
+      <point x="1108" y="1000" type="line"/>
+      <point x="-16" y="1000" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

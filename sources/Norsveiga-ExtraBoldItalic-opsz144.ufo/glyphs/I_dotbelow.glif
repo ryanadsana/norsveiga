@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Idotbelow" format="2">
+  <advance width="612"/>
+  <unicode hex="1ECA"/>
+  <anchor x="150" y="-445" name="bottom"/>
+  <anchor x="81" y="0" name="ogonek"/>
+  <anchor x="454" y="1422" name="top"/>
+  <anchor x="208" y="0" name="cedilla"/>
+  <outline>
+    <component base="I"/>
+    <component base="dotbelowcomb" xOffset="304" yOffset="-12"/>
+  </outline>
+</glyph>

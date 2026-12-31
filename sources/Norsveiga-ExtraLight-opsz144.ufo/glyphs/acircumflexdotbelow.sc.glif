@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acircumflexdotbelow.sc" format="2">
+  <advance width="908"/>
+  <anchor x="444" y="1437" name="top"/>
+  <anchor x="449" y="-218" name="bottom"/>
+  <anchor x="853" y="0" name="ogonek"/>
+  <anchor x="454" y="0" name="cedilla"/>
+  <outline>
+    <component base="a.sc"/>
+    <component base="dotbelowcomb" xOffset="454" yOffset="-12"/>
+    <component base="circumflexcomb" xOffset="446" yOffset="-9"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

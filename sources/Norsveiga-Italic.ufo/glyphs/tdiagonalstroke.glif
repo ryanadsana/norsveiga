@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tdiagonalstroke" format="2">
+  <advance width="793"/>
+  <unicode hex="2C66"/>
+  <anchor x="446" y="1305" name="top"/>
+  <anchor x="420" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="-224" y="19" type="line"/>
+      <point x="-137" y="-64" type="line"/>
+      <point x="927" y="1057" type="line"/>
+      <point x="840" y="1140" type="line"/>
+    </contour>
+    <component base="t"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

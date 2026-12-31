@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="metricaltwoshortsjoined" format="2">
+  <advance width="1329"/>
+  <unicode hex="23D6"/>
+  <anchor x="664" y="1088" name="top"/>
+  <anchor x="664" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="111" y="696" type="line"/>
+      <point x="111" y="672" type="line"/>
+      <point x="111" y="538"/>
+      <point x="300" y="349"/>
+      <point x="568" y="349"/>
+      <point x="757" y="538"/>
+      <point x="757" y="672" type="qcurve"/>
+      <point x="757" y="696" type="line"/>
+      <point x="589" y="696" type="line"/>
+      <point x="589" y="672" type="line"/>
+      <point x="589" y="608"/>
+      <point x="498" y="517"/>
+      <point x="370" y="517"/>
+      <point x="279" y="608"/>
+      <point x="279" y="672" type="qcurve"/>
+      <point x="279" y="696" type="line"/>
+    </contour>
+    <contour>
+      <point x="572" y="696" type="line"/>
+      <point x="572" y="672" type="line"/>
+      <point x="572" y="538"/>
+      <point x="761" y="349"/>
+      <point x="1029" y="349"/>
+      <point x="1218" y="538"/>
+      <point x="1218" y="672" type="qcurve"/>
+      <point x="1218" y="696" type="line"/>
+      <point x="1050" y="696" type="line"/>
+      <point x="1050" y="672" type="line"/>
+      <point x="1050" y="608"/>
+      <point x="959" y="517"/>
+      <point x="831" y="517"/>
+      <point x="740" y="608"/>
+      <point x="740" y="672" type="qcurve"/>
+      <point x="740" y="696" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

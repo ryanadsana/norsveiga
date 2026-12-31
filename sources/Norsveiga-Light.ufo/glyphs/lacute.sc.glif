@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lacute.sc" format="2">
+  <advance width="805"/>
+  <anchor x="423" y="1362" name="top"/>
+  <anchor x="422" y="0" name="bottom"/>
+  <anchor x="436" y="-1" name="cedilla"/>
+  <anchor x="460" y="538" name="center"/>
+  <anchor x="706" y="0" name="ogonek"/>
+  <anchor x="427" y="1016" name="topright"/>
+  <outline>
+    <component base="l.sc"/>
+    <component base="acutecomb" xOffset="415" yOffset="55"/>
+  </outline>
+</glyph>

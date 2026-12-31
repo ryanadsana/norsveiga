@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Acircumflexgrave" format="2">
+  <advance width="1448"/>
+  <unicode hex="1EA6"/>
+  <anchor x="631" y="0" name="bottom"/>
+  <anchor x="1181" y="0" name="ogonek"/>
+  <anchor x="1192" y="1910" name="top"/>
+  <anchor x="703" y="0" name="cedilla"/>
+  <outline>
+    <component base="A"/>
+    <component base="circumflexcomb.case" xOffset="744" yOffset="68"/>
+    <component base="gravecomb.case" xOffset="1011" yOffset="281"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

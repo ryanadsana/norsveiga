@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hcaron" format="2">
+  <advance width="1162"/>
+  <unicode hex="021F"/>
+  <anchor x="516" y="0" name="bottom"/>
+  <anchor x="802" y="0" name="ogonek"/>
+  <anchor x="437" y="1773" name="top"/>
+  <outline>
+    <component base="h"/>
+    <component base="caroncomb.case" xOffset="238" yOffset="102"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

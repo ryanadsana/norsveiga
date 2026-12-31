@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ubreve" format="2">
+  <advance width="1411"/>
+  <unicode hex="016C"/>
+  <anchor x="634" y="0" name="bottom"/>
+  <anchor x="687" y="3" name="ogonek"/>
+  <anchor x="926" y="1744" name="top"/>
+  <anchor x="1443" y="1440" name="topright"/>
+  <anchor x="652" y="0" name="cedilla"/>
+  <outline>
+    <component base="U"/>
+    <component base="brevecomb.case" xOffset="730" yOffset="-10"/>
+  </outline>
+</glyph>

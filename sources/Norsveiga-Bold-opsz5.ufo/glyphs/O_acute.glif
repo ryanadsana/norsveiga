@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Oacute" format="2">
+  <advance width="1757"/>
+  <unicode hex="00D3"/>
+  <anchor x="879" y="0" name="bottom"/>
+  <anchor x="899" y="0" name="cedilla"/>
+  <anchor x="899" y="720" name="center"/>
+  <anchor x="908" y="0" name="ogonek"/>
+  <anchor x="874" y="1700" name="top"/>
+  <anchor x="1316" y="1440" name="topright"/>
+  <outline>
+    <component base="O"/>
+    <component base="acutecomb.case" xOffset="878" yOffset="45"/>
+  </outline>
+</glyph>

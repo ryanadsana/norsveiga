@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="a-cy.sc" format="2">
+  <advance width="974"/>
+  <anchor x="487" y="1045" name="top"/>
+  <anchor x="487" y="0" name="bottom"/>
+  <anchor x="865" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="-35" y="0" type="line"/>
+      <point x="153" y="0" type="line"/>
+      <point x="300" y="301" type="line"/>
+      <point x="306" y="320" type="line"/>
+      <point x="487" y="700" type="line"/>
+      <point x="667" y="320" type="line"/>
+      <point x="673" y="301" type="line"/>
+      <point x="821" y="0" type="line"/>
+      <point x="1009" y="0" type="line"/>
+      <point x="487" y="1025" type="line"/>
+    </contour>
+    <contour>
+      <point x="181" y="261" type="line"/>
+      <point x="787" y="261" type="line"/>
+      <point x="787" y="410" type="line"/>
+      <point x="181" y="410" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

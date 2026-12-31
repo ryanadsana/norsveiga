@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omacronacute.sc" format="2">
+  <advance width="1324"/>
+  <anchor x="861" y="1716" name="top"/>
+  <anchor x="572" y="0" name="bottom"/>
+  <anchor x="629" y="0" name="cedilla"/>
+  <anchor x="657" y="523" name="center"/>
+  <anchor x="636" y="0" name="ogonek"/>
+  <anchor x="1019" y="1046" name="topright"/>
+  <outline>
+    <component base="o.sc"/>
+    <component base="macroncomb" xOffset="680" yOffset="115"/>
+    <component base="acutecomb" xOffset="722" yOffset="434"/>
+  </outline>
+</glyph>

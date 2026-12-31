@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Xdieresis" format="2">
+  <advance width="1361"/>
+  <unicode hex="1E8C"/>
+  <anchor x="684" y="0" name="bottom"/>
+  <anchor x="686" y="1847" name="top"/>
+  <outline>
+    <component base="X"/>
+    <component base="dieresiscomb.case" xOffset="683" yOffset="5"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

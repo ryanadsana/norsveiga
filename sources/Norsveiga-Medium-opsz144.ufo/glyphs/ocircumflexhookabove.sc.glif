@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ocircumflexhookabove.sc" format="2">
+  <advance width="1218"/>
+  <anchor x="824" y="1608" name="top"/>
+  <anchor x="609" y="0" name="bottom"/>
+  <anchor x="623" y="0" name="cedilla"/>
+  <anchor x="611" y="497" name="center"/>
+  <anchor x="630" y="0" name="ogonek"/>
+  <anchor x="933" y="996" name="topright"/>
+  <outline>
+    <component base="o.sc"/>
+    <component base="circumflexcomb_hookabovecomb" xOffset="620" yOffset="7"/>
+  </outline>
+</glyph>

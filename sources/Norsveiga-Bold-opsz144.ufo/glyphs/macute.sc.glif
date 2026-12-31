@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="macute.sc" format="2">
+  <advance width="1505"/>
+  <anchor x="751" y="1321" name="top"/>
+  <anchor x="752" y="0" name="bottom"/>
+  <anchor x="718" y="115" name="cedilla"/>
+  <anchor x="1254" y="0" name="ogonek"/>
+  <outline>
+    <component base="m.sc"/>
+    <component base="acutecomb" xOffset="749" yOffset="-1"/>
+  </outline>
+</glyph>

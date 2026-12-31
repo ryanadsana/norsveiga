@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Oogonek" format="2">
+  <advance width="1620"/>
+  <unicode hex="01EA"/>
+  <anchor x="738" y="0" name="bottom"/>
+  <anchor x="796" y="0" name="cedilla"/>
+  <anchor x="833" y="720" name="center"/>
+  <anchor x="805" y="0" name="ogonek"/>
+  <anchor x="980" y="1452" name="top"/>
+  <anchor x="1324" y="1438" name="topright"/>
+  <outline>
+    <component base="O"/>
+    <component base="ogonekcomb" xOffset="915" yOffset="14"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

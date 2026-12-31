@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="emacronacute" format="2">
+  <advance width="1265"/>
+  <unicode hex="1E17"/>
+  <anchor x="575" y="0" name="bottom"/>
+  <anchor x="668" y="12" name="ogonek"/>
+  <anchor x="856" y="1716" name="top"/>
+  <anchor x="547" y="0" name="cedilla"/>
+  <outline>
+    <component base="e"/>
+    <component base="macroncomb" xOffset="675" yOffset="115"/>
+    <component base="acutecomb" xOffset="717" yOffset="434"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

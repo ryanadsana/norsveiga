@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uhorn.sc" format="2">
+  <advance width="1176"/>
+  <anchor x="700" y="1115" name="top"/>
+  <anchor x="513" y="0" name="bottom"/>
+  <anchor x="554" y="2" name="ogonek"/>
+  <anchor x="1100" y="1039" name="topright"/>
+  <anchor x="513" y="0" name="cedilla"/>
+  <outline>
+    <contour>
+      <point x="551" y="-18" type="qcurve" smooth="yes"/>
+      <point x="640" y="-18"/>
+      <point x="782" y="30"/>
+      <point x="892" y="125"/>
+      <point x="970" y="271"/>
+      <point x="983" y="352" type="qcurve"/>
+      <point x="1093" y="1039" type="line"/>
+      <point x="1013" y="1039" type="line"/>
+      <point x="899" y="348" type="line" smooth="yes"/>
+      <point x="884" y="257"/>
+      <point x="792" y="126"/>
+      <point x="646" y="55"/>
+      <point x="553" y="55" type="qcurve" smooth="yes"/>
+      <point x="439" y="55"/>
+      <point x="283" y="145"/>
+      <point x="222" y="318"/>
+      <point x="243" y="444" type="qcurve"/>
+      <point x="342" y="1039" type="line"/>
+      <point x="264" y="1039" type="line"/>
+      <point x="165" y="437" type="line" smooth="yes"/>
+      <point x="148" y="334"/>
+      <point x="187" y="164"/>
+      <point x="289" y="42"/>
+      <point x="446" y="-18"/>
+    </contour>
+    <contour>
+      <point x="1020" y="980" type="line"/>
+      <point x="1080" y="978"/>
+      <point x="1180" y="996"/>
+      <point x="1243" y="1035"/>
+      <point x="1279" y="1091"/>
+      <point x="1286" y="1133" type="qcurve" smooth="yes"/>
+      <point x="1291" y="1163"/>
+      <point x="1287" y="1225"/>
+      <point x="1277" y="1251" type="qcurve"/>
+      <point x="1216" y="1251" type="line"/>
+      <point x="1222" y="1217"/>
+      <point x="1225" y="1168"/>
+      <point x="1222" y="1150" type="qcurve" smooth="yes"/>
+      <point x="1218" y="1126"/>
+      <point x="1191" y="1082"/>
+      <point x="1146" y="1054"/>
+      <point x="1078" y="1039"/>
+      <point x="1025" y="1039" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

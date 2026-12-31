@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lretroflexhookandbeltmod" format="2">
+  <advance width="573"/>
+  <unicode hex="1079D"/>
+  <outline>
+    <contour>
+      <point x="327" y="1646" type="line"/>
+      <point x="264" y="1646" type="line"/>
+      <point x="264" y="576" type="line" smooth="yes"/>
+      <point x="264" y="406" type="line" smooth="yes"/>
+      <point x="265" y="362"/>
+      <point x="284" y="299"/>
+      <point x="323" y="253"/>
+      <point x="386" y="221"/>
+      <point x="425" y="215" type="qcurve" smooth="yes"/>
+      <point x="451" y="211"/>
+      <point x="501" y="215"/>
+      <point x="550" y="226" type="qcurve"/>
+      <point x="537" y="282" type="line"/>
+      <point x="496" y="271"/>
+      <point x="438" y="270"/>
+      <point x="382" y="289"/>
+      <point x="348" y="319"/>
+      <point x="328" y="372"/>
+      <point x="327" y="403" type="qcurve" smooth="yes"/>
+      <point x="327" y="568" type="line" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="296" y="1049" type="line"/>
+      <point x="167" y="1049" type="line" smooth="yes"/>
+      <point x="130" y="1049"/>
+      <point x="69" y="1013"/>
+      <point x="33" y="952"/>
+      <point x="33" y="914" type="qcurve" smooth="yes"/>
+      <point x="33" y="877"/>
+      <point x="69" y="816"/>
+      <point x="130" y="780"/>
+      <point x="167" y="780" type="qcurve" smooth="yes"/>
+      <point x="371" y="780" type="line"/>
+      <point x="371" y="830" type="line"/>
+      <point x="170" y="830" type="line" smooth="yes"/>
+      <point x="135" y="830"/>
+      <point x="85" y="879"/>
+      <point x="85" y="914" type="qcurve" smooth="yes"/>
+      <point x="85" y="950"/>
+      <point x="135" y="999"/>
+      <point x="170" y="999" type="qcurve" smooth="yes"/>
+      <point x="296" y="999" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

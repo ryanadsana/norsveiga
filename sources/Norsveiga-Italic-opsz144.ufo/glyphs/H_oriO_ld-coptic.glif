@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="HoriOld-coptic" format="2">
+  <advance width="1380"/>
+  <unicode hex="2CCC"/>
+  <anchor x="818" y="1441" name="top"/>
+  <anchor x="578" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="394" y="-26"/>
+      <point x="552" y="-26" type="qcurve" smooth="yes"/>
+      <point x="680" y="-26"/>
+      <point x="918" y="33"/>
+      <point x="1134" y="146"/>
+      <point x="1265" y="294"/>
+      <point x="1281" y="390" type="qcurve" smooth="yes"/>
+      <point x="1300" y="504"/>
+      <point x="1199" y="687"/>
+      <point x="984" y="816"/>
+      <point x="713" y="877"/>
+      <point x="558" y="877" type="qcurve" smooth="yes"/>
+      <point x="432" y="877"/>
+      <point x="215" y="836"/>
+      <point x="78" y="770" type="qcurve"/>
+      <point x="238" y="682" type="line"/>
+      <point x="298" y="706"/>
+      <point x="449" y="727"/>
+      <point x="555" y="727" type="qcurve" smooth="yes"/>
+      <point x="705" y="727"/>
+      <point x="907" y="682"/>
+      <point x="1049" y="591"/>
+      <point x="1119" y="466"/>
+      <point x="1109" y="406" type="qcurve" smooth="yes"/>
+      <point x="1100" y="352"/>
+      <point x="1004" y="247"/>
+      <point x="851" y="170"/>
+      <point x="670" y="134"/>
+      <point x="547" y="134" type="qcurve" smooth="yes"/>
+      <point x="407" y="134"/>
+      <point x="218" y="179"/>
+      <point x="159" y="222" type="qcurve"/>
+      <point x="-11" y="143" type="line"/>
+      <point x="138" y="47"/>
+    </contour>
+    <contour>
+      <point x="360" y="1276" type="line"/>
+      <point x="1258" y="1276" type="line"/>
+      <point x="1286" y="1440" type="line"/>
+      <point x="387" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="1459" y="1440" type="line"/>
+      <point x="1213" y="1440" type="line"/>
+      <point x="423" y="795" type="line"/>
+      <point x="669" y="795" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

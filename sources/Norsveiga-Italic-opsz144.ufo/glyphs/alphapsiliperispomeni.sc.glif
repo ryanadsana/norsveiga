@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="alphapsiliperispomeni.sc" format="2">
+  <advance width="974"/>
+  <anchor x="704" y="1832" name="top"/>
+  <anchor x="398" y="0" name="bottom"/>
+  <anchor x="818" y="0" name="ogonek"/>
+  <outline>
+    <component base="alpha.sc"/>
+    <component base="psiliperispomenicomb" xOffset="397" yOffset="-12"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

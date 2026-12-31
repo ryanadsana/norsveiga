@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="threeDimensionalAngle" format="2">
+  <advance width="1386"/>
+  <unicode hex="27C0"/>
+  <anchor x="693" y="1436" name="top"/>
+  <anchor x="693" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="153" y="0" type="line"/>
+      <point x="320" y="0" type="line"/>
+      <point x="320" y="1440" type="line"/>
+      <point x="153" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="153" y="0" type="line"/>
+      <point x="1233" y="0" type="line"/>
+      <point x="1233" y="168" type="line"/>
+      <point x="153" y="168" type="line"/>
+    </contour>
+    <contour>
+      <point x="167" y="130" type="line"/>
+      <point x="307" y="37" type="line"/>
+      <point x="1233" y="1440" type="line"/>
+      <point x="1032" y="1440" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

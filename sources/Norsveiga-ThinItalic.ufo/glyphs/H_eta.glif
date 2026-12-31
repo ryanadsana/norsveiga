@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Heta" format="2">
+  <advance width="961"/>
+  <unicode hex="0370"/>
+  <anchor x="686" y="1456" name="top"/>
+  <anchor x="442" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="101" y="0" type="line"/>
+      <point x="171" y="0" type="line"/>
+      <point x="410" y="1440" type="line"/>
+      <point x="341" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="286" y="718" type="line"/>
+      <point x="900" y="718" type="line"/>
+      <point x="910" y="783" type="line"/>
+      <point x="297" y="783" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

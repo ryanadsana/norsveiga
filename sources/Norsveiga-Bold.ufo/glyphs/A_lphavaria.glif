@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Alphavaria" format="2">
+  <advance width="1470"/>
+  <unicode hex="1FBA"/>
+  <anchor x="768" y="1427" name="top"/>
+  <anchor x="768" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="355" y="1214" type="line"/>
+      <point x="509" y="1214" type="line"/>
+      <point x="405" y="1460" type="line"/>
+      <point x="141" y="1460" type="line"/>
+    </contour>
+    <contour>
+      <point x="56" y="0" type="line"/>
+      <point x="380" y="0" type="line"/>
+      <point x="518" y="319" type="line"/>
+      <point x="546" y="399" type="line"/>
+      <point x="769" y="910" type="line"/>
+      <point x="990" y="399" type="line"/>
+      <point x="1018" y="319" type="line"/>
+      <point x="1157" y="0" type="line"/>
+      <point x="1480" y="0" type="line"/>
+      <point x="768" y="1492" type="line"/>
+    </contour>
+    <contour>
+      <point x="365" y="278" type="line"/>
+      <point x="1143" y="278" type="line"/>
+      <point x="1143" y="556" type="line"/>
+      <point x="365" y="556" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

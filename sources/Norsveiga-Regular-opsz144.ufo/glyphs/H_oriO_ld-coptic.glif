@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="HoriOld-coptic" format="2">
+  <advance width="1387"/>
+  <unicode hex="2CCC"/>
+  <anchor x="674" y="1440" name="top"/>
+  <anchor x="674" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="583" y="-26" type="qcurve" smooth="yes"/>
+      <point x="787" y="-26"/>
+      <point x="1148" y="118"/>
+      <point x="1312" y="311"/>
+      <point x="1312" y="431" type="qcurve" smooth="yes"/>
+      <point x="1312" y="551"/>
+      <point x="1149" y="745"/>
+      <point x="805" y="877"/>
+      <point x="578" y="877" type="qcurve" smooth="yes"/>
+      <point x="424" y="877"/>
+      <point x="193" y="817"/>
+      <point x="61" y="737" type="qcurve"/>
+      <point x="228" y="654" type="line"/>
+      <point x="292" y="693"/>
+      <point x="458" y="727"/>
+      <point x="585" y="727" type="qcurve" smooth="yes"/>
+      <point x="775" y="727"/>
+      <point x="1012" y="641"/>
+      <point x="1138" y="496"/>
+      <point x="1138" y="431" type="qcurve" smooth="yes"/>
+      <point x="1138" y="366"/>
+      <point x="1013" y="222"/>
+      <point x="773" y="134"/>
+      <point x="584" y="134" type="qcurve" smooth="yes"/>
+      <point x="447" y="134"/>
+      <point x="261" y="178"/>
+      <point x="200" y="220" type="qcurve"/>
+      <point x="35" y="139" type="line"/>
+      <point x="185" y="46"/>
+      <point x="431" y="-26"/>
+    </contour>
+    <contour>
+      <point x="265" y="1276" type="line"/>
+      <point x="1142" y="1276" type="line"/>
+      <point x="1142" y="1440" type="line"/>
+      <point x="265" y="1440" type="line"/>
+    </contour>
+    <contour>
+      <point x="1312" y="1440" type="line"/>
+      <point x="1069" y="1440" type="line"/>
+      <point x="404" y="795" type="line"/>
+      <point x="647" y="795" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

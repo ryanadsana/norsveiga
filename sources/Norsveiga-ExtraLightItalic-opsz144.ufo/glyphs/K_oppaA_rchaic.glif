@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="KoppaArchaic" format="2">
+  <advance width="1186"/>
+  <unicode hex="03D8"/>
+  <anchor x="751" y="1452" name="top"/>
+  <anchor x="508" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="965" y="548" type="qcurve" smooth="yes"/>
+      <point x="1142" y="706"/>
+      <point x="1179" y="929" type="qcurve" smooth="yes"/>
+      <point x="1216" y="1151"/>
+      <point x="1091" y="1309" type="qcurve" smooth="yes"/>
+      <point x="967" y="1466"/>
+      <point x="754" y="1466" type="qcurve" smooth="yes"/>
+      <point x="540" y="1466"/>
+      <point x="362" y="1308" type="qcurve" smooth="yes"/>
+      <point x="184" y="1151"/>
+      <point x="147" y="929" type="qcurve" smooth="yes"/>
+      <point x="110" y="706"/>
+      <point x="234" y="548" type="qcurve" smooth="yes"/>
+      <point x="358" y="390"/>
+      <point x="573" y="390" type="qcurve" smooth="yes"/>
+      <point x="787" y="390"/>
+    </contour>
+    <contour>
+      <point x="1084" y="929" type="qcurve" smooth="yes"/>
+      <point x="1053" y="743"/>
+      <point x="906" y="609" type="qcurve" smooth="yes"/>
+      <point x="763" y="478"/>
+      <point x="588" y="478" type="qcurve" smooth="yes"/>
+      <point x="413" y="478"/>
+      <point x="312" y="610" type="qcurve" smooth="yes"/>
+      <point x="211" y="743"/>
+      <point x="242" y="929" type="qcurve" smooth="yes"/>
+      <point x="273" y="1115"/>
+      <point x="418" y="1247" type="qcurve" smooth="yes"/>
+      <point x="564" y="1380"/>
+      <point x="738" y="1380" type="qcurve" smooth="yes"/>
+      <point x="912" y="1380"/>
+      <point x="1014" y="1247" type="qcurve" smooth="yes"/>
+      <point x="1115" y="1115"/>
+    </contour>
+    <contour>
+      <point x="461" y="0" type="line"/>
+      <point x="556" y="0" type="line"/>
+      <point x="628" y="434" type="line"/>
+      <point x="533" y="434" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

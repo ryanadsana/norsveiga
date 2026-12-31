@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gbridgeabovecomb" format="2">
+  <unicode hex="0346"/>
+  <anchor x="166" y="1005" name="_top"/>
+  <anchor x="244" y="1467" name="top"/>
+  <outline>
+    <contour>
+      <point x="-120" y="1302" type="line"/>
+      <point x="553" y="1302" type="line"/>
+      <point x="581" y="1477" type="line"/>
+      <point x="-91" y="1477" type="line"/>
+    </contour>
+    <contour>
+      <point x="-145" y="1152" type="line"/>
+      <point x="29" y="1152" type="line"/>
+      <point x="83" y="1477" type="line"/>
+      <point x="-91" y="1477" type="line"/>
+    </contour>
+    <contour>
+      <point x="355" y="1152" type="line"/>
+      <point x="528" y="1152" type="line"/>
+      <point x="582" y="1477" type="line"/>
+      <point x="410" y="1477" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>
